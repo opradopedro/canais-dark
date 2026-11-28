@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28T21:13:03Z",
+ "gerado": "2026-11-28T23:12:58Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -322,18 +322,18 @@
      "codigo": "CL056",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7713271591383092488",
      "quando": "2026-11-28T17:14:26+00:00",
-     "views": 32,
-     "likes": 0,
+     "views": 62,
+     "likes": 2,
      "comentarios": 0,
      "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 4,
-    "curtidas": 76,
+    "curtidas": 78,
     "videos": 16
    },
-   "views": 2548
+   "views": 2578
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -624,7 +624,7 @@
      "codigo": "YB022",
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7712993128285768981",
      "quando": "2026-11-27T23:12:57+00:00",
-     "views": 113,
+     "views": 115,
      "likes": 6,
      "comentarios": 0,
      "compart": 0
@@ -635,7 +635,7 @@
     "curtidas": 146,
     "videos": 29
    },
-   "views": 4014
+   "views": 4016
   },
   "sv": {
    "handle": "siganllost.tales",
@@ -726,7 +726,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@siganllost.tales/video/7713008403806833938",
      "quando": "2026-11-28T00:13:00+00:00",
-     "views": 69,
+     "views": 71,
      "likes": 1,
      "comentarios": 0,
      "compart": 0
@@ -737,7 +737,7 @@
     "curtidas": 13,
     "videos": 10
    },
-   "views": 567
+   "views": 569
   }
  }
 }
