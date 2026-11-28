@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-28T17:14:16Z",
+ "gerado": "2026-11-28T21:13:03Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -150,18 +150,18 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7713008370952785158",
      "quando": "2026-11-28T00:13:00+00:00",
-     "views": 51,
-     "likes": 3,
+     "views": 55,
+     "likes": 4,
      "comentarios": 0,
      "compart": 0
     }
    ],
    "perfil": {
-    "seguidores": 14,
-    "curtidas": 63,
+    "seguidores": 15,
+    "curtidas": 64,
     "videos": 15
    },
-   "views": 1413
+   "views": 1417
   },
   "cl": {
    "handle": "oldtales.retold",
@@ -312,8 +312,18 @@
      "codigo": "CL055",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7712900148082396437",
      "quando": "2026-11-27T17:12:51+00:00",
-     "views": 107,
+     "views": 109,
      "likes": 2,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "1OqtTxT_vuk",
+     "codigo": "CL056",
+     "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7713271591383092488",
+     "quando": "2026-11-28T17:14:26+00:00",
+     "views": 32,
+     "likes": 0,
      "comentarios": 0,
      "compart": 0
     }
@@ -321,9 +331,9 @@
    "perfil": {
     "seguidores": 4,
     "curtidas": 76,
-    "videos": 15
+    "videos": 16
    },
-   "views": 2514
+   "views": 2548
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -686,7 +696,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@siganllost.tales/video/7712158572934925575",
      "quando": "2026-11-25T17:13:20+00:00",
-     "views": 77,
+     "views": 78,
      "likes": 0,
      "comentarios": 0,
      "compart": 0
@@ -716,7 +726,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@siganllost.tales/video/7713008403806833938",
      "quando": "2026-11-28T00:13:00+00:00",
-     "views": 65,
+     "views": 69,
      "likes": 1,
      "comentarios": 0,
      "compart": 0
@@ -727,7 +737,7 @@
     "curtidas": 13,
     "videos": 10
    },
-   "views": 562
+   "views": 567
   }
  }
 }
