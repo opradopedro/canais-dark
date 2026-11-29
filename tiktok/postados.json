@@ -625,13 +625,21 @@
    "postId": "68060ca9-7695-4110-b820-68cfbcfefbc2",
    "youtube": "e4MY5I6C9c4",
    "canal": "hm",
-   "quando": "2026-11-29T00:13:09+00:00"
+   "quando": "2026-11-29T00:13:09+00:00",
+   "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7713379774533602581"
   },
   "SV047": {
    "postId": "1b1e96bd-9bca-4398-95d0-139a96a6122a",
    "youtube": "UCmRqvlXLeU",
    "canal": "sv",
-   "quando": "2026-11-29T00:13:10+00:00"
+   "quando": "2026-11-29T00:13:10+00:00",
+   "tiktok": "https://www.tiktok.com/@siganllost.tales/video/7713379838593092871"
+  },
+  "CL057": {
+   "postId": "4d600945-4873-4a4c-872e-fde67e3b6093",
+   "youtube": "DGZ6PJNOe6U",
+   "canal": "cl",
+   "quando": "2026-11-29T17:13:20+00:00"
   }
  },
  "ignorar_youtube": {
