@@ -620,6 +620,18 @@
    "canal": "yb",
    "quando": "2026-11-28T23:13:04+00:00",
    "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7713364055825730837"
+  },
+  "HM056": {
+   "postId": "68060ca9-7695-4110-b820-68cfbcfefbc2",
+   "youtube": "e4MY5I6C9c4",
+   "canal": "hm",
+   "quando": "2026-11-29T00:13:09+00:00"
+  },
+  "SV047": {
+   "postId": "1b1e96bd-9bca-4398-95d0-139a96a6122a",
+   "youtube": "UCmRqvlXLeU",
+   "canal": "sv",
+   "quando": "2026-11-29T00:13:10+00:00"
   }
  },
  "ignorar_youtube": {
