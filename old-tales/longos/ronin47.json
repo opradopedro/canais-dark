@@ -1,0 +1,22 @@
+{
+ "_obs": "Video longo dos 47 Ronin (formato do Pedro 15/11: 1 serie por longo). As partes CL073-CL077 entram sozinhas quando a parte 5 for publicada.",
+ "titulo": "The 47 Ronin: The True Story of Japan's Greatest Revenge | Full Story",
+ "descricao": "Edo, 1701. A young lord drew his sword inside the Shogun's castle and was dead by nightfall. His samurai waited almost two years, hiding as drunks, merchants and carpenters. Then, on a snowy night, 47 of them broke into their enemy's mansion, knowing it would cost their lives.\n\nAll 5 parts in one video, plus what is true and what is legend, and how Tokyo still remembers them every December 14 at Sengaku-ji.\n\nBased on the true story of the Ako incident (1701-1703) and the Chushingura tradition. Parts of it are legend, and we say when.",
+ "tags": [
+  "47 ronin",
+  "samurai",
+  "chushingura",
+  "japan history",
+  "ako incident",
+  "edo period",
+  "true story",
+  "history full story",
+  "old tales"
+ ],
+ "capa_texto": "47 RONIN",
+ "series": [
+  "ronin47"
+ ],
+ "abertura": "old-tales/longos/ronin47-abertura.json",
+ "epilogo": "old-tales/longos/ronin47-epilogo.json"
+}

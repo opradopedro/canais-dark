@@ -138,6 +138,56 @@
    "lugar": "aldeia_china/poco (tempestade)",
    "prompt": "a small dark wooden charcoal storage shed behind a Japanese mansion, sacks of charcoal and firewood, under a dark stormy sky",
    "seed": 198
+  },
+  "templo_oriental-escada-dourado": {
+   "lugar": "templo_oriental/escada (dourado)",
+   "prompt": "a wide Edo street lined with crowds of townspeople watching, wooden houses, at sunset, golden orange light",
+   "seed": 149
+  },
+  "templo_oriental-jardim-dourado": {
+   "lugar": "templo_oriental/jardim (dourado)",
+   "prompt": "a row of small old stone graves with incense smoke rising at Sengaku-ji temple in Tokyo, at sunset, golden orange light",
+   "seed": 156
+  },
+  "templo_oriental-templo": {
+   "lugar": "templo_oriental/templo (dia)",
+   "prompt": "Sengaku-ji, a Buddhist temple in Edo with a curved tiled roof among old pine trees, in daylight",
+   "seed": 184
+  },
+  "templo_oriental-torii": {
+   "lugar": "templo_oriental/torii (dia)",
+   "prompt": "a wooden bridge over a river in Edo with snowy roofs behind, in daylight",
+   "seed": 191
+  },
+  "templo_oriental-escada": {
+   "lugar": "templo_oriental/escada (dia)",
+   "prompt": "a wide Edo street lined with crowds of townspeople watching, wooden houses, in daylight",
+   "seed": 198
+  },
+  "templo_oriental-jardim": {
+   "lugar": "templo_oriental/jardim (dia)",
+   "prompt": "a row of small old stone graves with incense smoke rising at Sengaku-ji temple in Tokyo, in daylight",
+   "seed": 205
+  },
+  "palacio_ceu-salao-tempestade": {
+   "lugar": "palacio_ceu/salao (tempestade)",
+   "prompt": "the shogun's grand audience hall inside Edo Castle in 1701, tatami floor, golden sliding doors painted with pine trees, under a dark stormy sky",
+   "seed": 219
+  },
+  "templo_oriental-jardim-neve": {
+   "lugar": "templo_oriental/jardim (neve)",
+   "prompt": "a row of small old stone graves with incense smoke rising at Sengaku-ji temple in Tokyo, in falling snow",
+   "seed": 247
+  },
+  "templo_oriental-templo-neve": {
+   "lugar": "templo_oriental/templo (neve)",
+   "prompt": "Sengaku-ji, a Buddhist temple in Edo with a curved tiled roof among old pine trees, in falling snow",
+   "seed": 254
+  },
+  "templo_oriental-escada-neve": {
+   "lugar": "templo_oriental/escada (neve)",
+   "prompt": "a wide Edo street lined with crowds of townspeople watching, wooden houses, in falling snow",
+   "seed": 219
   }
  }
 }

@@ -1,0 +1,1400 @@
+{
+ "formato": "Epic",
+ "tema": "epico",
+ "paleta": "japao",
+ "piano": 0,
+ "origem": "gringa: Japão, os 47 rōnin (Chūshingura) voltam todo dezembro: festival Akō Gishi-sai em 14/12 no Sengaku-ji, Tóquio https://www.japan.travel/en/spot/372/ ; fatos: https://en.wikipedia.org/wiki/Forty-seven_r%C5%8Dnin",
+ "serie": "ronin47",
+ "serie_titulo": "The 47 Ronin | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "history",
+  "47 ronin",
+  "samurai",
+  "chushingura",
+  "japan history",
+  "edo",
+  "revenge",
+  "true story",
+  "story time"
+ ],
+ "codigo": "CL077",
+ "parte": 5,
+ "anterior": "CL076",
+ "titulo": "They carried his head across the city 🏯 47 Ronin Part 5 #history #shorts",
+ "capa": "LOYALTY OR MURDER?",
+ "descripcion": "The 47 Ronin took Kira's head to their lord's grave at Sengaku-ji, and then gave themselves up. All of Edo called them heroes. The Shogun had to decide what to do with them.\n\nWas it loyalty, or murder?\n\nBased on the true story of the 47 Ronin of Ako (1701-1703). Parts of it are legend, and we say when. Sources: the historical record of the Ako incident and the Chushingura tradition.\n#history #samurai #47ronin #japan #shorts",
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 3,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 15,
+   "en": 0.3
+  }
+ ],
+ "autor": "claude",
+ "elenco": {
+  "oishi": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#1e1e26"
+  },
+  "asano": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#3a2a5a"
+  },
+  "kira": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#6a5a2a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "chikara": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "armadura": "#7a1c24",
+   "faixa": "#1a1a1a",
+   "elmo": "#3a3a40"
+  },
+  "riku": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#6a3a4a"
+  },
+  "ronin": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "armadura": "#7a1c24",
+   "faixa": "#1a1a1a",
+   "elmo": "#3a3a40"
+  },
+  "satsuma": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#2a4a3a"
+  }
+ },
+ "visual": "ilustrado",
+ "lineas": [
+  {
+   "texto": "At sunrise, 46 samurai march across Edo carrying their enemy's *head*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-escada-dourado",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "andar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And when they reach their lord's grave, they will have to pay with their lives.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-jardim-dourado",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "chikara",
+      "pose": "andar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "In the snow, Kira refused to die like a samurai.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-jardim-neve",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "kira",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So Oishi did it for him, with the dagger Lord Asano had used on himself.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-jardim-tempestade",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "The dagger",
+     "valor": "Asano's",
+     "sub": "as the story is told",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Then the ronin wrap the head in cloth, and walk out the gate.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo-neve",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "andar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.32
+     },
+     {
+      "id": "chikara",
+      "pose": "andar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Their target: Sengaku-ji, the temple where Lord Asano is buried.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-templo",
+    "cam": {
+     "z": [
+      1.26,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "nome",
+     "titulo": "Sengaku-ji",
+     "sub": "Lord Asano's grave",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "They walk for hours, across the whole city.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-torii",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "People come out of their houses to watch.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-escada",
+    "cam": {
+     "z": [
+      1.26,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "chikara",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Nobody stops them. Some people cheer.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-escada",
+    "cam": {
+     "z": [
+      1.2,
+      1.32
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "triunfo",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Stay, because the cheering won't save them.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-templo",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "At the temple, they wash the head in a well, and lay it on Asano's grave.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-jardim",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "agachar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "My lord, it is done.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-jardim",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "agachar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "One of them, Terasaka, is sent away with the news. He is the only one who will live.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-torii",
+    "cam": {
+     "z": [
+      1.12,
+      1.26
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "correr",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The other 46 turn themselves in.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-escada",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "chikara",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Now the Shogun has a problem.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-tempestade",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "They broke the law. They killed an official in the capital.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-tempestade",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But all of Edo calls them heroes. Loyal to the end.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-escada",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "chikara",
+      "pose": "triunfo",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "For weeks, the scholars argue. Execute them like criminals, or honor them?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.26,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "kira",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "In the spring of 1703, the answer comes.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Spring 1703",
+     "valor": "46 men",
+     "sub": "ordered to commit seppuku",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "No execution. All 46 may die by *seppuku*, like samurai.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "agachar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "chikara",
+      "pose": "agachar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Chikara, Oishi's son, is among them. He is fifteen.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "chikara",
+      "pose": "agachar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Kira's family loses its lands. His name becomes a curse.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-tempestade",
+    "cam": {
+     "z": [
+      1.26,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "satsuma",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The 46 are buried at Sengaku-ji, right beside their lord.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-jardim-neve",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "More than 300 years later, people still burn incense at their graves.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-jardim-neve",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Every December 14",
+     "valor": "Gishi-sai",
+     "sub": "festival at Sengaku-ji, Tokyo",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Every December fourteenth, Tokyo remembers the night of the snow.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-templo-neve",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "chikara",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So tell me. Was it loyalty, or was it murder?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "templo_oriental-jardim-neve",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "mundo": "cl-ronin47",
+ "elenco_3d": {
+  "oishi": {
+   "semente": 7301,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#1e1e26"
+  },
+  "asano": {
+   "semente": 7302,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#3a2a5a"
+  },
+  "kira": {
+   "semente": 7303,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#6a5a2a",
+   "acessorio": "barba"
+  },
+  "chikara": {
+   "semente": 7304,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "soldado_china"
+  },
+  "riku": {
+   "semente": 7305,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a3a4a"
+  },
+  "ronin": {
+   "semente": 7306,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "soldado_china"
+  },
+  "satsuma": {
+   "semente": 7307,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#2a4a3a"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "escada",
+    "plano": "close",
+    "luz": "nascer_sol",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Walking_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "jardim",
+    "plano": "baixo",
+    "luz": "nascer_sol",
+    "atores": [
+     {
+      "id": "chikara",
+      "acao": "Walking_B",
+      "rosto": "triste",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "kira",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Melee_1H_Attack_Chop",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "medio",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Walking_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     },
+     {
+      "id": "chikara",
+      "acao": "Walking_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "templo",
+    "plano": "auto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Walking_B",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "torii",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Walking_B",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "escada",
+    "plano": "auto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "chikara",
+      "acao": "Walking_A",
+      "rosto": "neutro",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "escada",
+    "plano": "baixo",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Cheering",
+      "rosto": "sorriso",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "templo",
+    "plano": "close",
+    "luz": "nublado",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Sit_Floor_Idle",
+      "rosto": "olhos_fechados"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Sit_Floor_Idle",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "torii",
+    "plano": "auto",
+    "luz": "nublado",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Running_A",
+      "rosto": "triste",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "escada",
+    "plano": "medio",
+    "luz": "nublado",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Walking_A",
+      "rosto": "neutro"
+     },
+     {
+      "id": "chikara",
+      "acao": "Walking_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Melee_2H_Idle",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "baixo",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Melee_2H_Attack_Stab",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "escada",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "chikara",
+      "acao": "Cheering",
+      "rosto": "sorriso",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "auto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "kira",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Sit_Floor_Idle",
+      "rosto": "olhos_fechados"
+     },
+     {
+      "id": "chikara",
+      "acao": "Sit_Floor_Idle",
+      "rosto": "olhos_fechados"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "chikara",
+      "acao": "Sit_Floor_Idle",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "auto",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "satsuma",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 22,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Idle_A",
+      "rosto": "triste",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 23,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "jardim",
+    "plano": "baixo",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Idle_B",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 24,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "templo",
+    "plano": "medio",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "chikara",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 25,
+   "cena": {
+    "cenario": "templo_oriental",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}
