@@ -48,6 +48,16 @@
    "lugar": "casa_interior/porta (noite)",
    "prompt": "the inside of a heavy old wooden front door of a Mexican house, a metal latch and a doorknob, at night, dark blue moonlight, deep shadows",
    "seed": 195
+  },
+  "bairro-fim_rua": {
+   "lugar": "bairro/fim_rua (noite)",
+   "prompt": "the corner of the street in Puebla with an old abandoned house with a faded blue door, closed for decades, at night, dark blue moonlight, deep shadows",
+   "seed": 167
+  },
+  "bairro-fim_rua-dia": {
+   "lugar": "bairro/fim_rua (dia)",
+   "prompt": "the corner of the street in Puebla with an old abandoned house with a faded blue door, closed for decades, in pale overcast daylight",
+   "seed": 174
   }
  }
 }
