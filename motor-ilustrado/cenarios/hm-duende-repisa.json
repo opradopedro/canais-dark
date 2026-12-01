@@ -43,6 +43,11 @@
    "lugar": "casa_interior/cozinha (dia)",
    "prompt": "a small Mexican home kitchen with a white fridge, a table, a locked door and a window over the sink, Christmas decorations, in pale overcast daylight",
    "seed": 185
+  },
+  "casa_interior-cozinha": {
+   "lugar": "casa_interior/cozinha (noite)",
+   "prompt": "a small Mexican home kitchen with a white fridge, a table, a locked door and a window over the sink, Christmas decorations, at night, dark blue moonlight, deep shadows",
+   "seed": 150
   }
  }
 }
