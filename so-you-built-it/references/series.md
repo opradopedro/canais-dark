@@ -110,3 +110,12 @@ Estoque antes: 16 roteiros prontos (7 Evolução até YB082, 9 Curiosidades) + 6
 | YB086 | Curiosidade | por que o chuveiro fica fraco às 7 h: pico de consumo, atrito na adutora, ponta da rede, bombas, estouro, rede em anel (cidade: agua, pressao, estoura, anel) | autoral | FEITO |
 | YB087 | Evolucao | a rua aberta 5 vezes: água, esgoto, galeria, buracos nos remendos, escavadeira fura a adutora, mapa de faixas, poços de visita, registros, regra "dig once" (cidade: vala, agua, esgoto, galeria, boca, pv, registro, estoura, buraco) | autoral | FEITO |
 Evolução segue o gargalo (9 na fila com estas). Próximo passo continua sendo mundo novo (oficina/fábrica do PLANO-KIRO-MUNDOS.md).
+
+## Semana de 10/12 a 12/12/2026 (YB088-YB090) — por: claude (rotina de terça, 01/12)
+Estoque antes: 12 roteiros prontos + 6 agendados até 03/12 = até ~09/12. Só Curiosidades (os mundos atuais não têm Evolução nova sem repetir tema; ver obs.). 2 gringa, 1 autoral.
+| Código | Formato | Tema | Origem | Estado |
+|---|---|---|---|---|
+| YB088 | Curiosidade | por que Mumbai alaga toda monção: drenos britânicos de ~25 mm/h, chuva de 50+ mm/h, maré alta fecha as saídas, lixo nas bocas, bombas (cidade: chuva, alaga, carros, boia, boca, galeria, galeria_cheia, sujo, bombas) | gringa: Índia https://en.wikipedia.org/wiki/2005_Maharashtra_floods | FALTA |
+| YB089 | Curiosidade | o metrô de Nova York bombeia ~13 milhões de galões por dia: lençol acima do túnel, infiltração, bombas, chuva de 2021 (cidade: metro, laje, trilho, trem, lencol, infiltra, chuva) | autoral https://www.nytimes.com/2012/11/01/nyregion/pumping-out-the-subway.html | FALTA |
+| YB090 | Curiosidade | Jacarta afunda até 25 cm por ano e a Indonésia mudou a capital: bombas de poço, argila que encolhe, mar entrando, Nusantara (terreno: poco, lencol, solo_cede, casa, afunda, chuva) | gringa: Indonésia https://en.wikipedia.org/wiki/Jakarta#Sinking | FALTA |
+Obs.: Evolução segue o gargalo (9 na fila). Para mais Evolução sem repetir tema falta mundo novo (oficina/fábrica do PLANO-KIRO-MUNDOS.md); fica para a próxima rotina com tempo para construir e conferir a prévia.
