@@ -123,6 +123,21 @@
    "lugar": "aldeia_china/templo (neve)",
    "prompt": "the outer wall and heavy wooden front gate of a samurai mansion in Edo, high white plastered walls, in falling snow",
    "seed": 226
+  },
+  "aldeia_china-alto-dourado": {
+   "lugar": "aldeia_china/alto (dourado)",
+   "prompt": "a snowy road outside Edo with wooden houses and bare trees, at sunset, golden orange light",
+   "seed": 184
+  },
+  "aldeia_china-poco-noite": {
+   "lugar": "aldeia_china/poco (noite)",
+   "prompt": "a small dark wooden charcoal storage shed behind a Japanese mansion, sacks of charcoal and firewood, at night, blue moonlight and torches",
+   "seed": 191
+  },
+  "aldeia_china-poco-tempestade": {
+   "lugar": "aldeia_china/poco (tempestade)",
+   "prompt": "a small dark wooden charcoal storage shed behind a Japanese mansion, sacks of charcoal and firewood, under a dark stormy sky",
+   "seed": 198
   }
  }
 }
