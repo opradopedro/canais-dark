@@ -1,0 +1,55 @@
+{
+ "titulo": "3 relatos de terror para escuchar en la oscuridad",
+ "descricao": "1. El autobús de las tres\n2. Lo que espera debajo del carro\n3. La cama catorce",
+ "capa_texto": "3 RELATOS DE TERROR",
+ "series": [
+  "autobus-tres",
+  "debajo-carro",
+  "cama-catorce"
+ ],
+ "partes": [
+  {
+   "codigo": "HM053",
+   "roteiro": "hora-muerta/stories/053-autobus-tres-1.json",
+   "youtube": "Qy2HWgXXTUs",
+   "estado": "publicado",
+   "rotulo": "El autobús de las tres"
+  },
+  {
+   "codigo": "HM054",
+   "roteiro": "hora-muerta/stories/054-autobus-tres-2.json",
+   "youtube": "MVR8SAyprak",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM055",
+   "roteiro": "hora-muerta/stories/055-debajo-carro-1.json",
+   "youtube": "y0V7jhWjA-g",
+   "estado": "publicado",
+   "rotulo": "Lo que espera debajo del carro"
+  },
+  {
+   "codigo": "HM056",
+   "roteiro": "hora-muerta/stories/056-debajo-carro-2.json",
+   "youtube": "e4MY5I6C9c4",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM057",
+   "roteiro": "hora-muerta/stories/057-cama-catorce-1.json",
+   "youtube": "ugyHAJXruSM",
+   "estado": "publicado",
+   "rotulo": "La cama catorce"
+  },
+  {
+   "codigo": "HM058",
+   "roteiro": "hora-muerta/stories/058-cama-catorce-2.json",
+   "youtube": "NOR79swBmk4",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-01T07:53:55Z"
+}
