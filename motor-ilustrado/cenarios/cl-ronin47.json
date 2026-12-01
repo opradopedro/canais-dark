@@ -93,6 +93,36 @@
    "lugar": "aldeia_china/jardim (tempestade)",
    "prompt": "the inner courtyard of a large Edo samurai mansion, wooden verandas, sliding doors and stone lanterns, under a dark stormy sky",
    "seed": 226
+  },
+  "aldeia_china-alto": {
+   "lugar": "aldeia_china/alto (dia)",
+   "prompt": "a snowy road outside Edo with wooden houses and bare trees, in daylight",
+   "seed": 191
+  },
+  "aldeia_china-casa-tempestade": {
+   "lugar": "aldeia_china/casa (tempestade)",
+   "prompt": "inside a samurai house in Edo period Japan, tatami mats, paper sliding doors, a low table and a sword rack, under a dark stormy sky",
+   "seed": 198
+  },
+  "aldeia_china-jardim": {
+   "lugar": "aldeia_china/jardim (dia)",
+   "prompt": "the inner courtyard of a large Edo samurai mansion, wooden verandas, sliding doors and stone lanterns, in daylight",
+   "seed": 205
+  },
+  "aldeia_china-mercado-neve": {
+   "lugar": "aldeia_china/mercado (neve)",
+   "prompt": "a narrow Edo period merchant street of wooden shops with cloth noren banners and paper lanterns, in falling snow",
+   "seed": 212
+  },
+  "aldeia_china-alto-neve": {
+   "lugar": "aldeia_china/alto (neve)",
+   "prompt": "a snowy road outside Edo with wooden houses and bare trees, in falling snow",
+   "seed": 219
+  },
+  "aldeia_china-templo-neve": {
+   "lugar": "aldeia_china/templo (neve)",
+   "prompt": "the outer wall and heavy wooden front gate of a samurai mansion in Edo, high white plastered walls, in falling snow",
+   "seed": 226
   }
  }
 }
