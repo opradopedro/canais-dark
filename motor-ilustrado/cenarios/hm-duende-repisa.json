@@ -1,0 +1,48 @@
+{
+ "mundo": "hm-duende-repisa",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 54,
+ "cenarios": {
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a modest living room in Monterrey, Mexico, a small Christmas tree with lights, a wooden shelf with a little red elf doll sitting on it, at night, dark blue moonlight, deep shadows",
+   "seed": 136
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "a narrow dark hallway inside a small house, bedroom doors half open, at night, dark blue moonlight, deep shadows",
+   "seed": 143
+  },
+  "bairro-rua-dia": {
+   "lugar": "bairro/rua (dia)",
+   "prompt": "a crowded Mexican street flea market (tianguis) with tarps, used toys and Christmas decorations on tables, in pale overcast daylight",
+   "seed": 150
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "a modest living room in Monterrey, Mexico, a small Christmas tree with lights, a wooden shelf with a little red elf doll sitting on it, in pale overcast daylight",
+   "seed": 157
+  },
+  "casa_interior-sofa": {
+   "lugar": "casa_interior/sofa (noite)",
+   "prompt": "a modest living room with an old sofa and a Christmas tree, a cardboard box with a handwritten note on the table, at night, dark blue moonlight, deep shadows",
+   "seed": 164
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a boy's simple bedroom with a single bed, a headboard, a toy shelf and a half-open closet, at night, dark blue moonlight, deep shadows",
+   "seed": 171
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a living room window with Christmas lights, the dark street of Monterrey outside, at night, dark blue moonlight, deep shadows",
+   "seed": 178
+  },
+  "casa_interior-cozinha-dia": {
+   "lugar": "casa_interior/cozinha (dia)",
+   "prompt": "a small Mexican home kitchen with a white fridge, a table, a locked door and a window over the sink, Christmas decorations, in pale overcast daylight",
+   "seed": 185
+  }
+ }
+}
