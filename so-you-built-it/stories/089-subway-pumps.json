@@ -1,0 +1,422 @@
+{
+ "codigo": "YB089",
+ "formato": "Curiosidade",
+ "origem": "autoral (o metrô de Nova York bombeia cerca de 13 milhões de galões de água por dia, mesmo sem chuva; túneis abaixo do lençol; Sandy 2012 e Ida 2021) https://www.nytimes.com/2012/11/01/nyregion/pumping-out-the-subway.html ; https://en.wikipedia.org/wiki/Hurricane_Ida#New_York",
+ "titulo": "New York's subway is sinking in water every day 🚇 #engineering #shorts",
+ "capa": "13 MILLION GALLONS A DAY",
+ "descripcion": "Even on a sunny day, the New York subway pumps out about thirteen million gallons of water. Turn the pumps off, and the tunnels fill up.\n\nWhat should we explain next?\n\n#engineering #nyc #subway #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "subway",
+  "new york",
+  "nyc",
+  "groundwater",
+  "pumps",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "sunny day",
+  "thirteen million",
+  "below",
+  "water table",
+  "leaks",
+  "pumps",
+  "hours",
+  "salt water",
+  "rain",
+  "every day",
+  "dry"
+ ],
+ "mundo": "cidade",
+ "autor": "claude",
+ "lineas": [
+  {
+   "texto": "Even on a sunny day, the New York subway pumps out thirteen million gallons of water.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Every single day. So where does it all come from?",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The tunnels were dug more than a hundred years ago, right under the streets.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Many of them sit below the water table, the level where the ground is full of water.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Long ago, Manhattan was full of streams and ponds. They were buried, not removed.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the water keeps pushing in, through every crack in the old walls.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Add broken water mains, and rain running down the stairs from the street.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Down in the tracks, hundreds of pumps run day and night, pushing it back up into the sewers.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "If they stop, some tunnels would start flooding within hours.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In twenty twelve, Hurricane Sandy pushed the ocean straight into the tunnels.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Salt water ate the old signals and cables. Some repairs took years.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In twenty twenty-one, three inches of rain fell in one hour, and water poured down the stairs like waterfalls.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now the city is raising entrances, sealing vents and adding bigger pumps.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's how a subway stays dry. Not because water can't get in.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But because the pumps never stop pushing it out.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now you know.",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "trem": 1,
+    "rotulo": "13 MILLION GALLONS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "trem": 1,
+    "lencol": -3,
+    "infiltra": 0.4,
+    "rotulo": "WHERE FROM?",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "trem": 0
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "sub",
+    "lencol": -3,
+    "marcas": [
+     {
+      "t": "Water table",
+      "x": 0,
+      "y": -2.6
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "sub",
+    "lencol": [
+     -5,
+     -3
+    ],
+    "marcas": [
+     {
+      "t": "Old stream",
+      "x": -4,
+      "y": -4
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "lencol": -3,
+    "infiltra": [
+     0,
+     1
+    ],
+    "rotulo": "LEAKS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "lencol": -3,
+    "infiltra": 1,
+    "chuva": 1,
+    "agua": 1,
+    "vaza": 1
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "lencol": -3,
+    "infiltra": [
+     1,
+     0.2
+    ],
+    "esgoto": 1,
+    "rotulo": "PUMPS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "lencol": -3,
+    "infiltra": 1,
+    "rotulo": "PUMPS OFF",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": [
+     0,
+     0.5
+    ],
+    "rotulo": "SANDY, 2012",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "lencol": -1,
+    "infiltra": 1,
+    "trem": 0
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": 0.4,
+    "rotulo": "3 INCHES IN 1 HOUR",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "lencol": -3,
+    "infiltra": 0.2,
+    "esgoto": 1,
+    "rotulo": "SEAL AND PUMP",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "lencol": -3,
+    "trem": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "metro",
+    "lencol": -3,
+    "trem": 1,
+    "rotulo": "NEVER STOP",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "vala": 1,
+    "paredes": 1,
+    "escoras": 0,
+    "trilho": 1,
+    "laje": 1,
+    "foco": "geral"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 5,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 12,
+   "en": 0.6
+  }
+ ]
+}

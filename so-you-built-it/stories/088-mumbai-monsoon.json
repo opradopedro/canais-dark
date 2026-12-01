@@ -1,0 +1,372 @@
+{
+ "codigo": "YB088",
+ "formato": "Curiosidade",
+ "origem": "gringa: Índia, Mumbai alaga toda monção (26/07/2005: 944 mm em 24 h em Santacruz; drenos da era britânica para ~25 mm/h, meta de 50 mm/h do projeto BRIMSTOWAD; saídas no mar bloqueadas na maré alta; estações de bombeamento depois de 2005) https://en.wikipedia.org/wiki/2005_Maharashtra_floods ; https://en.wikipedia.org/wiki/Brihanmumbai_Storm_Water_Disposal_System",
+ "titulo": "Why Mumbai floods every single monsoon 🇮🇳 #engineering #shorts",
+ "capa": "THE SEA CLOSES THE DRAIN",
+ "descripcion": "Mumbai has storm drains under every street. So why does the city still flood every monsoon? The answer is old pipes, plastic, and the tide.\n\nWhat should we explain next?\n\n#engineering #mumbai #monsoon #flood #shorts",
+ "tags": [
+  "engineering",
+  "mumbai",
+  "monsoon",
+  "flood",
+  "storm drain",
+  "india",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "monsoon",
+  "underwater",
+  "drains",
+  "one inch",
+  "two inches",
+  "plastic",
+  "the sea",
+  "high tide",
+  "nowhere",
+  "pumps",
+  "lake",
+  "every year"
+ ],
+ "mundo": "cidade",
+ "autor": "claude",
+ "lineas": [
+  {
+   "texto": "Every monsoon, the streets of Mumbai turn into rivers.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Cars float, trains stop, and people wade home through water up to their waist.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But the city has storm drains under almost every street. So why?",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Many of those drains were built by the British, more than a hundred years ago.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "They were made for about one inch of rain per hour.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A monsoon storm can drop two inches in an hour, or more.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In July two thousand five, one suburb got thirty-seven inches in a single day.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then there's the trash. Plastic bags wash into the drains and plug them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But the biggest problem is the sea.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The drains empty into the ocean. And at high tide, the ocean is higher than the pipe.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the gates close to keep the sea out, and the rain has nowhere to go.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "After two thousand five, Mumbai built giant pumping stations at the shore.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "They push the floodwater into the sea, even when the tide is high.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It helps. But the city keeps growing over the old rivers and wetlands that used to soak up the rain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's why Mumbai still floods every year. The rain is not the enemy. The tide is.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now you know.",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": [
+     0,
+     0.5
+    ],
+    "rotulo": "MUMBAI",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": 0.6,
+    "boia": [
+     0,
+     1
+    ],
+    "sujo": 0.6
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "sub",
+    "boca": 1,
+    "galeria": "pequena",
+    "rotulo": "WHY?",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "sub",
+    "boca": 1,
+    "galeria": "pequena",
+    "marcas": [
+     {
+      "t": "Old drain",
+      "x": 0,
+      "y": -3.2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "sub",
+    "boca": 1,
+    "galeria": "pequena",
+    "chuva": 0.4,
+    "galeria_cheia": [
+     0,
+     0.5
+    ],
+    "rotulo": "1 INCH / HOUR",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "sub",
+    "boca": 1,
+    "galeria": "pequena",
+    "chuva": 1,
+    "galeria_cheia": [
+     0.5,
+     1
+    ],
+    "rotulo": "2+ INCHES",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": [
+     0.3,
+     0.7
+    ],
+    "boia": 1,
+    "rotulo": "37 INCHES / DAY",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "rua",
+    "boca": 1,
+    "galeria": "pequena",
+    "chuva": 1,
+    "sujo": 1,
+    "alaga": 0.3,
+    "rotulo": "PLASTIC",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "geral",
+    "chuva": 1,
+    "alaga": 0.3
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "sub",
+    "boca": 1,
+    "galeria": "grande",
+    "galeria_cheia": 1,
+    "rotulo": "HIGH TIDE",
+    "cor": "red",
+    "marcas": [
+     {
+      "t": "Sea level",
+      "x": 0,
+      "y": -2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "sub",
+    "boca": 1,
+    "galeria": "grande",
+    "galeria_cheia": 1,
+    "chuva": 1,
+    "alaga": [
+     0.2,
+     0.6
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "tanque",
+    "tanque": 1,
+    "bombas": 1,
+    "escoa": [
+     0,
+     1
+    ],
+    "rotulo": "PUMPS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "tanque",
+    "tanque": 1,
+    "enche_tanque": [
+     0.8,
+     0.2
+    ],
+    "bombas": 1,
+    "escoa": 1
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "rua",
+    "engarrafa": 1,
+    "chuva": 0.6,
+    "alaga": 0.2
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": 0.4,
+    "rotulo": "THE TIDE",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "foco": "geral"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 11,
+   "en": 0.6
+  }
+ ]
+}
