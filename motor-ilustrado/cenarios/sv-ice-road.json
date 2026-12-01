@@ -38,6 +38,31 @@
    "lugar": "casa_interior/porta (noite)",
    "prompt": "a truck driver's side door window from inside the cab, frost on the glass, darkness outside, at night, dark blue moonlight, deep shadows",
    "seed": 158
+  },
+  "estrada-indo": {
+   "lugar": "estrada/indo (noite)",
+   "prompt": "an ice road over a frozen lake stretching away to a dark shoreline of pine trees, at night, dark blue moonlight, deep shadows",
+   "seed": 151
+  },
+  "estrada-vindo": {
+   "lugar": "estrada/vindo (noite)",
+   "prompt": "an ice road over a frozen lake stretching toward the viewer, reflector poles in the snow, endless flat ice, at night, dark blue moonlight, deep shadows",
+   "seed": 158
+  },
+  "estrada-curva": {
+   "lugar": "estrada/curva (noite)",
+   "prompt": "the steep snowy shoreline where an ice road climbs off the frozen lake into a pine forest, at night, dark blue moonlight, deep shadows",
+   "seed": 165
+  },
+  "estrada-meio-dia": {
+   "lugar": "estrada/meio (dia)",
+   "prompt": "a plowed ice road across a huge frozen lake in northern Canada, snowbanks on both sides, a big truck's headlights on the ice, black sky, in pale overcast daylight",
+   "seed": 179
+  },
+  "estrada-acostamento-dia": {
+   "lugar": "estrada/acostamento (dia)",
+   "prompt": "the snowbank at the edge of an ice road on a frozen lake, cracks in the blue-black ice, in pale overcast daylight",
+   "seed": 186
   }
  }
 }
