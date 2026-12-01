@@ -53,6 +53,46 @@
    "lugar": "aldeia_china/praca (noite)",
    "prompt": "the courtyard of Ako Castle in Japan, white plastered walls, black tiled roofs, banners with a family crest, at night, blue moonlight and torches",
    "seed": 212
+  },
+  "aldeia_china-taverna-noite": {
+   "lugar": "aldeia_china/taverna (noite)",
+   "prompt": "inside a teahouse in the Gion district of Kyoto, red paper lanterns, tatami, sake cups and a shamisen, at night, blue moonlight and torches",
+   "seed": 149
+  },
+  "aldeia_china-mercado-noite": {
+   "lugar": "aldeia_china/mercado (noite)",
+   "prompt": "a narrow Edo period merchant street of wooden shops with cloth noren banners and paper lanterns, at night, blue moonlight and torches",
+   "seed": 156
+  },
+  "aldeia_china-templo-noite": {
+   "lugar": "aldeia_china/templo (noite)",
+   "prompt": "the outer wall and heavy wooden front gate of a samurai mansion in Edo, high white plastered walls, at night, blue moonlight and torches",
+   "seed": 177
+  },
+  "aldeia_china-mercado": {
+   "lugar": "aldeia_china/mercado (dia)",
+   "prompt": "a narrow Edo period merchant street of wooden shops with cloth noren banners and paper lanterns, in daylight",
+   "seed": 184
+  },
+  "aldeia_china-mercado-tempestade": {
+   "lugar": "aldeia_china/mercado (tempestade)",
+   "prompt": "a narrow Edo period merchant street of wooden shops with cloth noren banners and paper lanterns, under a dark stormy sky",
+   "seed": 198
+  },
+  "aldeia_china-templo": {
+   "lugar": "aldeia_china/templo (dia)",
+   "prompt": "the outer wall and heavy wooden front gate of a samurai mansion in Edo, high white plastered walls, in daylight",
+   "seed": 212
+  },
+  "aldeia_china-jardim-noite": {
+   "lugar": "aldeia_china/jardim (noite)",
+   "prompt": "the inner courtyard of a large Edo samurai mansion, wooden verandas, sliding doors and stone lanterns, at night, blue moonlight and torches",
+   "seed": 219
+  },
+  "aldeia_china-jardim-tempestade": {
+   "lugar": "aldeia_china/jardim (tempestade)",
+   "prompt": "the inner courtyard of a large Edo samurai mansion, wooden verandas, sliding doors and stone lanterns, under a dark stormy sky",
+   "seed": 226
   }
  }
 }
