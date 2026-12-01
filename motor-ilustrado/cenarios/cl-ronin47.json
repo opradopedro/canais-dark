@@ -1,0 +1,58 @@
+{
+ "mundo": "cl-ronin47",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "dark epic Edo period Japanese illustration inspired by ukiyo-e, black lacquer, deep red and gold accents, snow, dramatic moody light, realistic proportions, mature adult tone, not childish",
+ "ordem": 56,
+ "cenarios": {
+  "palacio_ceu-colunas-noite": {
+   "lugar": "palacio_ceu/colunas (noite)",
+   "prompt": "the long Pine Corridor of Edo Castle, polished dark wooden floor, sliding doors painted with green pine trees, at night, blue moonlight and torches",
+   "seed": 149
+  },
+  "aldeia_china-jardim-neve": {
+   "lugar": "aldeia_china/jardim (neve)",
+   "prompt": "the inner courtyard of a large Edo samurai mansion, wooden verandas, sliding doors and stone lanterns, in falling snow",
+   "seed": 156
+  },
+  "palacio_ceu-escada": {
+   "lugar": "palacio_ceu/escada (dia)",
+   "prompt": "the huge stone walls and gate of Edo Castle with a white castle keep above, samurai guards, in daylight",
+   "seed": 163
+  },
+  "palacio_ceu-salao": {
+   "lugar": "palacio_ceu/salao (dia)",
+   "prompt": "the shogun's grand audience hall inside Edo Castle in 1701, tatami floor, golden sliding doors painted with pine trees, in daylight",
+   "seed": 170
+  },
+  "palacio_ceu-colunas": {
+   "lugar": "palacio_ceu/colunas (dia)",
+   "prompt": "the long Pine Corridor of Edo Castle, polished dark wooden floor, sliding doors painted with green pine trees, in daylight",
+   "seed": 177
+  },
+  "palacio_ceu-colunas-tempestade": {
+   "lugar": "palacio_ceu/colunas (tempestade)",
+   "prompt": "the long Pine Corridor of Edo Castle, polished dark wooden floor, sliding doors painted with green pine trees, under a dark stormy sky",
+   "seed": 184
+  },
+  "palacio_ceu-salao-noite": {
+   "lugar": "palacio_ceu/salao (noite)",
+   "prompt": "the shogun's grand audience hall inside Edo Castle in 1701, tatami floor, golden sliding doors painted with pine trees, at night, blue moonlight and torches",
+   "seed": 191
+  },
+  "aldeia_china-praca-tempestade": {
+   "lugar": "aldeia_china/praca (tempestade)",
+   "prompt": "the courtyard of Ako Castle in Japan, white plastered walls, black tiled roofs, banners with a family crest, under a dark stormy sky",
+   "seed": 198
+  },
+  "aldeia_china-casa-noite": {
+   "lugar": "aldeia_china/casa (noite)",
+   "prompt": "inside a samurai house in Edo period Japan, tatami mats, paper sliding doors, a low table and a sword rack, at night, blue moonlight and torches",
+   "seed": 205
+  },
+  "aldeia_china-praca-noite": {
+   "lugar": "aldeia_china/praca (noite)",
+   "prompt": "the courtyard of Ako Castle in Japan, white plastered walls, black tiled roofs, banners with a family crest, at night, blue moonlight and torches",
+   "seed": 212
+  }
+ }
+}

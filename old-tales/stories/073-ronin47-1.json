@@ -1,0 +1,1494 @@
+{
+ "formato": "Epic",
+ "tema": "epico",
+ "paleta": "japao",
+ "piano": 0,
+ "origem": "gringa: Japão, os 47 rōnin (Chūshingura) voltam todo dezembro: festival Akō Gishi-sai em 14/12 no Sengaku-ji, Tóquio https://www.japan.travel/en/spot/372/ ; fatos: https://en.wikipedia.org/wiki/Forty-seven_r%C5%8Dnin",
+ "serie": "ronin47",
+ "serie_titulo": "The 47 Ronin | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "history",
+  "47 ronin",
+  "samurai",
+  "chushingura",
+  "japan history",
+  "edo",
+  "revenge",
+  "true story",
+  "story time"
+ ],
+ "codigo": "CL073",
+ "parte": 1,
+ "titulo": "One sword made 300 samurai outlaws ⚔️ 47 Ronin Part 1 #history #shorts",
+ "capa": "300 SAMURAI, NO MASTER",
+ "descripcion": "Edo, 1701. A young lord drew his sword on an old official inside the Shogun's castle. By night he was dead, his castle was gone, and 300 samurai had no master.\n\n> Part 2: {when_next}.\nWould you have waited?\n\nBased on the true story of the 47 Ronin of Ako (1701-1703). Parts of it are legend, and we say when. Sources: the historical record of the Ako incident and the Chushingura tradition.\n#history #samurai #47ronin #japan #shorts",
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 11,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 21,
+   "en": 0.3
+  }
+ ],
+ "autor": "claude",
+ "elenco": {
+  "oishi": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#1e1e26"
+  },
+  "asano": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#3a2a5a"
+  },
+  "kira": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#6a5a2a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "chikara": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "armadura": "#7a1c24",
+   "faixa": "#1a1a1a",
+   "elmo": "#3a3a40"
+  },
+  "riku": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#6a3a4a"
+  },
+  "ronin": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "armadura": "#7a1c24",
+   "faixa": "#1a1a1a",
+   "elmo": "#3a3a40"
+  },
+  "satsuma": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#2a4a3a"
+  }
+ },
+ "visual": "ilustrado",
+ "lineas": [
+  {
+   "texto": "One sword drawn in a castle hallway turned 300 samurai into *outlaws*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Two years later, 47 of them would answer for it, in the snow.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-jardim-neve",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "correr",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.32
+     },
+     {
+      "id": "chikara",
+      "pose": "correr",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Edo, Japan, the year 1701. The castle of the Shogun.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-escada",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Edo Castle",
+     "valor": "1701",
+     "sub": "today's Tokyo",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Inside these walls, drawing a blade means *death*. Everyone knows it.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Lord Asano, a young lord from Ako, must host the envoys of the Emperor.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.12,
+      1.26
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "kira",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "His teacher in court manners is Kira, an old and powerful official.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "kira",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "nome",
+     "titulo": "Kira Yoshinaka",
+     "sub": "master of ceremonies",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "The story says Kira expects gifts. Big ones. Asano doesn't pay.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas",
+    "cam": {
+     "z": [
+      1.3,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "kira",
+      "pose": "apontar",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "asano",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So Kira mocks him in front of the whole court.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "kira",
+      "pose": "apontar",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "asano",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Day after day. Lesson after lesson.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Stay, because what Asano does next costs him everything.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-tempestade",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "In the Pine Corridor, Kira insults him one more time.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-tempestade",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "kira",
+      "pose": "apontar",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "asano",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Asano draws his short sword and *strikes*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-tempestade",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.32
+     },
+     {
+      "id": "kira",
+      "pose": "susto",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The blade cuts Kira's forehead. Guards grab Asano before the second blow.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-tempestade",
+    "cam": {
+     "z": [
+      1.12,
+      1.26
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "susto",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.32
+     },
+     {
+      "id": "kira",
+      "pose": "lutar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Kira survives, with a scar.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "kira",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The Shogun is furious. A sword drawn in his castle, on the day of the Emperor's envoys.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.2,
+      1.32
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The sentence comes that same afternoon. Asano must take his own life, by *seppuku*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "asano",
+      "pose": "agachar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Sentence",
+     "valor": "Same day",
+     "sub": "for Lord Asano",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Kira gets no punishment at all.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "kira",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "By night, Asano is dead. His castle at Ako is taken. His lands are gone.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca-tempestade",
+    "cam": {
+     "z": [
+      1.26,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "His samurai lose their lord, their pay and their honor in one day.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca-tempestade",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.32
+     },
+     {
+      "id": "chikara",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "A samurai with no master has a name. *Ronin*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca-tempestade",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Ronin",
+     "valor": "300+",
+     "sub": "samurai of Ako",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "In Ako, more than 300 of them gather in the great hall.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.12,
+      1.26
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.32
+     },
+     {
+      "id": "chikara",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     },
+     {
+      "id": "oishi",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Some want to defend the castle, and die fighting.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.32
+     },
+     {
+      "id": "chikara",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But Oishi, their chief retainer, has a darker plan.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "nome",
+     "titulo": "Oishi Kuranosuke",
+     "sub": "chief retainer of Ako",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Give up the castle. Keep the anger. And wait.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Wait for what? Part two, {when_next}.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "oishi",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "ronin",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.68
+     }
+    ]
+   }
+  }
+ ],
+ "mundo": "cl-ronin47",
+ "elenco_3d": {
+  "oishi": {
+   "semente": 7301,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#1e1e26"
+  },
+  "asano": {
+   "semente": 7302,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#3a2a5a"
+  },
+  "kira": {
+   "semente": 7303,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#6a5a2a",
+   "acessorio": "barba"
+  },
+  "chikara": {
+   "semente": 7304,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "soldado_china"
+  },
+  "riku": {
+   "semente": 7305,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a3a4a"
+  },
+  "ronin": {
+   "semente": 7306,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "soldado_china"
+  },
+  "satsuma": {
+   "semente": 7307,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#2a4a3a"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Melee_1H_Attack_Chop",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "jardim",
+    "plano": "baixo",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Running_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     },
+     {
+      "id": "chikara",
+      "acao": "Running_B",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "escada",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Walking_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "auto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Idle_B",
+      "rosto": "neutro"
+     },
+     {
+      "id": "kira",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "kira",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "ombro",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "kira",
+      "acao": "Interact",
+      "rosto": "desconfiado"
+     },
+     {
+      "id": "asano",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "baixo",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "kira",
+      "acao": "Waving",
+      "rosto": "sorriso"
+     },
+     {
+      "id": "asano",
+      "acao": "Idle_B",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "nublado",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Melee_1H_Idle",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "kira",
+      "acao": "Interact",
+      "rosto": "sorriso"
+     },
+     {
+      "id": "asano",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "baixo",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Melee_1H_Attack_Slice_Diagonal",
+      "rosto": "bravo",
+      "segura": "espada"
+     },
+     {
+      "id": "kira",
+      "acao": "Hit_A",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "auto",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Hit_B",
+      "rosto": "bravo",
+      "segura": "espada"
+     },
+     {
+      "id": "kira",
+      "acao": "Dodge_Backward",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "kira",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "baixo",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "asano",
+      "acao": "Sit_Floor_Idle",
+      "rosto": "olhos_fechados"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "kira",
+      "acao": "Idle_B",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "auto",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Idle_B",
+      "rosto": "triste",
+      "segura": "lanca"
+     },
+     {
+      "id": "chikara",
+      "acao": "Idle_A",
+      "rosto": "triste",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Melee_2H_Idle",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "auto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     },
+     {
+      "id": "chikara",
+      "acao": "Idle_A",
+      "rosto": "desconfiado",
+      "segura": "espada"
+     },
+     {
+      "id": "oishi",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "baixo",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Melee_2H_Attack_Stab",
+      "rosto": "bravo",
+      "segura": "lanca"
+     },
+     {
+      "id": "chikara",
+      "acao": "Melee_1H_Attack_Chop",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 22,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 23,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Interact",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 24,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "oishi",
+      "acao": "Idle_B",
+      "rosto": "bravo"
+     },
+     {
+      "id": "ronin",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}
