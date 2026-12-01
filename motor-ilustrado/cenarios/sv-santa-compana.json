@@ -23,6 +23,26 @@
    "lugar": "floresta/entre_arvores (noite)",
    "prompt": "huge mossy chestnut tree trunks close together in Galicia, thick fog between them, at night, dark blue moonlight, deep shadows",
    "seed": 154
+  },
+  "vila-praca": {
+   "lugar": "vila/praca (noite)",
+   "prompt": "the inside of an old granite pilgrim hostel in Galicia, bunk beds, a fireplace and a long wooden table, at night, dark blue moonlight, deep shadows",
+   "seed": 147
+  },
+  "vila-praca-dia": {
+   "lugar": "vila/praca (dia)",
+   "prompt": "the inside of an old granite pilgrim hostel in Galicia, bunk beds, a fireplace and a long wooden table, in pale overcast daylight",
+   "seed": 154
+  },
+  "estrada-ponto": {
+   "lugar": "estrada/ponto (noite)",
+   "prompt": "an old granite stone cross (cruceiro) at a rural crossroads in Galicia, Spain, fog, at night, dark blue moonlight, deep shadows",
+   "seed": 168
+  },
+  "estrada-ponto-dia": {
+   "lugar": "estrada/ponto (dia)",
+   "prompt": "an old granite stone cross (cruceiro) at a rural crossroads in Galicia, Spain, fog, in pale overcast daylight",
+   "seed": 175
   }
  }
 }
