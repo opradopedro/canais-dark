@@ -1,0 +1,53 @@
+{
+ "mundo": "hm-posada-tres",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 55,
+ "cenarios": {
+  "bairro-frente_casa": {
+   "lugar": "bairro/frente_casa (noite)",
+   "prompt": "the front door and barred window of a small colorful house in Puebla, a star-shaped Christmas piñata hanging and a few candles on the step, at night, dark blue moonlight, deep shadows",
+   "seed": 139
+  },
+  "bairro-rua": {
+   "lugar": "bairro/rua (noite)",
+   "prompt": "a narrow street of an old neighborhood in Puebla, Mexico, colorful one-story houses with papel picado banners strung across the street, at night, dark blue moonlight, deep shadows",
+   "seed": 146
+  },
+  "bairro-frente_casa-dia": {
+   "lugar": "bairro/frente_casa (dia)",
+   "prompt": "the front door and barred window of a small colorful house in Puebla, a star-shaped Christmas piñata hanging and a few candles on the step, in pale overcast daylight",
+   "seed": 153
+  },
+  "bairro-rua-dia": {
+   "lugar": "bairro/rua (dia)",
+   "prompt": "a narrow street of an old neighborhood in Puebla, Mexico, colorful one-story houses with papel picado banners strung across the street, in pale overcast daylight",
+   "seed": 160
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a modest living room in an old house in Puebla, a nativity scene, an old sofa and a landline phone, at night, dark blue moonlight, deep shadows",
+   "seed": 167
+  },
+  "bairro-poste": {
+   "lugar": "bairro/poste (noite)",
+   "prompt": "a street corner in Puebla under a single old street lamp, papel picado banners above, at night, dark blue moonlight, deep shadows",
+   "seed": 174
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a simple bedroom in an old Mexican house with a bed, a crucifix and a window, at night, dark blue moonlight, deep shadows",
+   "seed": 181
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a living room window with iron bars looking out to a narrow Mexican street, a nativity scene on the windowsill, at night, dark blue moonlight, deep shadows",
+   "seed": 188
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the inside of a heavy old wooden front door of a Mexican house, a metal latch and a doorknob, at night, dark blue moonlight, deep shadows",
+   "seed": 195
+  }
+ }
+}
