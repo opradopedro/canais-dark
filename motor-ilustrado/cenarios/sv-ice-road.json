@@ -1,0 +1,43 @@
+{
+ "mundo": "sv-ice-road",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 51,
+ "cenarios": {
+  "estrada-meio": {
+   "lugar": "estrada/meio (noite)",
+   "prompt": "a plowed ice road across a huge frozen lake in northern Canada, snowbanks on both sides, a big truck's headlights on the ice, black sky, at night, dark blue moonlight, deep shadows",
+   "seed": 116
+  },
+  "estrada-acostamento": {
+   "lugar": "estrada/acostamento (noite)",
+   "prompt": "the snowbank at the edge of an ice road on a frozen lake, cracks in the blue-black ice, at night, dark blue moonlight, deep shadows",
+   "seed": 123
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "inside a cramped truck cab at night, the dashboard glowing, a CB radio, frost on the windshield, the ice road in the headlights, at night, dark blue moonlight, deep shadows",
+   "seed": 130
+  },
+  "estrada-vindo-dia": {
+   "lugar": "estrada/vindo (dia)",
+   "prompt": "an ice road over a frozen lake stretching toward the viewer, reflector poles in the snow, endless flat ice, in pale overcast daylight",
+   "seed": 137
+  },
+  "estrada-ponto-dia": {
+   "lugar": "estrada/ponto (dia)",
+   "prompt": "a small lonely weigh station cabin with a radio antenna at the shore of a frozen lake, trucks parked in the snow, in pale overcast daylight",
+   "seed": 144
+  },
+  "estrada-ponto": {
+   "lugar": "estrada/ponto (noite)",
+   "prompt": "a small lonely weigh station cabin with a radio antenna at the shore of a frozen lake, trucks parked in the snow, at night, dark blue moonlight, deep shadows",
+   "seed": 151
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "a truck driver's side door window from inside the cab, frost on the glass, darkness outside, at night, dark blue moonlight, deep shadows",
+   "seed": 158
+  }
+ }
+}
