@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02T23:13:06Z",
+ "gerado": "2026-12-03T00:13:25Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -190,7 +190,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7714755817580334356",
      "quando": "2026-12-02T17:12:51+00:00",
-     "views": 47,
+     "views": 60,
      "likes": 2,
      "comentarios": 0,
      "compart": 0
@@ -201,7 +201,7 @@
     "curtidas": 87,
     "videos": 19
    },
-   "views": 1741
+   "views": 1754
   },
   "cl": {
    "handle": "oldtales.retold",
@@ -402,7 +402,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7714755860962020629",
      "quando": "2026-12-02T17:12:51+00:00",
-     "views": 89,
+     "views": 92,
      "likes": 2,
      "comentarios": 0,
      "compart": 0
@@ -413,7 +413,7 @@
     "curtidas": 95,
     "videos": 20
    },
-   "views": 3283
+   "views": 3286
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -794,18 +794,28 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7714817740283874580",
      "quando": "2026-12-02T21:14:28+00:00",
-     "views": 20,
+     "views": 27,
      "likes": 0,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "-IHwPWcgvvg",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7714848813436914945",
+     "quando": "2026-12-02T23:14:06+00:00",
+     "views": 40,
+     "likes": 2,
      "comentarios": 0,
      "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 7,
-    "curtidas": 183,
-    "videos": 38
+    "curtidas": 185,
+    "videos": 39
    },
-   "views": 5145
+   "views": 5192
   },
   "sv": {
    "handle": "siganllost.tales",
@@ -936,7 +946,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@siganllost.tales/video/7714755757253741825",
      "quando": "2026-12-02T17:12:51+00:00",
-     "views": 62,
+     "views": 67,
      "likes": 0,
      "comentarios": 0,
      "compart": 0
@@ -947,7 +957,7 @@
     "curtidas": 25,
     "videos": 14
    },
-   "views": 917
+   "views": 922
   }
  }
 }
