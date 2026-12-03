@@ -1,11 +1,12 @@
 {
- "titulo": "3 relatos de terror para escuchar en la oscuridad",
- "descricao": "1. El autobús de las tres\n2. Lo que espera debajo del carro\n3. La cama catorce",
- "capa_texto": "3 RELATOS DE TERROR",
+ "titulo": "4 relatos de terror para escuchar en la oscuridad",
+ "descricao": "1. El autobús de las tres\n2. Lo que espera debajo del carro\n3. La cama catorce\n4. Los descalzos del parque",
+ "capa_texto": "4 RELATOS DE TERROR",
  "series": [
   "autobus-tres",
   "debajo-carro",
-  "cama-catorce"
+  "cama-catorce",
+  "los-del-parque"
  ],
  "partes": [
   {
@@ -49,11 +50,30 @@
    "youtube": "NOR79swBmk4",
    "estado": "publicado",
    "rotulo": ""
+  },
+  {
+   "codigo": "HM059",
+   "roteiro": "hora-muerta/stories/059-los-del-parque-1.json",
+   "youtube": "xXZfDnNs0Vo",
+   "estado": "publicado",
+   "rotulo": "Los descalzos del parque"
+  },
+  {
+   "codigo": "HM060",
+   "roteiro": "hora-muerta/stories/060-los-del-parque-2.json",
+   "youtube": "koefpq7WEzc",
+   "estado": "publicado",
+   "rotulo": ""
   }
  ],
  "liberar_em": "2026-12-01T07:53:55Z",
- "curto": {
+ "aumentado": {
   "previsto_min": 9.6,
   "quando": "2026-12-01T18:05:54Z"
+ },
+ "feito": {
+  "youtube": "JCrRq8xcRKI",
+  "quando": "2026-12-03T19:04:26Z",
+  "obs": "ja estava no canal; nao montado de novo"
  }
 }
