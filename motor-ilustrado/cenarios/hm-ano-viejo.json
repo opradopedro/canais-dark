@@ -1,0 +1,83 @@
+{
+ "mundo": "hm-ano-viejo",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 57,
+ "cenarios": {
+  "bairro-frente_casa": {
+   "lugar": "bairro/frente_casa (noite)",
+   "prompt": "the small front porch of a humble house in Quito, Ecuador, a life-size sawdust New Year's effigy doll in an old man's shirt and hat sitting on a plastic chair, a cardboard mask for a face, at night, dark blue moonlight, deep shadows",
+   "seed": 113
+  },
+  "bairro-rua": {
+   "lugar": "bairro/rua (noite)",
+   "prompt": "a steep narrow street in Quito, Ecuador, Andes mountains behind, dozens of life-size sawdust New Year's effigy dolls with cardboard masks sitting along the sidewalks, at night, dark blue moonlight, deep shadows",
+   "seed": 120
+  },
+  "bairro-frente_casa-dia": {
+   "lugar": "bairro/frente_casa (dia)",
+   "prompt": "the small front porch of a humble house in Quito, Ecuador, a life-size sawdust New Year's effigy doll in an old man's shirt and hat sitting on a plastic chair, a cardboard mask for a face, in pale overcast daylight",
+   "seed": 127
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "a humble living room in Quito, Ecuador, an old sofa, a framed photo of a middle-aged man with a black ribbon, a candle lit in front of it, in pale overcast daylight",
+   "seed": 134
+  },
+  "casa_interior-cozinha-dia": {
+   "lugar": "casa_interior/cozinha (dia)",
+   "prompt": "a humble kitchen in Quito, Ecuador, a wooden family table with four chairs, one chair with a man's old jacket on the back, a religious calendar on the wall, in pale overcast daylight",
+   "seed": 141
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "the inside of the front door of a humble house in Quito, Ecuador, a small entry with a coat hook and a little table, in pale overcast daylight",
+   "seed": 148
+  },
+  "bairro-rua-dia": {
+   "lugar": "bairro/rua (dia)",
+   "prompt": "a steep narrow street in Quito, Ecuador, Andes mountains behind, dozens of life-size sawdust New Year's effigy dolls with cardboard masks sitting along the sidewalks, in pale overcast daylight",
+   "seed": 155
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a small bedroom in Quito, Ecuador, a single bed, a window with a view of the street, at night, dark blue moonlight, deep shadows",
+   "seed": 162
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the inside of the front door of a humble house in Quito, Ecuador, a small entry with a coat hook and a little table, at night, dark blue moonlight, deep shadows",
+   "seed": 169
+  },
+  "casa_interior-cozinha": {
+   "lugar": "casa_interior/cozinha (noite)",
+   "prompt": "a humble kitchen in Quito, Ecuador, a wooden family table with four chairs, one chair with a man's old jacket on the back, a religious calendar on the wall, at night, dark blue moonlight, deep shadows",
+   "seed": 176
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a humble living room in Quito, Ecuador, an old sofa, a framed photo of a middle-aged man with a black ribbon, a candle lit in front of it, at night, dark blue moonlight, deep shadows",
+   "seed": 127
+  },
+  "bairro-calcada-dia": {
+   "lugar": "bairro/calcada (dia)",
+   "prompt": "a cracked sidewalk in Quito, Ecuador, a row of life-size sawdust New Year's effigy dolls with cardboard masks sitting against a wall, in pale overcast daylight",
+   "seed": 148
+  },
+  "bairro-poste": {
+   "lugar": "bairro/poste (noite)",
+   "prompt": "a street corner in Quito, Ecuador under an old street lamp, a sawdust effigy doll slumped against the pole, at night, dark blue moonlight, deep shadows",
+   "seed": 162
+  },
+  "bairro-faixa": {
+   "lugar": "bairro/faixa (noite)",
+   "prompt": "the middle of a steep street in Quito, Ecuador, a pile of sawdust effigy dolls ready to be burned, firecrackers on the ground, at night, dark blue moonlight, deep shadows",
+   "seed": 169
+  },
+  "bairro-faixa-dia": {
+   "lugar": "bairro/faixa (dia)",
+   "prompt": "the middle of a steep street in Quito, Ecuador, a pile of sawdust effigy dolls ready to be burned, firecrackers on the ground, in pale overcast daylight",
+   "seed": 176
+  }
+ }
+}
