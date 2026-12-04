@@ -1,0 +1,53 @@
+{
+ "mundo": "hm-imitador",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 56,
+ "cenarios": {
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a small old apartment living room in Monterrey, Mexico, a worn sofa, a framed photo of an older woman with a black ribbon, a phone charging on a side table, at night, dark blue moonlight, deep shadows",
+   "seed": 119
+  },
+  "casa_interior-cozinha": {
+   "lugar": "casa_interior/cozinha (noite)",
+   "prompt": "a narrow dark apartment kitchen in Monterrey, Mexico, a small table, a fridge, a doorway to a dark hallway, at night, dark blue moonlight, deep shadows",
+   "seed": 126
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a small apartment bedroom in Monterrey, Mexico, a single bed, a phone glowing on the nightstand, a door with a key in the lock, at night, dark blue moonlight, deep shadows",
+   "seed": 133
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "a narrow apartment hallway with a closed bedroom door and an old brass doorknob, at night, dark blue moonlight, deep shadows",
+   "seed": 140
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "an apartment window with thin curtains over a quiet street in Monterrey, Mexico, at night, dark blue moonlight, deep shadows",
+   "seed": 147
+  },
+  "bairro-frente_casa": {
+   "lugar": "bairro/frente_casa (noite)",
+   "prompt": "the ground-floor apartment door of an old building in Monterrey, Mexico, a potted plant and a doormat, at night, dark blue moonlight, deep shadows",
+   "seed": 140
+  },
+  "casa_interior-janela-dia": {
+   "lugar": "casa_interior/janela (dia)",
+   "prompt": "an apartment window with thin curtains over a quiet street in Monterrey, Mexico, in pale overcast daylight",
+   "seed": 154
+  },
+  "casa_interior-quarto-dia": {
+   "lugar": "casa_interior/quarto (dia)",
+   "prompt": "a small apartment bedroom in Monterrey, Mexico, a single bed, a phone glowing on the nightstand, a door with a key in the lock, in pale overcast daylight",
+   "seed": 161
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "a narrow apartment hallway with a closed bedroom door and an old brass doorknob, in pale overcast daylight",
+   "seed": 168
+  }
+ }
+}
