@@ -1,0 +1,315 @@
+{
+ "codigo": "YB094",
+ "formato": "Curiosidade",
+ "mundo": "riacho",
+ "autor": "claude",
+ "origem": "autoral. Fatos: a ponte perde calor por cima e por baixo e não recebe o calor guardado no solo, então congela antes da estrada (placa 'Bridge ices before road'); sal e sistemas de aspersão automática de anticongelante em pontes https://www.weather.gov/safety/winter-ice-frost ; https://en.wikipedia.org/wiki/Black_ice",
+ "titulo": "Why bridges freeze before the road 🧊 #engineering #shorts",
+ "capa": "BRIDGE ICES FIRST",
+ "descripcion": "That 'Bridge ices before road' sign is right. A road is warmed all night by the ground under it. A bridge loses heat from the top and the bottom, and nothing warms it back.\n\nWhat should we explain next?\n\n#engineering #winter #bridge #blackice #shorts",
+ "tags": [
+  "bridge",
+  "black ice",
+  "winter driving",
+  "road safety",
+  "heat",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "bridge ices",
+  "same",
+  "ground",
+  "warmth",
+  "hangs",
+  "from below",
+  "both sides",
+  "black ice",
+  "no grip",
+  "salt",
+  "slow down"
+ ],
+ "lineas": [
+  {
+   "texto": "That sign that says bridge ices before road? It's telling the truth.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "On a cold night, the road and the bridge get the same freezing air.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But the road has something the bridge doesn't: the ground underneath it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Dirt stores the warmth of the day, and slowly gives it back to the road all night.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A bridge just hangs in the air.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Cold wind hits the deck from above, and from below too.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So it loses heat from both sides, and nothing warms it back up.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And a thin deck gives up its heat fast.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The bridge can drop below freezing while the road beside it is just wet.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then a little rain or fog turns into black ice, a clear layer you can't see.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "You drive off the road onto the bridge, and your tires suddenly have no grip.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Even the steel joint in the deck shows the cold: it opens wider when it freezes.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's why road crews salt the bridges first.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Some bridges even have sensors that spray de-icer by themselves.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So when you see that sign, slow down before the bridge, not on it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "ponte",
+    "agua": -1.6,
+    "rotulo": "BRIDGE ICES BEFORE ROAD",
+    "cor": "white",
+    "carro": 1
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "vale",
+    "agua": -1.6,
+    "calor": -0.5
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "vale",
+    "agua": -1.6,
+    "calor": -0.5,
+    "marcas": [
+     {
+      "t": "Warm ground",
+      "x": -8,
+      "y": -1
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "vale",
+    "agua": -1.6,
+    "calor": -0.5,
+    "rotulo": "GROUND = HEATER",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "ponte",
+    "agua": -1.6,
+    "calor": -0.8
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "deck",
+    "agua": -1.6,
+    "calor": -0.8,
+    "rotulo": "COLD FROM 2 SIDES",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "deck",
+    "agua": -1.6,
+    "calor": -1
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "deck",
+    "agua": -1.6,
+    "calor": -1
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "ponte",
+    "agua": -1.6,
+    "calor": -1,
+    "chuva": 0.3
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "deck",
+    "agua": -1.6,
+    "calor": -1,
+    "chuva": 0.5,
+    "rotulo": "BLACK ICE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "carro",
+    "agua": -1.6,
+    "carro": 1,
+    "calor": -1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "deck",
+    "agua": -1.6,
+    "junta": 1,
+    "calor": [
+     0,
+     -1
+    ],
+    "rotulo": "JOINT OPENS"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "ponte",
+    "agua": -1.6,
+    "calor": -1,
+    "rotulo": "SALT FIRST",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "deck",
+    "agua": -1.6,
+    "calor": -1,
+    "cor": "green",
+    "rotulo": "AUTO DE-ICER"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "ponte",
+    "agua": -1.6,
+    "carro": 1,
+    "calor": -1
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "riacho",
+   "p": {
+    "ponte": "pilar",
+    "foco": "ponte",
+    "agua": -1.6
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "certo",
+   "linea": 3,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 5,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 12,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

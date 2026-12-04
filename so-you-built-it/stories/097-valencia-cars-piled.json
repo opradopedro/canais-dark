@@ -1,0 +1,375 @@
+{
+ "codigo": "YB097",
+ "formato": "Curiosidade",
+ "mundo": "cidade",
+ "autor": "claude",
+ "origem": "gringa: Espanha. DANA de Valência, 29/10/2024: em Chiva ~490 mm em 8 h (quase um ano de chuva), o barranco del Poyo transbordou, 220+ mortos na região, ~120 mil veículos perdidos; carro começa a boiar com ~30 cm de água corrente e é arrastado com ~60 cm https://en.wikipedia.org/wiki/2024_Spanish_floods ; https://www.weather.gov/safety/flood-turn-around-dont-drown",
+ "titulo": "Why Spain's flood piled cars up like toys 🇪🇸 #engineering #shorts",
+ "capa": "CARS FLOAT AT 30 CM",
+ "descripcion": "In October 2024, almost a year of rain fell in 8 hours near Valencia. A dry ravine overflowed into the towns, and more than 100,000 cars were swept away and piled up. Here's why cars float so easily.\n\nWhat should we explain next?\n\n#engineering #flood #valencia #spain #shorts",
+ "tags": [
+  "valencia",
+  "spain",
+  "flood",
+  "dana",
+  "cars",
+  "flash flood",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "Spain",
+  "Valencia",
+  "eight hours",
+  "ravine",
+  "overflowed",
+  "storm drains",
+  "thirty centimeters",
+  "sixty",
+  "sealed boxes",
+  "jammed",
+  "turn around"
+ ],
+ "lineas": [
+  {
+   "texto": "In Spain, a flood piled cars up in the streets like toys. Here's how.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "October 2024, near Valencia. A storm parked over the hills and didn't move.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In one town, almost a year's worth of rain fell in eight hours.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "All that water rushed into a ravine that's usually bone dry.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The ravine overflowed, and poured into the towns downstream, at night.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Storm drains are built for normal rain, not for this.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "They filled in minutes, and the water kept rising.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Here's the scary part. A car can start to float in about thirty centimeters of moving water.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "At sixty, the current can carry it away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Cars are sealed boxes full of air, sitting on rubber tires.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The water pushed thousands of them down the streets.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When it slowed, they jammed together in corners, tunnels and garages.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "More than one hundred thousand cars were destroyed.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "More than two hundred people died, many inside cars and garages.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the rule is simple. If the road is flooded, turn around.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "alaga": 0.5,
+    "boia": 1,
+    "sujo": 1,
+    "rotulo": "VALENCIA, 2024",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral",
+    "chuva": 1
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "chuva": 1,
+    "rotulo": "1 YEAR IN 8 HOURS",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": [
+     0,
+     0.1
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": [
+     0.1,
+     0.3
+    ],
+    "sujo": 1
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "sub",
+    "chuva": 1,
+    "galeria_cheia": [
+     0.3,
+     1
+    ],
+    "alaga": 0.3
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "chuva": 1,
+    "galeria_cheia": 1,
+    "alaga": [
+     0.3,
+     0.5
+    ],
+    "sujo": 1
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "alaga": 0.35,
+    "boia": [
+     0,
+     0.5
+    ],
+    "sujo": 1,
+    "rotulo": "30 CM: FLOATS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "alaga": 0.6,
+    "boia": [
+     0.5,
+     1
+    ],
+    "sujo": 1,
+    "rotulo": "60 CM: SWEPT AWAY",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "alaga": 0.6,
+    "boia": 1,
+    "sujo": 1
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 6,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral",
+    "alaga": 0.6,
+    "boia": 1,
+    "sujo": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 6,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "alaga": [
+     0.6,
+     0.2
+    ],
+    "boia": 1,
+    "sujo": 1,
+    "engarrafa": 1
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 6,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral",
+    "alaga": 0.1,
+    "engarrafa": 1,
+    "rotulo": "100,000+ CARS"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 6,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "alaga": 0.1,
+    "sujo": 0.6
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "alaga": 0.3,
+    "rotulo": "TURN AROUND",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 4,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 14,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

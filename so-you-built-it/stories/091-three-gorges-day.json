@@ -1,0 +1,349 @@
+{
+ "codigo": "YB091",
+ "formato": "Curiosidade",
+ "mundo": "riacho",
+ "autor": "claude",
+ "origem": "gringa: China. Fatos: NASA (Benjamin Fong Chao, 2005): os ~39 trilhões de kg de água da represa das Três Gargantas, 175 m acima do nível do mar, alongam o dia em ~0,06 microssegundo e deslocam o polo ~2 cm; o terremoto de Sumatra (2004) encurtou o dia em ~2,68 µs https://www.nasa.gov/news-release/nasa-details-earthquake-effects-on-the-climate/ ; https://en.wikipedia.org/wiki/Three_Gorges_Dam",
+ "titulo": "China built a dam that made your day longer 🇨🇳 #engineering #shorts",
+ "capa": "IT SLOWED THE EARTH",
+ "descripcion": "The Three Gorges Dam holds about 39 trillion kilograms of water 175 meters above sea level. NASA calculated that moving that much mass made every day about 0.06 microseconds longer.\n\nWhat should we explain next?\n\n#engineering #dam #china #physics #shorts",
+ "tags": [
+  "dam",
+  "three gorges dam",
+  "china",
+  "earth rotation",
+  "physics",
+  "nasa",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "longer",
+  "Three Gorges",
+  "six hundred",
+  "thirty-nine trillion",
+  "figure skater",
+  "slower",
+  "NASA",
+  "two centimeters",
+  "Sumatra",
+  "your day"
+ ],
+ "lineas": [
+  {
+   "texto": "China built a dam so big it made every day on Earth a tiny bit longer.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "This is the Three Gorges Dam, on the Yangtze River.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It's over two kilometers long, and about one hundred and eighty meters tall.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Behind it, the river backs up into a lake more than six hundred kilometers long.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's thirty-nine trillion kilograms of water, held one hundred and seventy-five meters up.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now picture a figure skater spinning on the ice.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Arms in, she spins faster. Arms out, she slows down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Earth works the same way with its mass.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Lift that much water up and away from the center, and the planet spins a little slower.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "NASA did the math. Every day got about zero point zero six microseconds longer.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's sixty billionths of a second. You will never feel it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The same water also nudged Earth's pole by about two centimeters.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Big earthquakes do it too. The 2004 Sumatra quake shortened the day by almost three microseconds.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Every time a reservoir fills or empties, the length of the day shifts a tiny bit.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So yes, one dam in China changed the length of your day.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.6,
+    "foco": "represa",
+    "rotulo": "THREE GORGES DAM"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.6,
+    "foco": "jusante"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.6,
+    "foco": "crista",
+    "marcas": [
+     {
+      "t": "181 m tall",
+      "x": 0,
+      "y": 3.2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": [
+     3.0,
+     3.8
+    ],
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "represa",
+    "empurra": 1,
+    "rotulo": "39 TRILLION KG",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "crista",
+    "rotulo": "ARMS OUT = SLOWER"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "represa",
+    "empurra": 1,
+    "rotulo": "MASS MOVED UP",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "crista",
+    "rotulo": "+0.06 MICROSECONDS"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "crista"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "jusante",
+    "rotulo": "POLE MOVED 2 CM"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": [
+     3.8,
+     3.2
+    ],
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.8,
+    "foco": "crista"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

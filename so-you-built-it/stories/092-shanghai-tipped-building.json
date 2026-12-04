@@ -1,0 +1,338 @@
+{
+ "codigo": "YB092",
+ "formato": "Curiosidade",
+ "mundo": "terreno",
+ "autor": "claude",
+ "origem": "gringa: China. Prédio de 13 andares do condomínio Lotus Riverside, Xangai, tombou inteiro em 27/06/2009: garagem escavada ~4,6 m de um lado, terra empilhada ~10 m do outro, perto do rio Dianpu, estacas quebraram; 1 operário morreu https://en.wikipedia.org/wiki/Lotus_Riverside",
+ "titulo": "A building in Shanghai fell over in one piece 🇨🇳 #engineering #shorts",
+ "capa": "IT FELL IN ONE PIECE",
+ "descripcion": "In June 2009, a new 13-story apartment building in Shanghai tipped over almost intact. The cause wasn't the building, it was the dirt dug out on one side and piled up on the other.\n\nWhat should we explain next?\n\n#engineering #building #shanghai #foundation #shorts",
+ "tags": [
+  "building collapse",
+  "shanghai",
+  "lotus riverside",
+  "foundation",
+  "piles",
+  "soil",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "one piece",
+  "2009",
+  "domino",
+  "dirt",
+  "soft",
+  "five meters",
+  "ten meters",
+  "giant foot",
+  "sideways",
+  "snapped",
+  "watch"
+ ],
+ "lineas": [
+  {
+   "texto": "In Shanghai, a brand new thirteen-story building fell over in one piece.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "June 2009. The apartments were almost finished. Nobody lived there yet.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It didn't crumble. It tipped onto its side like a domino, almost undamaged.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So what pushed it over? The dirt next to it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The building stood on concrete piles in soft, wet clay, next to a river.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "On one side, workers dug a pit almost five meters deep for a garage.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "On the other side, they piled the dug-up dirt about ten meters high.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That pile pressed down on the soft clay like a giant foot.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The clay squeezed sideways, toward the empty pit.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And it shoved the bottom of the building along with it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Days of heavy rain made the clay even softer.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The piles were built to carry weight down, not a push from the side. They snapped.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The base slid toward the pit, and the top fell the other way.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "One worker died, and the whole complex had to be checked and reinforced.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Today, engineers watch the dirt piles next to a dig as closely as the dig itself.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "predio",
+    "inclina": [
+     0,
+     80
+    ],
+    "rotulo": "SHANGHAI, 2009",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "geral"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "predio",
+    "inclina": [
+     0,
+     80
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "predio",
+    "rotulo": "THE DIRT",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "fundo",
+    "lencol": -1.5,
+    "marcas": [
+     {
+      "t": "Soft clay",
+      "x": 4,
+      "y": -3
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "fundo",
+    "lencol": -1.5,
+    "marcas": [
+     {
+      "t": "Garage pit",
+      "x": -6,
+      "y": -1
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "fundo",
+    "lencol": -1.5,
+    "peso": 1,
+    "marcas": [
+     {
+      "t": "10 m dirt pile",
+      "x": 6,
+      "y": 1
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "fundo",
+    "lencol": -1.5,
+    "peso": 1,
+    "carga": 1
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "fundo",
+    "lencol": -1.5,
+    "carga": 1,
+    "rotulo": "CLAY SQUEEZES",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "fundo",
+    "carga": 1,
+    "inclina": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "predio",
+    "chuva": 1,
+    "inclina": 3,
+    "lencol": -0.5
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "fundo",
+    "inclina": [
+     3,
+     8
+    ],
+    "rotulo": "PILES SNAP",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "predio",
+    "inclina": [
+     8,
+     80
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "geral",
+    "inclina": 80
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "fundo",
+    "rotulo": "WATCH THE PILE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "estacas": 8.5,
+    "foco": "geral"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 14,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

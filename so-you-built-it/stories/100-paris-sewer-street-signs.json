@@ -1,0 +1,355 @@
+{
+ "codigo": "YB100",
+ "formato": "Curiosidade",
+ "mundo": "cidade",
+ "autor": "claude",
+ "origem": "gringa: França. Esgotos de Paris: ~2.600 km de galerias, a maior parte construída por Eugène Belgrand sob Haussmann a partir de 1850; cada galeria tem placa com o nome da rua de cima e números das casas; canos de água potável e não potável correm dentro delas; Musée des égouts reaberto em 2021 https://en.wikipedia.org/wiki/Paris_Sewer_Museum ; https://en.wikipedia.org/wiki/Eug%C3%A8ne_Belgrand",
+ "titulo": "Under Paris, the sewers have street signs 🇫🇷 #engineering #shorts",
+ "capa": "SEWERS WITH STREET NAMES",
+ "descripcion": "Paris has about 2,600 km of sewer tunnels, and each one has a sign with the name of the street above it. Most were built from the 1850s, after deadly cholera outbreaks, and they still work today.\n\nWhat should we explain next?\n\n#engineering #paris #sewer #history #shorts",
+ "tags": [
+  "paris",
+  "sewer",
+  "france",
+  "belgrand",
+  "haussmann",
+  "history",
+  "city",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "street signs",
+  "two thousand six hundred",
+  "gutters",
+  "Seine",
+  "Cholera",
+  "Belgrand",
+  "walk through",
+  "own pipe",
+  "clever",
+  "blue sign",
+  "drinking water",
+  "museum"
+ ],
+ "lineas": [
+  {
+   "texto": "Under Paris, there's a second city, and it even has street signs.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "These are the sewers. About two thousand six hundred kilometers of tunnels.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Before them, Paris dumped its waste into open gutters in the middle of the street.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Everything ended up in the Seine, the same river people drank from.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Cholera outbreaks killed tens of thousands of Parisians.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So in the 1850s, an engineer named Eugène Belgrand went underground.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "He built tunnels big enough for a person to walk through, under almost every street.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Every building got its own pipe into the tunnel below it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And here's the clever part. Each tunnel follows the street right above it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So each one got a blue sign, with the same street name, and even the house numbers.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A worker underground always knows exactly which building he's under.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The tunnels also carry drinking water pipes, hanging on the walls.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "No digging up the street to fix a pipe. You just walk to it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Most of the system is more than a hundred years old, and it still works.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "You can even visit it. Paris has a sewer museum.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "esgoto",
+    "rotulo": "PARIS",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "sub",
+    "rotulo": "2,600 KM"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 0,
+    "ligacoes": 0,
+    "foco": "rua",
+    "valeta": 1,
+    "sujo": 0.8,
+    "moscas": 0.8
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 0,
+    "ligacoes": 0,
+    "foco": "rua",
+    "valeta": 1,
+    "sujo": 1,
+    "moscas": 1,
+    "rotulo": "INTO THE RIVER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 0,
+    "ligacoes": 0,
+    "foco": "rua",
+    "valeta": 1,
+    "sujo": 1,
+    "rotulo": "CHOLERA",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": [
+     0,
+     1
+    ],
+    "ligacoes": 0,
+    "foco": "sub"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "esgoto",
+    "esgoto_nivel": 0.3
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "sub",
+    "esgoto_nivel": 0.3,
+    "rotulo": "ONE PIPE PER HOUSE"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "sub",
+    "esgoto_nivel": 0.3,
+    "pv": 1
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "esgoto",
+    "esgoto_nivel": 0.3,
+    "rotulo": "STREET SIGNS",
+    "cor": "green",
+    "marcas": [
+     {
+      "t": "Rue de Rivoli",
+      "x": -3.2,
+      "y": -3.6
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "esgoto",
+    "esgoto_nivel": 0.3,
+    "pv": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "sub",
+    "agua": 1,
+    "esgoto_nivel": 0.3,
+    "rotulo": "WATER PIPES INSIDE"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "sub",
+    "agua": 1,
+    "pv": 1,
+    "cor": "green",
+    "rotulo": "NO DIGGING"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "geral",
+    "agua": 1,
+    "esgoto_nivel": 0.3,
+    "tratamento": 1
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "esgoto",
+    "agua": 1,
+    "pv": 1
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "esgoto": 1,
+    "ligacoes": 1,
+    "foco": "geral",
+    "agua": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 3,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 12,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

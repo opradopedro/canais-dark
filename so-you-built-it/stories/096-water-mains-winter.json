@@ -1,0 +1,358 @@
+{
+ "codigo": "YB096",
+ "formato": "Curiosidade",
+ "mundo": "cidade",
+ "autor": "claude",
+ "origem": "autoral. Fatos: rompimentos de adutoras aumentam no inverno (solo congela e se move, ferro fundido antigo é frágil, a água fria contrai o cano, golpe de aríete quando uma válvula fecha rápido); canos novos de PVC/PEAD e ferro dúctil flexionam https://en.wikipedia.org/wiki/Water_hammer ; https://www.awwa.org/",
+ "titulo": "Why water pipes burst under the street in winter 🧊 #engineering #shorts",
+ "capa": "WINTER BREAKS PIPES",
+ "descripcion": "Water main breaks spike every winter. Old cast iron pipes get cold and brittle, frozen soil pushes on them, and one valve closed too fast sends a pressure wave that cracks them.\n\nWhat should we explain next?\n\n#engineering #winter #water #pipes #shorts",
+ "tags": [
+  "water main",
+  "burst pipe",
+  "winter",
+  "water hammer",
+  "cast iron",
+  "city",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "winter",
+  "meter and a half",
+  "cast iron",
+  "cold",
+  "shrinks",
+  "squeezes",
+  "valve",
+  "pressure wave",
+  "cracks",
+  "sinks",
+  "fountain",
+  "plastic",
+  "valves"
+ ],
+ "lineas": [
+  {
+   "texto": "Every winter, cities get hundreds of water main breaks. Here's why.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Under your street runs a water pipe, about a meter and a half down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Many of them are old cast iron, laid fifty or a hundred years ago.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When winter comes, the cold sinks slowly into the ground.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The water in the pipe gets colder, and the iron shrinks a little.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Frozen soil swells, and squeezes the pipe from the sides.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then someone across town closes a valve too fast.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The water slams to a stop, and a pressure wave races down the pipe.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Brittle iron can't stretch. It cracks.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Water rushes into the dirt and washes it away, right under the asphalt.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Sometimes the street just sinks.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Sometimes it erupts like a fountain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's why repair crews are busiest from December to February.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Newer pipes are plastic or ductile iron, which bend instead of snapping.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And valves on every block let crews shut off one street, not a whole neighborhood.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So if your street floods in January, the cold did half the work.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "rua",
+    "estoura": [
+     0,
+     1
+    ],
+    "rotulo": "WATER MAIN BREAK",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano",
+    "rotulo": "OLD CAST IRON"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "sub",
+    "marcas": [
+     {
+      "t": "Frozen soil",
+      "x": 0,
+      "y": -1
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano",
+    "pressao": 0.4
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano",
+    "rotulo": "SOIL SQUEEZES",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano",
+    "registro": 1
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano",
+    "registro": 1,
+    "pressao": 1,
+    "rotulo": "WATER HAMMER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano",
+    "pressao": 1,
+    "vaza": [
+     0,
+     0.6
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "sub",
+    "vaza": [
+     0.6,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "rua",
+    "vaza": 1,
+    "buraco": [
+     0,
+     0.6
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "rua",
+    "estoura": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "rua",
+    "buraco": 0.6,
+    "rotulo": "DEC TO FEB"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano",
+    "rotulo": "BENDS, DOESN'T SNAP",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "cano",
+    "registro": 1,
+    "anel": 1,
+    "cor": "green",
+    "rotulo": "VALVES"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "geral"
+   }
+  },
+  {
+   "linea": 16,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "agua": 1,
+    "foco": "geral"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 13,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 14,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 16,
+   "en": 0.05
+  }
+ ]
+}

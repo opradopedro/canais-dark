@@ -1,0 +1,362 @@
+{
+ "codigo": "YB102",
+ "formato": "Curiosidade",
+ "mundo": "campo",
+ "autor": "claude",
+ "origem": "autoral. Fatos: incêndios de chaminé se concentram no inverno; creosoto (alcatrão da fumaça de lenha úmida/fogo abafado) gruda no cano e pega fogo a mais de ~1000 °C; prevenção: lenha seca, limpeza anual, chapéu com tela, colar isolante; nos EUA ~25 mil incêndios de chaminé por ano (CSIA) https://en.wikipedia.org/wiki/Chimney_fire ; https://www.csia.org/",
+ "titulo": "Why chimney fires happen around Christmas 🔥 #engineering #shorts",
+ "capa": "THE FIRE INSIDE THE PIPE",
+ "descripcion": "Chimney fires peak in the coldest weeks of winter. Wet wood and slow fires leave creosote, a black tar that coats the inside of the chimney, until one hot fire lights it.\n\nWhat should we explain next?\n\n#engineering #chimney #fire #winter #shorts",
+ "tags": [
+  "chimney fire",
+  "creosote",
+  "wood stove",
+  "fireplace",
+  "winter",
+  "fire safety",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "inside the chimney",
+  "tar",
+  "creosote",
+  "wet wood",
+  "coldest",
+  "big, hot fire",
+  "furnace",
+  "train",
+  "roof",
+  "twenty-five thousand",
+  "dry wood",
+  "every year",
+  "cap"
+ ],
+ "lineas": [
+  {
+   "texto": "The most dangerous fire in a house at Christmas isn't in the stove. It's inside the chimney.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When you burn wood, the smoke carries more than ash.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It carries tar and water vapor that cool down on the way up.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "They stick to the inside of the pipe as a black crust called creosote.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Wet wood makes much more of it. So does a slow, smoky fire kept low all night.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In the coldest weeks, people burn the most wood, and the crust gets thick.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then one night, someone builds a big, hot fire for the family.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The creosote ignites, and the chimney becomes a furnace.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It roars like a train. Sparks shoot out of the top onto the roof.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Where the pipe passes through the wood, the roof can catch fire.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In the United States alone, there are about twenty-five thousand chimney fires a year.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The fix is boring, and it works.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Burn only dry wood, split and stored for months.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Clean the chimney every year, before winter starts.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Add a cap with a screen, and an insulated collar where the pipe goes through the roof.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "fumaca": 0.6,
+    "fogo_chamine": [
+     0,
+     0.6
+    ],
+    "rotulo": "CHIMNEY FIRE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "dentro",
+    "fumaca": 0.5,
+    "tiragem": 1
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "fumaca": 0.5,
+    "tiragem": 1
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "fumaca": 0.5,
+    "creosoto": [
+     0,
+     0.5
+    ],
+    "rotulo": "CREOSOTE"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "dentro",
+    "fumaca": 0.8,
+    "creosoto": [
+     0.5,
+     0.9
+    ],
+    "rotulo": "WET WOOD",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "fumaca": 0.8,
+    "creosoto": 0.9
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "dentro",
+    "fumaca": 0.5,
+    "creosoto": 0.9
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "creosoto": 0.9,
+    "fogo_chamine": [
+     0,
+     1
+    ],
+    "faisca": 1,
+    "rotulo": "OVER 1,000 °C",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "fogo_chamine": 1,
+    "faisca": 1
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "fogo_chamine": 1,
+    "teto_queima": [
+     0,
+     0.8
+    ],
+    "rotulo": "ROOF CATCHES",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "casa",
+    "fogo_chamine": 1,
+    "teto_queima": 0.8,
+    "rotulo": "~25,000 A YEAR"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "creosoto": 0
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "dentro",
+    "fumaca": 0.2,
+    "tiragem": 1,
+    "cor": "green",
+    "rotulo": "DRY WOOD"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "creosoto": [
+     0.6,
+     0
+    ],
+    "cor": "green",
+    "rotulo": "CLEAN IT YEARLY"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "chamine",
+    "chapeu": 1,
+    "colar": 1,
+    "cor": "green",
+    "rotulo": "CAP + COLLAR"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "campo",
+   "p": {
+    "interior": 1,
+    "fogo": "fogao",
+    "chamine": "alta",
+    "foco": "casa",
+    "chapeu": 1,
+    "colar": 1,
+    "fumaca": 0.3
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 12,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 14,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

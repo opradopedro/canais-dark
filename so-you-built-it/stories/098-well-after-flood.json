@@ -1,0 +1,368 @@
+{
+ "codigo": "YB098",
+ "formato": "Curiosidade",
+ "mundo": "campo",
+ "autor": "claude",
+ "origem": "autoral. Fatos: depois de enchente, poço raso pode receber água da superfície com esgoto de fossas e esterco; recomenda-se não beber, desinfetar com cloro (cloração de choque) e testar bactérias antes de voltar a usar https://www.cdc.gov/healthywater/emergency/drinking/private-wells.html",
+ "titulo": "Why you shouldn't drink your well water after a flood 💧 #engineering #shorts",
+ "capa": "DON'T DRINK IT YET",
+ "descripcion": "After a flood, a well can look perfectly clear and still be full of bacteria from septic tanks, outhouses and manure. Here's how the dirty water gets in, and how to make the well safe again.\n\nWhat should we explain next?\n\n#engineering #well #water #flood #shorts",
+ "tags": [
+  "well",
+  "water well",
+  "flood",
+  "drinking water",
+  "septic",
+  "farm",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "clear",
+  "few meters",
+  "filter",
+  "trickle",
+  "everything",
+  "overflows",
+  "manure",
+  "easiest way",
+  "bacteria",
+  "don't drink",
+  "chlorine",
+  "lab",
+  "far away"
+ ],
+ "lineas": [
+  {
+   "texto": "After a flood, the water from your well can look clear and still make you sick.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A well pulls water from the ground, a few meters below your feet.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Normally, the soil above it is a filter. Rain trickles down slowly, and gets cleaned on the way.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But a flood is not a trickle.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Water covers the whole farm, and it carries everything with it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The outhouse pit fills up and overflows.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Manure from the animals washes across the yard.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And all that dirty water looks for the easiest way down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Often, that's right along the outside of your well.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Bacteria don't change the color, the smell or the taste.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the first rule is: don't drink it, and don't cook with it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then you pour strong chlorine into the well and let it sit overnight.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "You pump it out until the smell of bleach is gone.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And you send a water sample to a lab before anyone drinks again.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's also why wells are built uphill and far away from the outhouse.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "rotulo": "LOOKS CLEAN",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "marcas": [
+     {
+      "t": "Groundwater",
+      "x": 8,
+      "y": -4.5
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "chuva": 0.3
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "geral",
+    "chuva": 1
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "geral",
+    "chuva": 1,
+    "rotulo": "FLOOD",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "privada",
+    "chuva": 1,
+    "enche": [
+     0.5,
+     1
+    ],
+    "moscas": 0.5
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "geral",
+    "chuva": 1,
+    "enche": 1
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "chuva": 1,
+    "enche": 1,
+    "contamina": [
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "chuva": 1,
+    "contamina": [
+     0.5,
+     1
+    ],
+    "rotulo": "STRAIGHT DOWN",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "contamina": 1
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "contamina": 1,
+    "rotulo": "DON'T DRINK",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "contamina": [
+     1,
+     0.3
+    ],
+    "cal": 1,
+    "rotulo": "SHOCK CHLORINE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "contamina": 0.3
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "poco",
+    "contamina": 0,
+    "rotulo": "TEST FIRST",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "geral",
+    "privada_x": [
+     4.2,
+     1
+    ],
+    "rotulo": "UPHILL, FAR AWAY",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "campo",
+   "p": {
+    "poco": 1,
+    "privada": 1,
+    "fossa_seca": 2,
+    "lencol": -4,
+    "foco": "geral"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 10,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 13,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

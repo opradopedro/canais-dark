@@ -1,0 +1,359 @@
+{
+ "codigo": "YB101",
+ "formato": "Curiosidade",
+ "mundo": "cidade",
+ "autor": "claude",
+ "origem": "autoral. Fatos: ruas têm abaulamento (inclinação transversal) de ~1,5% a 2% do eixo para as sarjetas; a água corre para a guia e entra na boca de lobo; rua plana empoça e a água infiltra no pavimento https://en.wikipedia.org/wiki/Cross_slope",
+ "titulo": "Why every street is higher in the middle 🛣️ #engineering #shorts",
+ "capa": "THE STREET IS A ROOF",
+ "descripcion": "Look closely and every street is a little higher in the middle, about 2 percent. It's shaped like a very flat roof, so rain runs to the curb and into the storm drain instead of sitting on the asphalt.\n\nWhat should we explain next?\n\n#engineering #road #rain #city #shorts",
+ "tags": [
+  "road",
+  "street",
+  "storm drain",
+  "rain",
+  "drainage",
+  "city",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [
+  "higher",
+  "flat roof",
+  "without",
+  "nowhere",
+  "puddles",
+  "soaks",
+  "cracks",
+  "two centimeters",
+  "sideways",
+  "curb",
+  "storm drain",
+  "roof for cars"
+ ],
+ "lineas": [
+  {
+   "texto": "Look closely, and almost every street is a little higher in the middle.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It's on purpose. The street is shaped like a very flat roof.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Here's what happens without it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "On a flat street, rain has nowhere to go. It just sits there.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Puddles grow in every dip, and cars spray it all over the sidewalk.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Worse, the standing water slowly soaks into the asphalt.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then it freezes, or trucks pound it, and the road cracks apart.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So engineers tilt each half of the street, about two centimeters for every meter.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "You barely notice it when you drive. But water does.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Rain hits the middle and runs sideways, down to the curb.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The curb works like a gutter on a roof. It guides the water along.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Every so often, there's an opening in the curb: the storm drain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The water drops in, and flows away through a big pipe under the street.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The middle of the road stays dry, and the asphalt lasts years longer.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So that hump in the road isn't sloppy work. It's a roof for cars.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 1,
+    "rotulo": "HIGHER IN THE MIDDLE"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 1,
+    "marcas": [
+     {
+      "t": "2% slope",
+      "x": 2.5,
+      "y": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 0
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 0,
+    "chuva": 1,
+    "alaga": [
+     0,
+     0.15
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 0,
+    "chuva": 1,
+    "alaga": 0.2,
+    "rotulo": "PUDDLES",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "sub",
+    "abaulado": 0,
+    "chuva": 1,
+    "alaga": 0.2
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 0,
+    "alaga": 0.2,
+    "rotulo": "CRACKS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": [
+     0,
+     1
+    ],
+    "rotulo": "2 CM PER METER",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 1,
+    "chuva": 0.6
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 1,
+    "chuva": 1,
+    "rotulo": "TO THE CURB"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 1,
+    "chuva": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 1,
+    "chuva": 1,
+    "rotulo": "STORM DRAIN",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "sub",
+    "abaulado": 1,
+    "chuva": 1,
+    "galeria_cheia": 0.5
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "abaulado": 1,
+    "chuva": 0.5
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral",
+    "abaulado": 1
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral",
+    "abaulado": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}
