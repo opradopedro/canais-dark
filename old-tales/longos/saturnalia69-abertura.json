@@ -1,0 +1,368 @@
+{
+ "formato": "Day",
+ "tema": "calmo",
+ "paleta": "roma",
+ "piano": 0,
+ "origem": "autoral (a Saturnália de 17 a 23 de dezembro do ano 69, quando o exército de Vespasiano tomou Roma no meio da festa). Fontes: Tácito, Histórias III 67-86 https://www.gutenberg.org/files/16927/16927.txt ; Suetônio, Vitélio 15-17",
+ "serie": "saturnalia69",
+ "serie_titulo": "Saturnalia, 69 AD | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "history",
+  "ancient rome",
+  "saturnalia",
+  "year of the four emperors",
+  "vitellius",
+  "vespasian",
+  "roman history",
+  "tacitus",
+  "true story",
+  "story time"
+ ],
+ "codigo": "CL078A",
+ "parte": 0,
+ "titulo": "Saturnalia, 69 AD (abertura do longo)",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#8a7a5a"
+  },
+  "senador": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#e8e2d4"
+  },
+  "lucia": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#6a3a4a"
+  },
+  "vitelio": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#5a2a6a"
+  },
+  "domiciano": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#ece6da"
+  },
+  "sabino": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a5a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "soldado": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "primo": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "vestal": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#f0ece4"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "Rome, December, 69 AD. For one week a year, slaves give the *orders*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-praca",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "triunfo",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But this week, Rome's holiest temple burns, and two armies fight in the streets.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-escada-tempestade",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And an emperor ends up hiding behind a mattress.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "agachar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "This is the whole story, seen through the eyes of a slave.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-casa-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 1,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-saturnalia69",
+ "elenco_3d": {
+  "voce": {
+   "semente": 7801,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#8a7a5a"
+  },
+  "senador": {
+   "semente": 7802,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#e8e2d4"
+  },
+  "lucia": {
+   "semente": 7803,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a3a4a"
+  },
+  "vitelio": {
+   "semente": 7804,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "rei",
+   "camisa": "#5a2a6a"
+  },
+  "domiciano": {
+   "semente": 7805,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#ece6da"
+  },
+  "sabino": {
+   "semente": 7806,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#3a4a5a",
+   "acessorio": "barba"
+  },
+  "soldado": {
+   "semente": 7807,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta"
+  },
+  "primo": {
+   "semente": 7808,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "vestal": {
+   "semente": 7809,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#f0ece4"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "praca",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Cheering",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "escada",
+    "plano": "baixo",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Melee_1H_Attack_Chop",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Crouching",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

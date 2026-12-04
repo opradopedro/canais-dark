@@ -1,0 +1,168 @@
+{
+ "mundo": "cl-saturnalia69",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "dark epic ancient Roman illustration, marble, travertine and terracotta, deep red and gold accents, dramatic moody light, realistic proportions, mature adult tone, not childish",
+ "ordem": 59,
+ "cenarios": {
+  "esparta_cidade-casa-dourado": {
+   "lugar": "esparta_cidade/casa (dourado)",
+   "prompt": "the dining room of a rich Roman house, couches around a low table with food, red painted walls with frescoes, oil lamps and wax candles, at sunset, golden orange light",
+   "seed": 111
+  },
+  "campo_batalha-meio-tempestade": {
+   "lugar": "campo_batalha/meio (tempestade)",
+   "prompt": "a street of ancient Rome during a battle, Roman soldiers fighting with swords and shields between temples and shops, spectators on balconies, under a dark stormy sky",
+   "seed": 118
+  },
+  "esparta_cidade-praca": {
+   "lugar": "esparta_cidade/praca (dia)",
+   "prompt": "the Roman Forum in 69 AD, marble temples and basilicas, crowds in felt caps celebrating, the Capitol hill above, in daylight",
+   "seed": 125
+  },
+  "esparta_cidade-templo-dourado": {
+   "lugar": "esparta_cidade/templo (dourado)",
+   "prompt": "the front of the Temple of Saturn in the Roman Forum, tall Ionic columns, an altar with smoke and a crowd, at sunset, golden orange light",
+   "seed": 132
+  },
+  "esparta_cidade-casa": {
+   "lugar": "esparta_cidade/casa (dia)",
+   "prompt": "the dining room of a rich Roman house, couches around a low table with food, red painted walls with frescoes, oil lamps and wax candles, in daylight",
+   "seed": 139
+  },
+  "esparta_cidade-mercado": {
+   "lugar": "esparta_cidade/mercado (dia)",
+   "prompt": "a narrow street of the Subura in ancient Rome, tall brick apartment blocks, taverns and shops with open fronts, people drinking and gambling, in daylight",
+   "seed": 146
+  },
+  "esparta_cidade-casa-noite": {
+   "lugar": "esparta_cidade/casa (noite)",
+   "prompt": "the dining room of a rich Roman house, couches around a low table with food, red painted walls with frescoes, oil lamps and wax candles, at night, blue moonlight and torches",
+   "seed": 153
+  },
+  "esparta_cidade-mercado-noite": {
+   "lugar": "esparta_cidade/mercado (noite)",
+   "prompt": "a narrow street of the Subura in ancient Rome, tall brick apartment blocks, taverns and shops with open fronts, people drinking and gambling, at night, blue moonlight and torches",
+   "seed": 160
+  },
+  "palacio_ceu-salao-tempestade": {
+   "lugar": "palacio_ceu/salao (tempestade)",
+   "prompt": "a vast empty hall of the imperial palace on the Palatine in Rome, marble floor, purple curtains, fallen lamps, under a dark stormy sky",
+   "seed": 167
+  },
+  "palacio_ceu-salao-noite": {
+   "lugar": "palacio_ceu/salao (noite)",
+   "prompt": "a vast empty hall of the imperial palace on the Palatine in Rome, marble floor, purple curtains, fallen lamps, at night, blue moonlight and torches",
+   "seed": 174
+  },
+  "campo_batalha-vindo-tempestade": {
+   "lugar": "campo_batalha/vindo (tempestade)",
+   "prompt": "the Field of Mars outside ancient Rome, a Roman legion in armor with red shields and eagle standards marching toward the city walls, under a dark stormy sky",
+   "seed": 181
+  },
+  "campo_batalha-vindo-dourado": {
+   "lugar": "campo_batalha/vindo (dourado)",
+   "prompt": "the Field of Mars outside ancient Rome, a Roman legion in armor with red shields and eagle standards marching toward the city walls, at sunset, golden orange light",
+   "seed": 188
+  },
+  "esparta_cidade-praca-tempestade": {
+   "lugar": "esparta_cidade/praca (tempestade)",
+   "prompt": "the Roman Forum in 69 AD, marble temples and basilicas, crowds in felt caps celebrating, the Capitol hill above, under a dark stormy sky",
+   "seed": 195
+  },
+  "palacio_ceu-escada-tempestade": {
+   "lugar": "palacio_ceu/escada (tempestade)",
+   "prompt": "the Capitol hill of ancient Rome seen from the Forum, the great Temple of Jupiter on top with its columns burning, black smoke, under a dark stormy sky",
+   "seed": 202
+  },
+  "palacio_ceu-salao": {
+   "lugar": "palacio_ceu/salao (dia)",
+   "prompt": "a vast empty hall of the imperial palace on the Palatine in Rome, marble floor, purple curtains, fallen lamps, in daylight",
+   "seed": 118
+  },
+  "esparta_cidade-escada-tempestade": {
+   "lugar": "esparta_cidade/escada (tempestade)",
+   "prompt": "the Gemonian Stairs, steep stone steps running down from the Capitol hill to the Roman Forum, a crowd at the bottom, under a dark stormy sky",
+   "seed": 146
+  },
+  "esparta_cidade-escada-noite": {
+   "lugar": "esparta_cidade/escada (noite)",
+   "prompt": "the Gemonian Stairs, steep stone steps running down from the Capitol hill to the Roman Forum, a crowd at the bottom, at night, blue moonlight and torches",
+   "seed": 160
+  },
+  "campo_batalha-vindo-noite": {
+   "lugar": "campo_batalha/vindo (noite)",
+   "prompt": "the Field of Mars outside ancient Rome, a Roman legion in armor with red shields and eagle standards marching toward the city walls, at night, blue moonlight and torches",
+   "seed": 167
+  },
+  "campo_batalha-vindo": {
+   "lugar": "campo_batalha/vindo (dia)",
+   "prompt": "the Field of Mars outside ancient Rome, a Roman legion in armor with red shields and eagle standards marching toward the city walls, in daylight",
+   "seed": 111
+  },
+  "estrada-indo": {
+   "lugar": "estrada/indo (dia)",
+   "prompt": "a white-robed procession of Vestal Virgins walking out of a gate of ancient Rome along a paved road with tombs, in daylight",
+   "seed": 125
+  },
+  "aldeia_china-jardim-tempestade": {
+   "lugar": "aldeia_china/jardim (tempestade)",
+   "prompt": "the walls of the Gardens of Sallust in ancient Rome, a narrow muddy lane below, soldiers on top of the wall throwing stones, under a dark stormy sky",
+   "seed": 153
+  },
+  "esparta_cidade-mercado-tempestade": {
+   "lugar": "esparta_cidade/mercado (tempestade)",
+   "prompt": "a narrow street of the Subura in ancient Rome, tall brick apartment blocks, taverns and shops with open fronts, people drinking and gambling, under a dark stormy sky",
+   "seed": 174
+  },
+  "aldeia_china-mercado-noite": {
+   "lugar": "aldeia_china/mercado (noite)",
+   "prompt": "a fuller's laundry shop in ancient Rome, vats of water and hanging wet togas, a back door to an alley, at night, blue moonlight and torches",
+   "seed": 188
+  },
+  "campo_batalha-pe_torre-tempestade": {
+   "lugar": "campo_batalha/pe_torre (tempestade)",
+   "prompt": "the brick walls and towers of the Praetorian Camp in ancient Rome under attack, siege ramps, catapults and fire, under a dark stormy sky",
+   "seed": 125
+  },
+  "palacio_ceu-salao-dourado": {
+   "lugar": "palacio_ceu/salao (dourado)",
+   "prompt": "a vast empty hall of the imperial palace on the Palatine in Rome, marble floor, purple curtains, fallen lamps, at sunset, golden orange light",
+   "seed": 139
+  },
+  "palacio_ceu-colunas-dourado": {
+   "lugar": "palacio_ceu/colunas (dourado)",
+   "prompt": "a long empty colonnade of the imperial palace on the Palatine in Rome, closed bronze doors, at sunset, golden orange light",
+   "seed": 146
+  },
+  "esparta_cidade-mercado-dourado": {
+   "lugar": "esparta_cidade/mercado (dourado)",
+   "prompt": "a narrow street of the Subura in ancient Rome, tall brick apartment blocks, taverns and shops with open fronts, people drinking and gambling, at sunset, golden orange light",
+   "seed": 153
+  },
+  "palacio_ceu-colunas-noite": {
+   "lugar": "palacio_ceu/colunas (noite)",
+   "prompt": "a long empty colonnade of the imperial palace on the Palatine in Rome, closed bronze doors, at night, blue moonlight and torches",
+   "seed": 160
+  },
+  "aldeia_china-casa-noite": {
+   "lugar": "aldeia_china/casa (noite)",
+   "prompt": "a tiny dark doorkeeper's lodge in the Roman imperial palace, a narrow bed and a mattress pushed against a wooden door, at night, blue moonlight and torches",
+   "seed": 174
+  },
+  "esparta_cidade-praca-noite": {
+   "lugar": "esparta_cidade/praca (noite)",
+   "prompt": "the Roman Forum in 69 AD, marble temples and basilicas, crowds in felt caps celebrating, the Capitol hill above, at night, blue moonlight and torches",
+   "seed": 132
+  },
+  "esparta_cidade-praca-dourado": {
+   "lugar": "esparta_cidade/praca (dourado)",
+   "prompt": "the Roman Forum in 69 AD, marble temples and basilicas, crowds in felt caps celebrating, the Capitol hill above, at sunset, golden orange light",
+   "seed": 153
+  },
+  "palacio_ceu-escada": {
+   "lugar": "palacio_ceu/escada (dia)",
+   "prompt": "the Capitol hill of ancient Rome seen from the Forum, the great Temple of Jupiter on top, newly rebuilt in white marble with gilded roof, in daylight",
+   "seed": 167
+  }
+ }
+}

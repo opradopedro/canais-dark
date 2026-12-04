@@ -1,0 +1,1393 @@
+{
+ "formato": "Day",
+ "tema": "calmo",
+ "paleta": "roma",
+ "piano": 0,
+ "origem": "autoral (a Saturnália de 17 a 23 de dezembro do ano 69, quando o exército de Vespasiano tomou Roma no meio da festa). Fontes: Tácito, Histórias III 67-86 https://www.gutenberg.org/files/16927/16927.txt ; Suetônio, Vitélio 15-17",
+ "serie": "saturnalia69",
+ "serie_titulo": "Saturnalia, 69 AD | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "history",
+  "ancient rome",
+  "saturnalia",
+  "year of the four emperors",
+  "vitellius",
+  "vespasian",
+  "roman history",
+  "tacitus",
+  "true story",
+  "story time"
+ ],
+ "codigo": "CL081",
+ "parte": 4,
+ "anterior": "CL080",
+ "titulo": "The emperor of Rome hid behind a mattress 🛏️ Saturnalia Part 4 #history #shorts",
+ "capa": "THE EMPEROR HID",
+ "descripcion": "December 20th, 69 AD. The last loyal soldiers died fighting at the Praetorian Camp. Emperor Vitellius fled, came back to an empty palace, and hid in a doorkeeper's lodge with a dog tied outside and a mattress against the door.\n\n> Part 5: {when_next}.\nWhere would you have hidden?\n\nBased on true events of December, 69 AD (Tacitus, Histories III; Suetonius, Life of Vitellius). The slave is a fictional point of view; the events are real.\n#history #ancientrome #saturnalia #romanempire #shorts",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#8a7a5a"
+  },
+  "senador": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#e8e2d4"
+  },
+  "lucia": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#6a3a4a"
+  },
+  "vitelio": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#5a2a6a"
+  },
+  "domiciano": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#ece6da"
+  },
+  "sabino": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a5a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "soldado": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "primo": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "vestal": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#f0ece4"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "Three soldiers just burst into your hiding place, and they're losing a *war*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "lutar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And outside, a crowd is waiting to drag them out and kill them.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "They look at you. At your cap. At the girl behind you.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.32
+     },
+     {
+      "id": "lucia",
+      "pose": "agachar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "You point to the back door, toward the alleys of the Subura.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "apontar",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "They run. Seconds later, the crowd smashes through the front.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "correr",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "You grab Lucia's hand and run the other way.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "correr",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "lucia",
+      "pose": "correr",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The Subura is a maze of narrow streets and tall apartment blocks.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.2,
+      1.32
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "correr",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "From the windows, people throw roof tiles at the soldiers below.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "lutar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "escudo",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Stay, because the last Vitellians have one fortress left.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-tempestade",
+    "cam": {
+     "z": [
+      1.2,
+      1.32
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "escudo",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The camp of the Praetorian Guard, at the edge of the city.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-tempestade",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "nome",
+     "titulo": "Praetorian Camp",
+     "sub": "the emperor's own guard",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "The Flavians attack with shields locked like a tortoise shell.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-tempestade",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "primo",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "escudo",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Catapults. Fire. Ramps of earth against the walls.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-tempestade",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "primo",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "When the gates fall, the men inside don't surrender.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-tempestade",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.32
+     },
+     {
+      "id": "primo",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "escudo",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Every one of them dies facing the enemy, wounds in *front*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-tempestade",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "cair",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "You get Lucia home by sunset. Your master cries when he sees her.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-casa-dourado",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "senador",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "lucia",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But where is the *emperor*?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-dourado",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Vitellius has slipped out of the palace by a back way.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-dourado",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "agachar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Slaves carry him in a litter to his wife's house on the Aventine.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-dourado",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He wants to reach his brother's army, south of Rome.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-dourado",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Then he panics, changes his mind, and goes back to the palace.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "andar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "It's empty. Even the lowest servants have run away.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He wanders the halls alone, trying locked doors.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Finally, he hides in the doorkeeper's tiny lodge.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "agachar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He ties a dog outside the door, and pushes a bed and a mattress against it.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "His hiding place",
+     "valor": "a dog + a mattress",
+     "sub": "Suetonius, Life of Vitellius 16",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Then he hears boots in the hall. And the door *opens*. Part five, {when_next}.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "vitelio",
+      "pose": "susto",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 12,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 24,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-saturnalia69",
+ "elenco_3d": {
+  "voce": {
+   "semente": 7801,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#8a7a5a"
+  },
+  "senador": {
+   "semente": 7802,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#e8e2d4"
+  },
+  "lucia": {
+   "semente": 7803,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a3a4a"
+  },
+  "vitelio": {
+   "semente": 7804,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "rei",
+   "camisa": "#5a2a6a"
+  },
+  "domiciano": {
+   "semente": 7805,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#ece6da"
+  },
+  "sabino": {
+   "semente": 7806,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#3a4a5a",
+   "acessorio": "barba"
+  },
+  "soldado": {
+   "semente": 7807,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta"
+  },
+  "primo": {
+   "semente": 7808,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "vestal": {
+   "semente": 7809,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#f0ece4"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Melee_Unarmed_Idle",
+      "rosto": "medo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "baixo",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "ombro",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     },
+     {
+      "id": "lucia",
+      "acao": "Crouching",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Interact",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Running_A",
+      "rosto": "medo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Running_A",
+      "rosto": "medo"
+     },
+     {
+      "id": "lucia",
+      "acao": "Running_B",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "baixo",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Running_B",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Dodge_Right",
+      "rosto": "medo",
+      "segura": "escudo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "baixo",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Melee_Blocking",
+      "rosto": "bravo",
+      "segura": "escudo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "primo",
+      "acao": "Melee_Block",
+      "rosto": "bravo",
+      "segura": "escudo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "baixo",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "primo",
+      "acao": "Throw",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Melee_1H_Attack_Chop",
+      "rosto": "bravo",
+      "segura": "espada"
+     },
+     {
+      "id": "primo",
+      "acao": "Melee_Block_Hit",
+      "rosto": "bravo",
+      "segura": "escudo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Death_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "por_sol",
+    "atores": [
+     {
+      "id": "senador",
+      "acao": "Idle_B",
+      "rosto": "triste"
+     },
+     {
+      "id": "lucia",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "baixo",
+    "luz": "por_sol",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "medio",
+    "luz": "por_sol",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Sneaking",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "por_sol",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Sit_Chair_Idle",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "close",
+    "luz": "por_sol",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Idle_B",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Walking_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Interact",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 22,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Crouching",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 23,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Work_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 24,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "vitelio",
+      "acao": "Hit_A",
+      "rosto": "susto"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

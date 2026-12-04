@@ -1,0 +1,10 @@
+{
+ "_obs": "Video longo da Saturnalia de 69 d.C. (formato do Pedro 15/11: 1 serie por longo). As partes CL078-CL082 entram sozinhas quando a parte 5 for publicada.",
+ "titulo": "Saturnalia, 69 AD: The Week Rome Partied Through Its Own Civil War | Full Story",
+ "descricao": "Rome, December 69 AD, the Year of the Four Emperors. For the seven days of the Saturnalia, slaves dressed as free men and masters served dinner. That same week, Romans burned the Temple of Jupiter, Vespasian's army stormed the city while the crowd cheered like it was the arena, and Emperor Vitellius was found hiding behind a mattress.\n\nAll 5 parts in one video, seen through the eyes of a slave, plus what is true, what came after, and how the Saturnalia still echoes in the way we celebrate the end of the year.\n\nBased on Tacitus, Histories Book III, and Suetonius, Life of Vitellius. The slave is a fictional point of view; the events are real.",
+ "tags": ["saturnalia", "ancient rome", "year of the four emperors", "vitellius", "vespasian", "domitian", "tacitus", "roman history", "history full story", "old tales"],
+ "capa_texto": "ROME'S DEADLY PARTY",
+ "series": ["saturnalia69"],
+ "abertura": "old-tales/longos/saturnalia69-abertura.json",
+ "epilogo": "old-tales/longos/saturnalia69-epilogo.json"
+}
