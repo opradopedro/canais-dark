@@ -1,0 +1,62 @@
+{
+ "titulo": "3 true scary stories to listen to in the dark",
+ "descricao": "1. The Night of the Birch\n2. Don't Stop at Mile 88\n3. Hide and Seek Alone",
+ "capa_texto": "3 TRUE SCARY STORIES",
+ "series": [
+  "krampus-night",
+  "mile-88",
+  "hide-alone"
+ ],
+ "partes": [
+  {
+   "codigo": "SV047",
+   "roteiro": "signal-lost/stories/047-krampus-night-1.json",
+   "youtube": "UCmRqvlXLeU",
+   "estado": "publicado",
+   "rotulo": "The Night of the Birch"
+  },
+  {
+   "codigo": "SV048",
+   "roteiro": "signal-lost/stories/048-krampus-night-2.json",
+   "youtube": "YVZSf-VALBA",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV049",
+   "roteiro": "signal-lost/stories/049-krampus-night-3.json",
+   "youtube": "9hGdHvrdwfk",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV050",
+   "roteiro": "signal-lost/stories/050-mile-88-1.json",
+   "youtube": "220nfsVxp5U",
+   "estado": "publicado",
+   "rotulo": "Don't Stop at Mile 88"
+  },
+  {
+   "codigo": "SV051",
+   "roteiro": "signal-lost/stories/051-mile-88-2.json",
+   "youtube": "Kkl1GifZ494",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV052",
+   "roteiro": "signal-lost/stories/052-hide-alone-1.json",
+   "youtube": "g9qj40ONamY",
+   "estado": "publicado",
+   "rotulo": "Hide and Seek Alone"
+  },
+  {
+   "codigo": "SV053",
+   "roteiro": "signal-lost/stories/053-hide-alone-2.json",
+   "youtube": "zexUQD80U20",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-05T09:45:45Z"
+}
