@@ -17,5 +17,48 @@
   "pompeii"
  ],
  "abertura": "old-tales/longos/pompeii-abertura.json",
- "epilogo": "old-tales/longos/pompeii-epilogo.json"
+ "epilogo": "old-tales/longos/pompeii-epilogo.json",
+ "partes": [
+  {
+   "codigo": "CL063",
+   "roteiro": "old-tales/stories/063-pompeii-1.json",
+   "youtube": "6nNSfVuAPv4",
+   "estado": "publicado",
+   "rotulo": "Part 1"
+  },
+  {
+   "codigo": "CL064",
+   "roteiro": "old-tales/stories/064-pompeii-2.json",
+   "youtube": "ip9ZZ1a5_Ds",
+   "estado": "publicado",
+   "rotulo": "Part 2"
+  },
+  {
+   "codigo": "CL065",
+   "roteiro": "old-tales/stories/065-pompeii-3.json",
+   "youtube": "6yR4VDfyxgc",
+   "estado": "publicado",
+   "rotulo": "Part 3"
+  },
+  {
+   "codigo": "CL066",
+   "roteiro": "old-tales/stories/066-pompeii-4.json",
+   "youtube": "q_MAm5J5HXg",
+   "estado": "publicado",
+   "rotulo": "Part 4"
+  },
+  {
+   "codigo": "CL067",
+   "roteiro": "old-tales/stories/067-pompeii-5.json",
+   "youtube": "UZwvm0kenYg",
+   "estado": "publicado",
+   "rotulo": "Part 5"
+  }
+ ],
+ "liberar_em": "2026-12-05T00:09:44Z",
+ "feito": {
+  "youtube": "jNWoOLIdBfU",
+  "quando": "2026-12-05T01:11:19Z",
+  "min": 11.4
+ }
 }
