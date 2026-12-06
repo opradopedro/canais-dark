@@ -475,6 +475,10 @@ def main():
         slots.append(a.publicar if (i == 0 and a.publicar != "auto") else proximo_horario(c, ocupados))
         ocupados.add(slots[-1][:13])
 
+    if a.subir:
+        # tts_guard.py: canal que ja tem video agendado so esta enchendo fila e nao gasta a voz reservada (06/12)
+        _ag = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        os.environ["CANAIS_FILA_AGENDADA"] = str(sum(1 for v in ja.values() if (v.get("publishAt") or "") > _ag))
     for historia in historias:
         if historia not in pend:
             print(f"{carregar(historia)['codigo']} ja esta no canal")

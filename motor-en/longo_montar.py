@@ -203,8 +203,8 @@ def planejar():
 
 
 def pronto(p):
-    if p.get("feito") or p.get("curto") or not p.get("partes"):
-        return False  # "curto": espera a proxima serie entrar (planejar)
+    if p.get("feito") or p.get("curto") or not isinstance(p.get("partes"), list) or not p["partes"]:
+        return False  # "curto": espera a proxima serie entrar; "partes" numero = roteiro de abertura/epilogo, nao plano
     lib = p.get("liberar_em")
     if lib and dt.datetime.fromisoformat(lib.replace("Z", "+00:00")) > agora():
         return False
