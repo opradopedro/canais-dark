@@ -34,6 +34,11 @@ from comum import carregar  # noqa: E402
 
 BANCO = os.environ.get("CANAIS_NARRACOES") or os.path.join(RAIZ, "narracoes")
 LIMITE = int(os.environ.get("CANAIS_NARRACOES_DIA", "4"))
+# 06/12: o Old Tales enchia a fila (3 dias) com varias rodadas e gastava as 4 do dia; o Signal Lost, que precisava
+# do video DA NOITE, ficava sem voz (X vermelho 04 e 05/12). Agora quem so esta enchendo fila (ja tem video
+# agendado, CANAIS_FILA_AGENDADA >= 1) usa no maximo POR_CANAL por dia e deixa RESERVA para quem esta sem video.
+RESERVA = int(os.environ.get("CANAIS_NARRACOES_RESERVA", "1"))
+POR_CANAL = int(os.environ.get("CANAIS_NARRACOES_POR_CANAL", "2"))
 CONTADOR = os.path.join(BANCO, "contador.json")
 _gemini_real = tts.gemini
 _codigo = "SEMCODIGO"
@@ -64,11 +69,28 @@ def usadas_hoje(somar=0):
     hoje = dia_google()
     dados[hoje] = max(0, int(dados.get(hoje, 0)) + somar)
     if somar:
-        dados = {k: dados[k] for k in sorted(dados)[-14:]}  # guarda so as ultimas 2 semanas
+        dias = sorted({k[:10] for k in dados})[-14:]  # guarda so as ultimas 2 semanas
+        dados = {k: v for k, v in dados.items() if k[:10] in dias}
         tmp = CONTADOR + ".tmp"
         json.dump(dados, open(tmp, "w", encoding="utf-8"), indent=1)
         os.replace(tmp, CONTADOR)
     return dados[hoje]
+
+
+def usadas_canal(somar=0):
+    """Contador do dia so deste canal (prefixo do codigo: CL, SV...), no mesmo contador.json."""
+    canal = _codigo[:2]
+    try:
+        dados = json.load(open(CONTADOR, encoding="utf-8"))
+    except Exception:
+        dados = {}
+    k = f"{dia_google()}|{canal}"
+    dados[k] = max(0, int(dados.get(k, 0)) + somar)
+    if somar:
+        tmp = CONTADOR + ".tmp"
+        json.dump(dados, open(tmp, "w", encoding="utf-8"), indent=1)
+        os.replace(tmp, CONTADOR)
+    return dados[k]
 
 
 def arquivo_do_banco(linhas):
@@ -258,13 +280,25 @@ def gemini_com_banco(linhas, key):
     if n >= LIMITE:
         raise RuntimeError(f"LIMITE DE NARRACOES: {n} de {LIMITE} ja usadas hoje (dia do Google {dia_google()}); "
                            f"tente depois da meia-noite da California (5h no Brasil)")
-    usadas_hoje(1)  # conta ANTES de chamar: se o processo morrer no meio, melhor sobrar do que estourar
+    try:
+        fila = int(os.environ.get("CANAIS_FILA_AGENDADA") or 0)
+    except ValueError:
+        fila = 0
+    if fila >= 1:
+        meu = usadas_canal()
+        if n >= LIMITE - RESERVA or meu >= POR_CANAL:
+            raise RuntimeError(f"LIMITE DE NARRACOES: {n} de {LIMITE} usadas hoje ({meu} deste canal) e o canal ja tem "
+                               f"{fila} video(s) agendado(s): a voz que sobra fica para canal sem video (dia do Google "
+                               f"{dia_google()})")
+    usadas_hoje(1)
+    usadas_canal(1)  # conta ANTES de chamar: se o processo morrer no meio, melhor sobrar do que estourar
     try:
         audio = _gemini_real(linhas, key)
     except Exception as e:
         # o Gemini NAO entregou audio (fora do ar, 503/429): nada foi gasto, devolve a conta. Antes (CL015, 03/11)
         # cada tentativa com o Gemini fora comia uma das 4 do dia e travava os outros canais com LIMITE falso.
         usadas_hoje(-1)
+        usadas_canal(-1)
         _estado["gemini_caiu"] = True
         print(f"GEMINI FORA DO AR: {str(e)[:200]}", flush=True)
         raise
