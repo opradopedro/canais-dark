@@ -118,6 +118,96 @@
    "lugar": "palacio_ceu/nuvens (noite)",
    "prompt": "Asgard, a fortress city of golden-roofed Viking halls high above the clouds, at night, blue moonlight and torches",
    "seed": 215
+  },
+  "campo_batalha-beira_mato-noite": {
+   "lugar": "campo_batalha/beira_mato (noite)",
+   "prompt": "the edge of a dark snowy pine forest in a Norse winter, a broken iron chain in the snow, at night, blue moonlight and torches",
+   "seed": 138
+  },
+  "campo_batalha-vindo-tempestade": {
+   "lugar": "campo_batalha/vindo (tempestade)",
+   "prompt": "the endless plain of Vigrid, a giant army of frost giants and dead warriors approaching under a burning sky, under a dark stormy sky",
+   "seed": 145
+  },
+  "campo_batalha-beira_mato-tempestade": {
+   "lugar": "campo_batalha/beira_mato (tempestade)",
+   "prompt": "the edge of a dark snowy pine forest in a Norse winter, a broken iron chain in the snow, under a dark stormy sky",
+   "seed": 159
+  },
+  "campo_batalha-indo-tempestade": {
+   "lugar": "campo_batalha/indo (tempestade)",
+   "prompt": "the plain of Vigrid toward a burning horizon, the world tree Yggdrasil shaking in the distance, under a dark stormy sky",
+   "seed": 166
+  },
+  "mar_jangada-mar-tempestade": {
+   "lugar": "mar_jangada/mar (tempestade)",
+   "prompt": "a black stormy sea, a huge Viking ship built of dead men's fingernails, a gigantic serpent rising from the waves, under a dark stormy sky",
+   "seed": 173
+  },
+  "mar_jangada-mar-noite": {
+   "lugar": "mar_jangada/mar (noite)",
+   "prompt": "a black stormy sea, a huge Viking ship built of dead men's fingernails, a gigantic serpent rising from the waves, at night, blue moonlight and torches",
+   "seed": 180
+  },
+  "mar_jangada-horizonte-noite": {
+   "lugar": "mar_jangada/horizonte (noite)",
+   "prompt": "the whole world sinking into a burning sea, black smoke, no sun and no stars, at night, blue moonlight and torches",
+   "seed": 187
+  },
+  "campo_batalha-indo": {
+   "lugar": "campo_batalha/indo (dia)",
+   "prompt": "the plain of Vigrid toward a burning horizon, the world tree Yggdrasil shaking in the distance, in daylight",
+   "seed": 194
+  },
+  "campo_batalha-vindo": {
+   "lugar": "campo_batalha/vindo (dia)",
+   "prompt": "the endless plain of Vigrid, a giant army of frost giants and dead warriors approaching under a burning sky, in daylight",
+   "seed": 201
+  },
+  "palacio_ceu-escada-tempestade": {
+   "lugar": "palacio_ceu/escada (tempestade)",
+   "prompt": "Bifrost, a shimmering rainbow bridge arching from the fortress of Asgard over the clouds, under a dark stormy sky",
+   "seed": 215
+  },
+  "campo_batalha-pe_torre-tempestade": {
+   "lugar": "campo_batalha/pe_torre (tempestade)",
+   "prompt": "Heimdall's stone watchtower at the end of the rainbow bridge, a great curved horn hanging on the wall, under a dark stormy sky",
+   "seed": 222
+  },
+  "palacio_ceu-jardim-noite": {
+   "lugar": "palacio_ceu/jardim (noite)",
+   "prompt": "a wide green meadow in Asgard where the Norse gods gather in a circle, standing stones, a huge ash tree, at night, blue moonlight and torches",
+   "seed": 236
+  },
+  "campo_batalha-meio-tempestade": {
+   "lugar": "campo_batalha/meio (tempestade)",
+   "prompt": "the middle of the battlefield of Vigrid, Norse gods and giants clashing among fire and smoke, under a dark stormy sky",
+   "seed": 243
+  },
+  "mar_jangada-horizonte-tempestade": {
+   "lugar": "mar_jangada/horizonte (tempestade)",
+   "prompt": "the whole world sinking into a burning sea, black smoke, no sun and no stars, under a dark stormy sky",
+   "seed": 159
+  },
+  "campo_batalha-meio": {
+   "lugar": "campo_batalha/meio (dia)",
+   "prompt": "the middle of the battlefield of Vigrid, Norse gods and giants clashing among fire and smoke, in daylight",
+   "seed": 180
+  },
+  "campo_batalha-indo-noite": {
+   "lugar": "campo_batalha/indo (noite)",
+   "prompt": "the plain of Vigrid toward a burning horizon, the world tree Yggdrasil shaking in the distance, at night, blue moonlight and torches",
+   "seed": 201
+  },
+  "campo_batalha-vindo-noite": {
+   "lugar": "campo_batalha/vindo (noite)",
+   "prompt": "the endless plain of Vigrid, a giant army of frost giants and dead warriors approaching under a burning sky, at night, blue moonlight and torches",
+   "seed": 208
+  },
+  "campo_batalha-meio-noite": {
+   "lugar": "campo_batalha/meio (noite)",
+   "prompt": "the middle of the battlefield of Vigrid, Norse gods and giants clashing among fire and smoke, at night, blue moonlight and torches",
+   "seed": 215
   }
  }
 }
