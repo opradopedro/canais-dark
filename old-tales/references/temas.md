@@ -52,7 +52,7 @@ Revezar as frentes; **apocalipse/zumbi aparece bastante** (no mínimo 1 a cada 3
 
 ### Mitologia e bíblicos (3ª pessoa)
 - [ ] Hércules: os 12 trabalhos
-- [ ] Ragnarök
+- [x] Ragnarök (CL083-CL087, 08/12)
 - [ ] Gilgamesh
 - [ ] David and Goliath
 - [ ] Samson

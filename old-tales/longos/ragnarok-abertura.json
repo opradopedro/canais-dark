@@ -1,0 +1,491 @@
+{
+ "formato": "Myth",
+ "tema": "mito",
+ "paleta": "nordico",
+ "piano": 0,
+ "origem": "autoral (backlog Ragnarök; solstício/Yule). Fontes: Snorri Sturluson, Edda em prosa, Gylfaginning 49-53 https://www.gutenberg.org/ebooks/18947 ; Völuspá; Grímnismál 23",
+ "serie": "ragnarok",
+ "serie_titulo": "Ragnarök | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "norse mythology",
+  "ragnarok",
+  "odin",
+  "thor",
+  "loki",
+  "fenrir",
+  "viking",
+  "mythology",
+  "prose edda",
+  "story time"
+ ],
+ "codigo": "CL083A",
+ "parte": 0,
+ "titulo": "Ragnarök (abertura do longo)",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "odin": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#3a3a4a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "thor": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "loki": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#2a5a3a"
+  },
+  "balder": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#ece6da"
+  },
+  "hod": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#5a5a5a"
+  },
+  "heimdall": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "freyr": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#6a5a2a"
+  },
+  "vidar": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "frigg": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a6a"
+  },
+  "tyr": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#1a1a1a"
+  },
+  "sigyn": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#6a3a3a"
+  },
+  "modi": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "magni": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#2a1a10"
+  },
+  "lif": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#4a2a14",
+   "roupa": "tunica",
+   "roupa_cor": "#7a6a4a"
+  },
+  "lifthrasir": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#4a5a3a"
+  },
+  "cao": {
+   "tipo": "cao",
+   "pelo": "#141414",
+   "olhos_cor": "#ffd23a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "Wolves swallow the sun. A serpent floods the earth. The gods march out to *die*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-vindo-tempestade",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "cao",
+      "pose": "agachar",
+      "rosto": "calmo",
+      "u": 0.5,
+      "v": 0.93,
+      "esc": 1.38
+     }
+    ]
+   }
+  },
+  {
+   "texto": "This is Ragnarök, the end of the Norse world, the way the Vikings told it.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-nuvens-tempestade",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "thor",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Balder's murder, Loki's punishment, the last battle, and what rose from the ashes.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-meio-tempestade",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "heimdall",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.32
+     },
+     {
+      "id": "loki",
+      "pose": "lutar",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "All five parts, start to finish.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vidar",
+      "pose": "andar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 0,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-ragnarok",
+ "elenco_3d": {
+  "odin": {
+   "semente": 8301,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "rei",
+   "camisa": "#3a3a4a",
+   "acessorio": "barba"
+  },
+  "thor": {
+   "semente": 8302,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "loki": {
+   "semente": 8303,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#2a5a3a"
+  },
+  "balder": {
+   "semente": 8304,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#ece6da"
+  },
+  "hod": {
+   "semente": 8305,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#5a5a5a"
+  },
+  "heimdall": {
+   "semente": 8306,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta"
+  },
+  "freyr": {
+   "semente": 8307,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a5a2a"
+  },
+  "vidar": {
+   "semente": 8308,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "frigg": {
+   "semente": 8309,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#3a4a6a"
+  },
+  "tyr": {
+   "semente": 8311,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "sigyn": {
+   "semente": 8310,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a3a3a"
+  },
+  "modi": {
+   "semente": 8312,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_esparta"
+  },
+  "magni": {
+   "semente": 8313,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "lif": {
+   "semente": 8314,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#7a6a4a"
+  },
+  "lifthrasir": {
+   "semente": 8315,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#4a5a3a"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "vindo",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Running_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ],
+    "criatura": {
+     "tipo": "cao_negro",
+     "marca": "vindo"
+    }
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "nuvens",
+    "plano": "aberto",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "thor",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "meio",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "heimdall",
+      "acao": "Melee_2H_Idle",
+      "rosto": "bravo",
+      "segura": "espada"
+     },
+     {
+      "id": "loki",
+      "acao": "Melee_2H_Idle",
+      "rosto": "sorriso",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "vidar",
+      "acao": "Walking_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

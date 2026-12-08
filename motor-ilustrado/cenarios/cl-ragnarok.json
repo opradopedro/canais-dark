@@ -208,6 +208,41 @@
    "lugar": "campo_batalha/meio (noite)",
    "prompt": "the middle of the battlefield of Vigrid, Norse gods and giants clashing among fire and smoke, at night, blue moonlight and torches",
    "seed": 215
+  },
+  "floresta-clareira": {
+   "lugar": "floresta/clareira (dia)",
+   "prompt": "a new green land rising from the sea, waterfalls, an eagle hunting fish over the cliffs, golden game pieces in the grass, in daylight",
+   "seed": 180
+  },
+  "submundo-entrada": {
+   "lugar": "submundo/entrada (dia)",
+   "prompt": "the gate of Hel, the Norse underworld, black ice, mist and a giant iron gate, in daylight",
+   "seed": 187
+  },
+  "floresta-fundo": {
+   "lugar": "floresta/fundo (dia)",
+   "prompt": "deep inside the wood of Hoddmimir, a huge ash tree with a hollow trunk, morning dew, soft light, in daylight",
+   "seed": 208
+  },
+  "floresta-fundo-dourado": {
+   "lugar": "floresta/fundo (dourado)",
+   "prompt": "deep inside the wood of Hoddmimir, a huge ash tree with a hollow trunk, morning dew, soft light, at sunset, golden orange light",
+   "seed": 215
+  },
+  "floresta-clareira-dourado": {
+   "lugar": "floresta/clareira (dourado)",
+   "prompt": "a new green land rising from the sea, waterfalls, an eagle hunting fish over the cliffs, golden game pieces in the grass, at sunset, golden orange light",
+   "seed": 222
+  },
+  "palacio_ceu-nuvens-dourado": {
+   "lugar": "palacio_ceu/nuvens (dourado)",
+   "prompt": "Asgard, a fortress city of golden-roofed Viking halls high above the clouds, at sunset, golden orange light",
+   "seed": 229
+  },
+  "palacio_ceu-nuvens-tempestade": {
+   "lugar": "palacio_ceu/nuvens (tempestade)",
+   "prompt": "Asgard, a fortress city of golden-roofed Viking halls high above the clouds, under a dark stormy sky",
+   "seed": 145
   }
  }
 }

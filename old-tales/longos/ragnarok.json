@@ -1,0 +1,23 @@
+{
+ "_obs": "Video longo do Ragnarök (formato do Pedro 15/11: 1 serie por longo). As partes CL083-CL087 entram sozinhas quando a parte 5 for publicada.",
+ "titulo": "Ragnarök: How the Norse Gods Knew the End of the World and Fought Anyway | Full Story",
+ "descricao": "The full story of Ragnarök, the end of the Norse world: Balder killed by a mistletoe dart, Loki bound under the earth, the Fimbulwinter, Fenrir breaking free, the ship of dead men's nails, the last battle on the plain of Vígríðr, and the green world that rises after the fire.\n\nAll 5 parts in one video, plus what is true behind the myth: the Eddas, the Viking stone crosses that show Ragnarök, the volcanic winter of 536, and the gods hiding in the days of your week.\n\nRetold from the Prose Edda (Snorri Sturluson, c. 1220) and the Poetic Edda (Völuspá). A myth, not history.",
+ "tags": [
+  "ragnarok",
+  "norse mythology",
+  "odin",
+  "thor",
+  "loki",
+  "fenrir",
+  "vikings",
+  "prose edda",
+  "mythology full story",
+  "old tales"
+ ],
+ "capa_texto": "THE GODS DIE",
+ "series": [
+  "ragnarok"
+ ],
+ "abertura": "old-tales/longos/ragnarok-abertura.json",
+ "epilogo": "old-tales/longos/ragnarok-epilogo.json"
+}

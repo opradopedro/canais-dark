@@ -1,0 +1,1390 @@
+{
+ "formato": "Myth",
+ "tema": "mito",
+ "paleta": "nordico",
+ "piano": 0,
+ "origem": "autoral (backlog Ragnarök; solstício/Yule). Fontes: Snorri Sturluson, Edda em prosa, Gylfaginning 49-53 https://www.gutenberg.org/ebooks/18947 ; Völuspá; Grímnismál 23",
+ "serie": "ragnarok",
+ "serie_titulo": "Ragnarök | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "norse mythology",
+  "ragnarok",
+  "odin",
+  "thor",
+  "loki",
+  "fenrir",
+  "viking",
+  "mythology",
+  "prose edda",
+  "story time"
+ ],
+ "codigo": "CL083E",
+ "parte": 6,
+ "titulo": "Ragnarök (epilogo do longo)",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "odin": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#3a3a4a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "thor": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "loki": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#2a5a3a"
+  },
+  "balder": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#ece6da"
+  },
+  "hod": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#5a5a5a"
+  },
+  "heimdall": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "freyr": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#6a5a2a"
+  },
+  "vidar": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "frigg": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a6a"
+  },
+  "tyr": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#1a1a1a"
+  },
+  "sigyn": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#6a3a3a"
+  },
+  "modi": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "magni": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#2a1a10"
+  },
+  "lif": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#4a2a14",
+   "roupa": "tunica",
+   "roupa_cor": "#7a6a4a"
+  },
+  "lifthrasir": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#4a5a3a"
+  },
+  "cao": {
+   "tipo": "cao",
+   "pelo": "#141414",
+   "olhos_cor": "#ffd23a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "So how much of Ragnarök did the Vikings actually *believe*?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Almost everything we know comes from two books written in Iceland.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The Poetic Edda, with Völuspá, the prophecy of a seeress.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "submundo-entrada-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "frigg",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Völuspá",
+     "valor": "c. 1000 AD",
+     "sub": "the seeress's prophecy",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "And the Prose Edda, written by Snorri Sturluson around 1220.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "By then, Iceland had been Christian for two centuries.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "So some scholars think the green new world sounds a bit like the Bible.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "balder",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But Ragnarök is older than Snorri. It's carved in *stone*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-beira_mato-neve",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "vidar",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "On the Gosforth Cross in England, from the tenth century...",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-beira_mato-neve",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "neblina"
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Gosforth Cross",
+     "valor": "c. 920-950",
+     "sub": "Cumbria, England",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "a figure forces open a monster's jaws, one foot inside. Most experts see Vidar.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-meio-tempestade",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.53,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "vidar",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.36
+     },
+     {
+      "id": "cao",
+      "pose": "parado",
+      "rosto": "calmo",
+      "u": 0.7,
+      "v": 0.93,
+      "esc": 1.2,
+      "vira": -1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "On the Isle of Man, Thorwald's Cross shows a man with a raven on his shoulder,",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-vindo-tempestade",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "and a wolf biting his leg. Odin, devoured by Fenrir.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-vindo-tempestade",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.53,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "susto",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.36
+     },
+     {
+      "id": "cao",
+      "pose": "parado",
+      "rosto": "calmo",
+      "u": 0.7,
+      "v": 0.93,
+      "esc": 1.2,
+      "vira": -1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And the Fimbulwinter? It might be a real memory.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-topo-neve",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "neblina"
+    ]
+   }
+  },
+  {
+   "texto": "In the year 536, volcanic eruptions veiled the sky with ash.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-topo-tempestade",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "536 AD",
+     "valor": "a year without summer",
+     "sub": "volcanic ash veil",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Summers failed for years, and crops died across Scandinavia.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-beira-neve",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "heimdall",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Some archaeologists think whole regions emptied out.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-beira-neve",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "neblina"
+    ]
+   }
+  },
+  {
+   "texto": "A sun that vanishes. A winter with no summer. Sound familiar?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-topo-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "cao",
+      "pose": "agachar",
+      "rosto": "calmo",
+      "u": 0.5,
+      "v": 0.93,
+      "esc": 1.2,
+      "vira": 1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And the old gods never really left.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-nuvens",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "thor",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Tuesday is Tyr's day. Wednesday is Woden's, which means Odin's.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "tyr",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "odin",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.68
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Your week",
+     "valor": "Tue, Wed, Thu, Fri",
+     "sub": "Tyr, Odin, Thor, Frigg",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Thursday belongs to Thor. Friday to Frigg.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "thor",
+      "pose": "triunfo",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "frigg",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Every week, you say their names without noticing.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "In 1876, Wagner ended his giant opera cycle with Twilight of the Gods.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Today Ragnarök lives on in comics, movies and video games.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-meio-tempestade",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "thor",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But in the original, the gods knew the ending, and fought anyway.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-vindo-tempestade",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.53,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "correr",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.36
+     },
+     {
+      "id": "cao",
+      "pose": "parado",
+      "rosto": "calmo",
+      "u": 0.7,
+      "v": 0.93,
+      "esc": 1.2,
+      "vira": -1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "That was Viking courage: you can't change your fate, only how you face it.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-indo",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "vidar",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So, if you knew how your story ends, would you still fight?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 8,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-ragnarok",
+ "elenco_3d": {
+  "odin": {
+   "semente": 8301,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "rei",
+   "camisa": "#3a3a4a",
+   "acessorio": "barba"
+  },
+  "thor": {
+   "semente": 8302,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "loki": {
+   "semente": 8303,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#2a5a3a"
+  },
+  "balder": {
+   "semente": 8304,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#ece6da"
+  },
+  "hod": {
+   "semente": 8305,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#5a5a5a"
+  },
+  "heimdall": {
+   "semente": 8306,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta"
+  },
+  "freyr": {
+   "semente": 8307,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a5a2a"
+  },
+  "vidar": {
+   "semente": 8308,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "frigg": {
+   "semente": 8309,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#3a4a6a"
+  },
+  "tyr": {
+   "semente": 8311,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "sigyn": {
+   "semente": 8310,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a3a3a"
+  },
+  "modi": {
+   "semente": 8312,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_esparta"
+  },
+  "magni": {
+   "semente": 8313,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "lif": {
+   "semente": 8314,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#7a6a4a"
+  },
+  "lifthrasir": {
+   "semente": 8315,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#4a5a3a"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Idle_A",
+      "rosto": "desconfiado",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Idle_B",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "submundo",
+    "marca": "entrada",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "frigg",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Interact",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "aberto",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "balder",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "beira_mato",
+    "plano": "close",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "vidar",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "beira_mato",
+    "plano": "medio",
+    "luz": "neve"
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "meio",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "vidar",
+      "acao": "Melee_2H_Attack_Slice",
+      "rosto": "bravo"
+     }
+    ],
+    "criatura": {
+     "tipo": "cao_negro",
+     "marca": "meio"
+    }
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "vindo",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Idle_A",
+      "rosto": "medo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "vindo",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Hit_A",
+      "rosto": "susto",
+      "segura": "lanca"
+     }
+    ],
+    "criatura": {
+     "tipo": "cao_negro",
+     "marca": "vindo"
+    }
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "topo",
+    "plano": "aberto",
+    "luz": "neve"
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "topo",
+    "plano": "medio",
+    "luz": "tempestade"
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "beira",
+    "plano": "medio",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "heimdall",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "beira",
+    "plano": "aberto",
+    "luz": "neve"
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "topo",
+    "plano": "close",
+    "luz": "noite",
+    "criatura": {
+     "tipo": "cao_negro",
+     "marca": "topo"
+    }
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "nuvens",
+    "plano": "aberto",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "thor",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "tyr",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     },
+     {
+      "id": "odin",
+      "acao": "Idle_B",
+      "rosto": "sorriso",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "thor",
+      "acao": "Cheering",
+      "rosto": "sorriso"
+     },
+     {
+      "id": "frigg",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "aberto",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "meio",
+    "plano": "aberto",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "thor",
+      "acao": "Melee_2H_Attack_Chop",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 22,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "vindo",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Running_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ],
+    "criatura": {
+     "tipo": "cao_negro",
+     "marca": "vindo"
+    }
+   }
+  },
+  {
+   "linea": 23,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "indo",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "vidar",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 24,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Idle_A",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}
