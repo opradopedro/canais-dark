@@ -1,0 +1,78 @@
+{
+ "mundo": "cl-ragnarok",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "dark epic Viking Age Norse mythology illustration, snow, ice blue, iron grey and blood red accents, carved wood and gold, dramatic moody light, realistic proportions, mature adult tone, not childish",
+ "ordem": 61,
+ "cenarios": {
+  "palacio_ceu-colunas-tempestade": {
+   "lugar": "palacio_ceu/colunas (tempestade)",
+   "prompt": "the great hall of Asgard, huge carved wooden pillars with dragon heads, hanging round shields and a long fire pit, under a dark stormy sky",
+   "seed": 138
+  },
+  "montanha_nuvens-topo-tempestade": {
+   "lugar": "montanha_nuvens/topo (tempestade)",
+   "prompt": "a frozen mountain peak in an endless winter, black sky, two giant wolves chasing the sun and the moon across the sky, under a dark stormy sky",
+   "seed": 145
+  },
+  "palacio_ceu-nuvens": {
+   "lugar": "palacio_ceu/nuvens (dia)",
+   "prompt": "Asgard, a fortress city of golden-roofed Viking halls high above the clouds, in daylight",
+   "seed": 152
+  },
+  "palacio_ceu-salao-noite": {
+   "lugar": "palacio_ceu/salao (noite)",
+   "prompt": "Valhalla, a vast Viking hall with a roof of golden shields, long wooden tables and a high carved throne, at night, blue moonlight and torches",
+   "seed": 159
+  },
+  "palacio_ceu-colunas": {
+   "lugar": "palacio_ceu/colunas (dia)",
+   "prompt": "the great hall of Asgard, huge carved wooden pillars with dragon heads, hanging round shields and a long fire pit, in daylight",
+   "seed": 166
+  },
+  "palacio_ceu-escada": {
+   "lugar": "palacio_ceu/escada (dia)",
+   "prompt": "Bifrost, a shimmering rainbow bridge arching from the fortress of Asgard over the clouds, in daylight",
+   "seed": 173
+  },
+  "campo_batalha-beira_mato-neve": {
+   "lugar": "campo_batalha/beira_mato (neve)",
+   "prompt": "the edge of a dark snowy pine forest in a Norse winter, a broken iron chain in the snow, in falling snow",
+   "seed": 180
+  },
+  "palacio_ceu-jardim": {
+   "lugar": "palacio_ceu/jardim (dia)",
+   "prompt": "a wide green meadow in Asgard where the Norse gods gather in a circle, standing stones, a huge ash tree, in daylight",
+   "seed": 187
+  },
+  "palacio_ceu-salao": {
+   "lugar": "palacio_ceu/salao (dia)",
+   "prompt": "Valhalla, a vast Viking hall with a roof of golden shields, long wooden tables and a high carved throne, in daylight",
+   "seed": 194
+  },
+  "palacio_ceu-colunas-noite": {
+   "lugar": "palacio_ceu/colunas (noite)",
+   "prompt": "the great hall of Asgard, huge carved wooden pillars with dragon heads, hanging round shields and a long fire pit, at night, blue moonlight and torches",
+   "seed": 201
+  },
+  "palacio_ceu-jardim-tempestade": {
+   "lugar": "palacio_ceu/jardim (tempestade)",
+   "prompt": "a wide green meadow in Asgard where the Norse gods gather in a circle, standing stones, a huge ash tree, under a dark stormy sky",
+   "seed": 208
+  },
+  "submundo-entrada-noite": {
+   "lugar": "submundo/entrada (noite)",
+   "prompt": "the gate of Hel, the Norse underworld, black ice, mist and a giant iron gate, at night, blue moonlight and torches",
+   "seed": 215
+  },
+  "caverna_reino-entrada-noite": {
+   "lugar": "caverna_reino/entrada (noite)",
+   "prompt": "a cave mouth in a rocky mountain gorge, a waterfall beside it, at night, blue moonlight and torches",
+   "seed": 222
+  },
+  "montanha_nuvens-salto-tempestade": {
+   "lugar": "montanha_nuvens/salto (tempestade)",
+   "prompt": "a roaring waterfall plunging into a deep mountain pool, Franang's falls, a lone house with four doors on the cliff above, under a dark stormy sky",
+   "seed": 229
+  }
+ }
+}
