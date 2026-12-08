@@ -1,0 +1,98 @@
+{
+ "mundo": "sv-namahage",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 53,
+ "cenarios": {
+  "vila-casa": {
+   "lugar": "vila/casa (noite)",
+   "prompt": "the entrance of an old wooden Japanese farmhouse with a thatched roof in Oga, Akita, deep snow, a paper lantern by the sliding door, at night, dark blue moonlight, deep shadows",
+   "seed": 113
+  },
+  "vila-praca": {
+   "lugar": "vila/praca (noite)",
+   "prompt": "a snowy village street in Oga, Akita, Japan, old wooden houses with paper lanterns, footprints in the snow, at night, dark blue moonlight, deep shadows",
+   "seed": 120
+  },
+  "vila-casa-dia": {
+   "lugar": "vila/casa (dia)",
+   "prompt": "the entrance of an old wooden Japanese farmhouse with a thatched roof in Oga, Akita, deep snow, a paper lantern by the sliding door, in pale overcast daylight",
+   "seed": 127
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "a traditional Japanese living room in an old farmhouse in Oga, tatami mats, a low kotatsu table with sake and rice cakes, paper sliding doors, in pale overcast daylight",
+   "seed": 134
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "the genkan entrance of an old Japanese farmhouse, a paper and wood sliding door, straw sandals on the floor, in pale overcast daylight",
+   "seed": 141
+  },
+  "vila-poco-dia": {
+   "lugar": "vila/poco (dia)",
+   "prompt": "the snowy backyard of an old Japanese farmhouse in Oga, a woodpile and a stone lantern, one set of huge footprints, in pale overcast daylight",
+   "seed": 148
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the genkan entrance of an old Japanese farmhouse, a paper and wood sliding door, straw sandals on the floor, at night, dark blue moonlight, deep shadows",
+   "seed": 155
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a traditional Japanese living room in an old farmhouse in Oga, tatami mats, a low kotatsu table with sake and rice cakes, paper sliding doors, at night, dark blue moonlight, deep shadows",
+   "seed": 162
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a small Japanese bedroom with a futon on tatami, a paper sliding door, a paper lantern, at night, dark blue moonlight, deep shadows",
+   "seed": 169
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a paper shoji window in an old Japanese farmhouse, the shadow of a horned mask behind the paper, at night, dark blue moonlight, deep shadows",
+   "seed": 176
+  },
+  "vila-poco": {
+   "lugar": "vila/poco (noite)",
+   "prompt": "the snowy backyard of an old Japanese farmhouse in Oga, a woodpile and a stone lantern, one set of huge footprints, at night, dark blue moonlight, deep shadows",
+   "seed": 183
+  },
+  "vila-alto": {
+   "lugar": "vila/alto (noite)",
+   "prompt": "a snowy hill above a Japanese fishing village in Oga, Akita, a small shrine roof among dark cedar trees, at night, dark blue moonlight, deep shadows",
+   "seed": 155
+  },
+  "floresta-trilha": {
+   "lugar": "floresta/trilha (noite)",
+   "prompt": "long old stone steps climbing through huge snowy cedar trees to Shinzan Shrine in Oga, Japan, at night, dark blue moonlight, deep shadows",
+   "seed": 162
+  },
+  "templo_oriental-torii": {
+   "lugar": "templo_oriental/torii (noite)",
+   "prompt": "a weathered torii gate at the top of snowy stone steps among cedar trees in Oga, Japan, at night, dark blue moonlight, deep shadows",
+   "seed": 162
+  },
+  "templo_oriental-templo": {
+   "lugar": "templo_oriental/templo (noite)",
+   "prompt": "inside a small old Shinto shrine hall in Oga, Japan, a wooden altar with offerings, a row of red and blue Namahage ogre masks hanging on the wall, one lantern, at night, dark blue moonlight, deep shadows",
+   "seed": 169
+  },
+  "floresta-trilha-dia": {
+   "lugar": "floresta/trilha (dia)",
+   "prompt": "long old stone steps climbing through huge snowy cedar trees to Shinzan Shrine in Oga, Japan, in pale overcast daylight",
+   "seed": 176
+  },
+  "templo_oriental-templo-dia": {
+   "lugar": "templo_oriental/templo (dia)",
+   "prompt": "inside a small old Shinto shrine hall in Oga, Japan, a wooden altar with offerings, a row of red and blue Namahage ogre masks hanging on the wall, one lantern, in pale overcast daylight",
+   "seed": 183
+  },
+  "templo_oriental-torii-dia": {
+   "lugar": "templo_oriental/torii (dia)",
+   "prompt": "a weathered torii gate at the top of snowy stone steps among cedar trees in Oga, Japan, in pale overcast daylight",
+   "seed": 190
+  }
+ }
+}
