@@ -1,0 +1,78 @@
+{
+ "mundo": "hm-camara-timbre",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 58,
+ "cenarios": {
+  "bairro-frente_casa": {
+   "lugar": "bairro/frente_casa (noite)",
+   "prompt": "the front door of a small one-story house in Guadalajara, Mexico, a white video doorbell camera glowing beside the door, a black metal security gate, at night, dark blue moonlight, deep shadows",
+   "seed": 143
+  },
+  "bairro-calcada": {
+   "lugar": "bairro/calcada (noite)",
+   "prompt": "a cracked sidewalk outside a small house in Guadalajara, Mexico, a black metal security gate, the street beyond, at night, dark blue moonlight, deep shadows",
+   "seed": 150
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "a modest living room in Guadalajara, Mexico, an old sofa, a small TV, a phone charging on a side table, in pale overcast daylight",
+   "seed": 157
+  },
+  "bairro-frente_casa-dia": {
+   "lugar": "bairro/frente_casa (dia)",
+   "prompt": "the front door of a small one-story house in Guadalajara, Mexico, a white video doorbell camera glowing beside the door, a black metal security gate, in pale overcast daylight",
+   "seed": 164
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a small bedroom in a modest house in Guadalajara, Mexico, a single bed, a phone glowing on the nightstand, at night, dark blue moonlight, deep shadows",
+   "seed": 171
+  },
+  "bairro-poste": {
+   "lugar": "bairro/poste (noite)",
+   "prompt": "a quiet street corner in Guadalajara, Mexico under a single flickering street lamp, small houses with security gates, at night, dark blue moonlight, deep shadows",
+   "seed": 178
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a modest living room in Guadalajara, Mexico, an old sofa, a small TV, a phone charging on a side table, at night, dark blue moonlight, deep shadows",
+   "seed": 185
+  },
+  "bairro-rua": {
+   "lugar": "bairro/rua (noite)",
+   "prompt": "a long quiet residential street in Guadalajara, Mexico, small one-story houses with metal security gates, parked cars, dark trees at the far end, at night, dark blue moonlight, deep shadows",
+   "seed": 192
+  },
+  "bairro-rua-dia": {
+   "lugar": "bairro/rua (dia)",
+   "prompt": "a long quiet residential street in Guadalajara, Mexico, small one-story houses with metal security gates, parked cars, dark trees at the far end, in pale overcast daylight",
+   "seed": 199
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "the inside of the front door of a small house in Guadalajara, Mexico, a dark entry hall, a deadbolt and a coat hook, in pale overcast daylight",
+   "seed": 206
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the inside of the front door of a small house in Guadalajara, Mexico, a dark entry hall, a deadbolt and a coat hook, at night, dark blue moonlight, deep shadows",
+   "seed": 213
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a living room window with thin curtains in a small house in Guadalajara, the dark street and the security gate outside, at night, dark blue moonlight, deep shadows",
+   "seed": 220
+  },
+  "bairro-calcada-dia": {
+   "lugar": "bairro/calcada (dia)",
+   "prompt": "a cracked sidewalk outside a small house in Guadalajara, Mexico, a black metal security gate, the street beyond, in pale overcast daylight",
+   "seed": 192
+  },
+  "bairro-poste-dia": {
+   "lugar": "bairro/poste (dia)",
+   "prompt": "a quiet street corner in Guadalajara, Mexico under a single flickering street lamp, small houses with security gates, in pale overcast daylight",
+   "seed": 206
+  }
+ }
+}
