@@ -1,0 +1,260 @@
+{
+ "codigo": "YB107",
+ "formato": "Curiosidade",
+ "mundo": "campo",
+ "autor": "claude",
+ "origem": "gringa: Suécia, falu rödfärg: tinta vermelha feita com resíduo da mina de cobre de Falun (óxido de ferro), farinha de centeio, óleo de linhaça e água; protege a madeira, barata; o celeiro vermelho americano veio do mesmo truque (óxido de ferro + óleo de linhaça) https://en.wikipedia.org/wiki/Falu_red",
+ "titulo": "Why barns are always red 🇸🇪 #engineering #shorts",
+ "capa": "THE RED IS RUST",
+ "descripcion": "Barns are red because red paint used to be the cheapest wood protection on the farm. In Sweden, Falu red came from the waste of a copper mine: iron oxide, rye flour, linseed oil and water. The red is basically rust.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "barn",
+  "red barn",
+  "falu red",
+  "sweden",
+  "paint",
+  "wood",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Why are so many barns red? The answer is basically rust.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A barn is a huge wooden box, out in the sun, rain and snow, all year.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Bare wood soaks up water, then rots, cracks, and grows mold.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Farmers needed a coating that was cheap enough for walls that big.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In Sweden, the answer came out of a copper mine in Falun.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The mine's waste piles were full of iron oxide. Rust, basically.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Roasted and ground, it makes a deep red powder.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Mix it with water, rye flour and linseed oil, and you get Falu red paint.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The flour glues it, the oil soaks in, and the rust blocks sunlight.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It's also mildly toxic to fungus and moss, so the wood rots slower.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And it breathes. Water trapped in the wood can still dry out.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Plastic paint seals moisture in, and the wood rots from the inside.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Red also looked like the brick houses of rich people, so it was stylish.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "American farmers used the same trick: rust mixed with linseed oil.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Today you can pick any color, but tradition kept the barns red.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Some Swedish houses still get a fresh coat every ten years or so.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "rotulo": "WHY RED?"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "chuva": 1
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "chuva": 1,
+    "rotulo": "ROT",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "campo",
+   "p": {
+    "foco": "geral"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "rotulo": "FALUN, SWEDEN",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "marcas": [
+     {
+      "t": "Iron oxide",
+      "x": 10,
+      "y": 1
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "campo",
+   "p": {
+    "foco": "geral"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "rotulo": "FALU RED",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "campo",
+   "p": {
+    "foco": "geral"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "rotulo": "NO MOLD",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "chuva": 0.5
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "chuva": 0.5,
+    "rotulo": "TRAPPED WATER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "campo",
+   "p": {
+    "foco": "geral"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "rotulo": "SAME IN THE USA"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "campo",
+   "p": {
+    "foco": "geral"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "campo",
+   "p": {
+    "foco": "geral",
+    "rotulo": "EVERY ~10 YEARS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 16,
+   "comp": "campo",
+   "p": {
+    "foco": "geral"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 2,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 16,
+   "en": 0.05
+  }
+ ]
+}

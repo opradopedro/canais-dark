@@ -137,3 +137,15 @@ Estoque antes: 11 roteiros prontos + 4 agendados até 05/12 = até ~11/12. Só m
 | YB101 | Curiosidade | por que a rua é mais alta no meio: abaulamento de 2%, água corre para a guia e a boca de lobo (cidade: abaulado, meiofio, boca, galeria, chuva, alaga) | autoral | FEITO |
 | YB102 | Curiosidade | por que incêndio de chaminé dispara no Natal: lenha úmida, creosoto, fogo dentro do cano, colar isolante, chapéu e limpeza (campo: chamine, creosoto, fogo_chamine, colar, chapeu, faisca) | autoral | FEITO |
 Obs. 04/12: Evolução continua o gargalo (só YB082, YB085, YB087 na fila); o horário de Evolução usa Curiosidade (blindagem do produce.py). Para voltar a ter Evolução nova precisa de mundo novo (oficina/arranha-céu/montanha/litoral do PLANO-KIRO-MUNDOS.md).
+
+## Semana de 18/12 a 21/12/2026 (YB103-YB108) — por: claude (rotina de terça, 08/12)
+Estoque antes: 11 roteiros prontos + 9 agendados (YB083-YB102) = até ~17/12. Só mundos que já existem (cidade, terreno, riacho, campo); só Curiosidades (Evolução continua sem mundo novo). 4 gringa, 2 autoral. Prévia local conferida em 104, 106, 107.
+| Código | Formato | Tema | Origem | Estado |
+|---|---|---|---|---|
+| YB103 | Curiosidade | por que a tampa do bueiro voa na tempestade: galeria enche, ar comprimido e água levantam 100+ kg de ferro; tampa ventilada/travada, cano maior (cidade: galeria_cheia, tampa_voa, alaga) | autoral https://en.wikipedia.org/wiki/Manhole_cover | FEITO |
+| YB104 | Curiosidade | Petrópolis 2022: 258 mm em 3 h, solo fino sobre rocha encharca e escorrega, 231 mortos; muro, dreno, raízes, sirenes (terreno: encosta corte/desaba/muro/gabiao, dreno, agua_muro, carga) | gringa: Brasil https://en.wikipedia.org/wiki/2022_Petr%C3%B3polis_floods | FEITO |
+| YB105 | Curiosidade | Derna 2023: duas barragens em cascata, a de cima transborda e rompe (22,5 mi m³), a onda derruba a de baixo; rachaduras desde 1998 (riacho: perfil represa, transborda, rompe, enchente) | gringa: Líbia https://en.wikipedia.org/wiki/Derna_dam_collapses | FEITO |
+| YB106 | Curiosidade | a Cloaca Maxima de Roma ainda funciona: Fórum era pântano, canal ~600 a.C. até o Tibre, depois abóbada de pedra (cidade: alaga, sujo, valeta, esgoto, ligacoes) | gringa: Itália https://en.wikipedia.org/wiki/Cloaca_Maxima | FEITO |
+| YB107 | Curiosidade | por que celeiro é vermelho: falu rödfärg da mina de cobre de Falun (óxido de ferro + centeio + linhaça), protege e deixa a madeira respirar (campo: foco geral com o celeiro vermelho, chuva, rotulos) | gringa: Suécia https://en.wikipedia.org/wiki/Falu_red | FEITO |
+| YB108 | Curiosidade | Oroville 2017: cratera no vertedouro (água sob a laje), vertedouro de emergência em encosta nua erode, 188 mil evacuados, US$ 1,1 bi (riacho: perfil represa, vertedouro, vaza, transborda, enchente) | autoral (EUA) https://en.wikipedia.org/wiki/Oroville_Dam_crisis | FEITO |
+Obs. 08/12: Evolução segue sem palco novo (fila só tem YB082/085/087); o horário de Evolução usa Curiosidade. Mundo novo (oficina/arranha-céu/montanha/litoral do PLANO-KIRO-MUNDOS.md) continua sendo o próximo passo para destravar Evolução.

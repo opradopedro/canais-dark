@@ -1,0 +1,337 @@
+{
+ "codigo": "YB106",
+ "formato": "Curiosidade",
+ "mundo": "cidade",
+ "autor": "claude",
+ "origem": "gringa: Itália, Cloaca Maxima de Roma (~600 a.C.): canal aberto que drenou o pântano do Fórum até o Tibre, depois coberto com abóbada de pedra; ainda drena parte do centro; Plínio conta que cabia uma carroça de feno https://en.wikipedia.org/wiki/Cloaca_Maxima",
+ "titulo": "Rome's 2,600-year-old sewer still works 🇮🇹 #engineering #shorts",
+ "capa": "2,600 YEARS OLD",
+ "descripcion": "The Roman Forum used to be a swamp. Around 600 BC, Romans dug a channel to drain it into the Tiber, then roofed it with stone. The Cloaca Maxima still carries water under Rome today.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "rome",
+  "cloaca maxima",
+  "sewer",
+  "ancient rome",
+  "drainage",
+  "italy",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Under Rome, there's a sewer that's been working for about 2,600 years.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It's called the Cloaca Maxima, the Greatest Sewer.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And it was built for a problem you'd never guess.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The heart of Rome, the Forum, was a swamp.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Rain from seven hills drained into one low valley, and just sat there.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Mud, mosquitoes, disease. No place to build a city center.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So around 600 BC, the Romans dug a channel through the valley, down to the river Tiber.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Gravity did the rest. The water ran downhill, and the ground dried out.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now they could pave the Forum and build temples on it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Later, they covered the channel with a stone vault and put the street on top.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "An arch carries weight by squeezing its stones together, so it barely needs mortar.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pliny wrote that some tunnels were wide enough for a wagon full of hay.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Houses, baths and latrines connected to it, flushing the waste away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Today, parts of it still drain the area around the Forum.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And you can still see where it pours into the Tiber, next to an old bridge.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Rome's first big project wasn't a temple. It was a drain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "esgoto",
+    "esgoto": 1,
+    "esgoto_nivel": 0.3,
+    "rotulo": "ROME, ITALY",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "esgoto",
+    "esgoto": 1,
+    "esgoto_nivel": 0.3,
+    "rotulo": "CLOACA MAXIMA"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "rua"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "rua",
+    "alaga": 0.4,
+    "sujo": 0.6,
+    "moscas": 0.6,
+    "rotulo": "A SWAMP",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "rua",
+    "chuva": 1,
+    "alaga": [
+     0.3,
+     0.6
+    ],
+    "sujo": 0.7,
+    "moscas": 0.8
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "rua",
+    "alaga": 0.6,
+    "sujo": 1,
+    "moscas": 1
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "rua",
+    "valeta": 1,
+    "alaga": [
+     0.6,
+     0.1
+    ],
+    "sujo": 0.5,
+    "rotulo": "DRAIN IT",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "rua",
+    "valeta": 1,
+    "alaga": 0.05
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "geral",
+    "valeta": 1
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "esgoto",
+    "esgoto": 1,
+    "esgoto_nivel": 0.3,
+    "valeta": 0,
+    "rotulo": "STONE VAULT",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "esgoto",
+    "esgoto": 1,
+    "esgoto_nivel": 0.3,
+    "marcas": [
+     {
+      "t": "Arch",
+      "x": -3.2,
+      "y": -2.2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "esgoto",
+    "esgoto": 1,
+    "esgoto_nivel": 0.3,
+    "rotulo": "WAGON WIDE"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "sub",
+    "esgoto": 1,
+    "ligacoes": 1,
+    "esgoto_nivel": [
+     0.3,
+     0.5
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "sub",
+    "esgoto": 1,
+    "ligacoes": 1,
+    "esgoto_nivel": 0.4,
+    "chuva": 0.5
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "esgoto",
+    "esgoto": 1,
+    "esgoto_nivel": 0.4,
+    "tratamento": 1,
+    "rotulo": "STILL FLOWING",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "geral",
+    "esgoto": 1,
+    "ligacoes": 1
+   }
+  },
+  {
+   "linea": 16,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 0,
+    "carros": 0,
+    "foco": "geral",
+    "esgoto": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 3,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 16,
+   "en": 0.05
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "codigo": "YB104",
+ "formato": "Curiosidade",
+ "mundo": "terreno",
+ "autor": "claude",
+ "origem": "gringa: Brasil, Petrópolis 15/02/2022: 258 mm em 3 horas (chuva de um mês), deslizamentos no Morro da Oficina, 231 mortos; encostas cortadas para casas, solo fino sobre rocha https://en.wikipedia.org/wiki/2022_Petr%C3%B3polis_floods",
+ "titulo": "In 3 hours, a month of rain hit this Brazilian city 🇧🇷 #engineering #shorts",
+ "capa": "A MONTH IN 3 HOURS",
+ "descripcion": "In February 2022, Petrópolis, Brazil got 258 mm of rain in three hours, a whole month's worth. Hillsides cut for houses turned to mud and slid. Here's why a wet hill fails, and what actually holds it.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "landslide",
+  "petropolis",
+  "brazil",
+  "retaining wall",
+  "rain",
+  "slope",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "In three hours, a month of rain fell on this city in Brazil.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Two hundred fifty-eight millimeters. And the hills came down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Petrópolis sits in the mountains above Rio. Flat land ran out long ago.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So people built up the slopes, cutting the hill straight down behind each house.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A dry hill holds itself up. The grains grip each other.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But here the soil is a thin layer, sitting on smooth rock.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Heavy rain fills every gap between the grains.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The soil gets heavier, and the water pushes the grains apart.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The grip is gone. The whole layer slides off the rock like a rug.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "On February 15th, 2022, that happened on dozens of slopes at once.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Two hundred thirty-one people died. The worst disaster in the city's history.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So what actually holds a wet hill?",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A wall at the foot of the cut, heavy enough to resist.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "With gravel and drain holes behind it, so the water gets out instead of pushing.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Plants with deep roots, stitching the soil together.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And sirens, so people leave before the slope does.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A hill doesn't fall because of rain. It falls because of the water inside it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "desaba",
+    "chuva": 1,
+    "rotulo": "PETRÓPOLIS, BRAZIL",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "desaba",
+    "chuva": 1,
+    "rotulo": "258 MM IN 3 H",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "natural"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "corte"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "corte",
+    "marcas": [
+     {
+      "t": "Grains grip",
+      "x": -2,
+      "y": -1
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "corte",
+    "marcas": [
+     {
+      "t": "Thin soil",
+      "x": -2,
+      "y": -0.5
+     },
+     {
+      "t": "Rock",
+      "x": -2,
+      "y": -3
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "corte",
+    "chuva": 1
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "corte",
+    "chuva": 1,
+    "carga": 1,
+    "rotulo": "HEAVY + SLIPPERY",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "desaba",
+    "chuva": 1,
+    "rotulo": "LANDSLIDE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "casa",
+    "encosta": "desaba",
+    "chuva": 1,
+    "racha": 0.8
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "geral",
+    "encosta": "desaba",
+    "chuva": 0.6,
+    "racha": 0.8,
+    "rotulo": "231 DEAD",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "muro"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "muro",
+    "rotulo": "RETAINING WALL",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "muro",
+    "dreno": 1,
+    "chuva": 1,
+    "agua_muro": [
+     0.6,
+     0.05
+    ],
+    "rotulo": "DRAINAGE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "gabiao",
+    "rotulo": "ROOTS + GABIONS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "geral",
+    "encosta": "muro",
+    "dreno": 1,
+    "chuva": 1,
+    "rotulo": "SIRENS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 16,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "muro",
+    "encosta": "muro",
+    "dreno": 1
+   }
+  },
+  {
+   "linea": 17,
+   "comp": "terreno",
+   "p": {
+    "casa": "casa",
+    "foco": "geral",
+    "encosta": "muro",
+    "dreno": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 12,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 13,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 17,
+   "en": 0.05
+  }
+ ]
+}

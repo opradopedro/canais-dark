@@ -1,0 +1,403 @@
+{
+ "codigo": "YB105",
+ "formato": "Curiosidade",
+ "mundo": "riacho",
+ "autor": "claude",
+ "origem": "gringa: Líbia, Derna 10-11/09/2023, tempestade Daniel: duas barragens de terra e enrocamento dos anos 1970 no Wadi Derna (Abu Mansour 22,5 milhões de m³ e Al-Bilad 1,5 milhão) romperam em cascata; rachaduras relatadas desde 1998 e manutenção parada; mais de 4 mil mortos https://en.wikipedia.org/wiki/Derna_dam_collapses",
+ "titulo": "Two dams failed in one night, one after the other 🇱🇾 #engineering #shorts",
+ "capa": "TWO DAMS, ONE NIGHT",
+ "descripcion": "In September 2023, Storm Daniel filled two old dams above Derna, Libya. The upper one overtopped and collapsed, and its flood hit the second dam, which failed too. Here's how a dirt dam dies, and why the second one never had a chance.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "dam",
+  "dam failure",
+  "derna",
+  "libya",
+  "storm daniel",
+  "flood",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "In one night, two dams failed, one right after the other.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The second one never had a chance. Here's why.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Above the city of Derna, a dry valley runs down to the sea.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In the 1970s, engineers built two dams across it, to protect the city from flash floods.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Both were made of rock and earth, with a clay core inside.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Cracks were reported back in 1998. The repairs never really happened.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In September 2023, Storm Daniel dumped over 400 millimeters on the hills in one day.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The valley poured it all into the upper dam, Abu Mansour.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The lake rose to the very top, and spilled over the crest.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Water running down a dirt dam eats it from the outside, fast.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It broke open, releasing twenty-two million cubic meters at once.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That wave slammed into the second, smaller dam downstream.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It was built for a flood, not for a whole lake arriving in minutes.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It collapsed too, and a wall of water and mud swept through the city.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "More than four thousand people died. Thousands more were never found.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A dam in a chain is only as safe as the dam above it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "agua": 4.6,
+    "transborda": 1,
+    "rompe": [
+     0,
+     0.6
+    ],
+    "lama": 1,
+    "foco": "jusante",
+    "rotulo": "DERNA, LIBYA",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "agua": 3.0,
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "agua": 0.6,
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "agua": 0.6,
+    "foco": "crista",
+    "rotulo": "BUILT 1970s"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "agua": 0.6,
+    "foco": "crista",
+    "marcas": [
+     {
+      "t": "Clay core",
+      "x": 0,
+      "y": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "agua": 0.6,
+    "vaza": 0.5,
+    "foco": "crista",
+    "rotulo": "CRACKS SINCE 1998",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "chuva": 1,
+    "agua": [
+     0.6,
+     3.6
+    ],
+    "foco": "represa",
+    "rotulo": "400+ MM",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "chuva": 1,
+    "agua": [
+     3.6,
+     4.4
+    ],
+    "lama": 1,
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "chuva": 1,
+    "agua": 4.6,
+    "lama": 1,
+    "transborda": [
+     0,
+     1
+    ],
+    "foco": "crista",
+    "rotulo": "OVERTOPPING",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "chuva": 1,
+    "agua": 4.6,
+    "lama": 1,
+    "transborda": 1,
+    "rompe": [
+     0,
+     0.4
+    ],
+    "foco": "jusante"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "chuva": 1,
+    "lama": 1,
+    "agua": [
+     4.6,
+     1.6
+    ],
+    "transborda": 1,
+    "rompe": [
+     0.4,
+     0.8
+    ],
+    "enchente": [
+     0,
+     1.0
+    ],
+    "foco": "jusante",
+    "rotulo": "22 MILLION M³",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "chuva": 1,
+    "lama": 1,
+    "agua": [
+     1.6,
+     4.6
+    ],
+    "transborda": [
+     0,
+     1
+    ],
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "chuva": 1,
+    "lama": 1,
+    "agua": 4.6,
+    "transborda": 1,
+    "rompe": [
+     0,
+     0.8
+    ],
+    "foco": "crista"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "chuva": 1,
+    "lama": 1,
+    "agua": 1.4,
+    "rompe": 0.8,
+    "enchente": [
+     0.6,
+     1.4
+    ],
+    "foco": "jusante"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "lama": 1,
+    "agua": 1.0,
+    "rompe": 0.8,
+    "enchente": 1.4,
+    "foco": "jusante",
+    "rotulo": "4,000+ DEAD",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "agua": 3.0,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "foco": "represa",
+    "rotulo": "INSPECT THE CHAIN",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 16,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "agua": 3.0,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "foco": "represa"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 5,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 13,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 15,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 16,
+   "en": 0.05
+  }
+ ]
+}

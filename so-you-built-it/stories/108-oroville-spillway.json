@@ -1,0 +1,389 @@
+{
+ "codigo": "YB108",
+ "formato": "Curiosidade",
+ "mundo": "riacho",
+ "autor": "claude",
+ "origem": "autoral (EUA). Oroville, Califórnia, fev/2017: a barragem mais alta dos EUA (235 m); a laje do vertedouro principal abriu uma cratera; reduziram a vazão, o lago subiu e a água passou pelo vertedouro de emergência (encosta sem revestimento) pela 1ª vez; a erosão avançou para a soleira e 188 mil pessoas foram evacuadas; reparo de ~US$ 1,1 bi https://en.wikipedia.org/wiki/Oroville_Dam_crisis",
+ "titulo": "America's tallest dam almost failed because of a crack 🌊 #engineering #shorts",
+ "capa": "188,000 EVACUATED",
+ "descripcion": "In February 2017, a crater opened in the main spillway of Oroville Dam, the tallest dam in the United States. Engineers slowed it down, the lake rose, and water ran over the emergency spillway for the first time ever. 188,000 people had to leave.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "dam",
+  "spillway",
+  "oroville",
+  "california",
+  "erosion",
+  "flood",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "The tallest dam in America almost failed, and the dam itself was fine.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The problem was the slide next to it: the spillway.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A spillway is a concrete chute that lets extra water out safely.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In February 2017, after weeks of storms, engineers opened it wide.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then a hole appeared in the chute, halfway down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Water had leaked under the slabs through cracks, and lifted them like a jack.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Once a slab breaks, fast water rips out the soil underneath.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So they slowed the spillway down. But the rain kept coming.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The lake rose to the emergency spillway, which had never been used.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It was just a concrete wall on top of a bare hillside.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Water poured over it and carved the dirt away, cutting back toward the wall.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "If that wall fell, a thirty-foot wave could hit the towns below.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A hundred eighty-eight thousand people were told to leave, that same night.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Engineers reopened the broken chute full blast, sacrificing it to lower the lake.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It worked. Then they rebuilt everything, for about one point one billion dollars.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A dam is only as strong as its emergency exit.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 4.0,
+    "foco": "represa",
+    "rotulo": "OROVILLE DAM",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 4.0,
+    "foco": "crista",
+    "rotulo": "SPILLWAY"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 4.0,
+    "foco": "jusante"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "agua": [
+     3.6,
+     4.2
+    ],
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "agua": 4.2,
+    "foco": "jusante",
+    "rotulo": "CRATER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "agua": 4.2,
+    "vaza": 1,
+    "foco": "jusante",
+    "rotulo": "WATER UNDER THE SLAB",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "lama": 1,
+    "agua": 4.2,
+    "vaza": 1,
+    "foco": "jusante"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "agua": [
+     4.2,
+     4.5
+    ],
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "agua": 4.5,
+    "foco": "crista"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "agua": 4.5,
+    "foco": "crista",
+    "rotulo": "BARE HILLSIDE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "lama": 1,
+    "agua": 4.6,
+    "transborda": [
+     0,
+     1
+    ],
+    "foco": "jusante"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "lama": 1,
+    "agua": 4.6,
+    "transborda": 1,
+    "enchente": [
+     0,
+     0.6
+    ],
+    "foco": "jusante",
+    "rotulo": "RISK OF COLLAPSE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "chuva": 1,
+    "lama": 1,
+    "agua": 4.6,
+    "transborda": 1,
+    "foco": "jusante",
+    "rotulo": "188,000 EVACUATED",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": [
+     4.6,
+     3.8
+    ],
+    "foco": "represa",
+    "rotulo": "LOWER THE LAKE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.6,
+    "foco": "crista",
+    "rotulo": "$1.1 BILLION",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.6,
+    "foco": "represa"
+   }
+  },
+  {
+   "linea": 16,
+   "comp": "riacho",
+   "p": {
+    "perfil": "represa",
+    "nucleo": 1,
+    "dreno": 1,
+    "vertedouro": 1,
+    "enrocamento": 1,
+    "agua": 3.6,
+    "foco": "represa"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 10,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 13,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 16,
+   "en": 0.05
+  }
+ ]
+}

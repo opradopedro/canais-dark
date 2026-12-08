@@ -1,0 +1,419 @@
+{
+ "codigo": "YB103",
+ "formato": "Curiosidade",
+ "mundo": "cidade",
+ "autor": "claude",
+ "origem": "autoral. Fatos: na chuva forte a galeria enche, a água empurra o ar à frente e a pressão levanta a tampa de ferro fundido (40 a 130 kg); solução: tampas ventiladas/travadas e galerias maiores https://en.wikipedia.org/wiki/Manhole_cover",
+ "titulo": "Why manhole covers fly off in a storm 🌧️ #engineering #shorts",
+ "capa": "IT FLIES",
+ "descripcion": "In a big storm, a cast iron manhole cover weighing as much as a person can jump right out of the street. The storm drain under it fills up, and the water and trapped air push it out like a cork.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "manhole",
+  "storm drain",
+  "flood",
+  "rain",
+  "city",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "In a big storm, a manhole cover can shoot out of the street like a cork.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And that cover is solid cast iron. It can weigh over a hundred kilos.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So what can lift it? Look under the street.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Rain runs off the roofs and the asphalt, into the curb drains.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "From there, it falls into a big pipe: the storm drain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Normally that pipe is half air. That's fine.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But in a cloudburst, water pours in faster than the pipe can carry it away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The water rushes in and shoves the trapped air ahead of it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The air has one way out: up the manhole shaft.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pressure builds under the cover, and then the water itself pushes from below.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The cover jumps, and a geyser of dirty water blasts into the street.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now there's an open hole hidden under the flood. That's the real danger.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So cities fight back in a few ways.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Vented covers with holes, so the air escapes before pressure builds.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Hinged or locked covers that lift a little, then fall back into place.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And bigger pipes, so the water never runs out of room.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So if you see water bubbling out of a manhole, stay far away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": 1,
+    "tampa_voa": [
+     0,
+     1
+    ],
+    "rotulo": "FLYING COVER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "galeria": "pequena",
+    "rotulo": "OVER 100 KG"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "sub",
+    "galeria": "pequena"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": 0.3
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "sub",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": [
+     0.3,
+     0.6
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "sub",
+    "galeria": "pequena",
+    "galeria_cheia": 0.5,
+    "marcas": [
+     {
+      "t": "Air",
+      "x": 0,
+      "y": -2.2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "sub",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": [
+     0.6,
+     1
+    ],
+    "rotulo": "TOO MUCH WATER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "sub",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": 1,
+    "marcas": [
+     {
+      "t": "Air squeezed",
+      "x": 0,
+      "y": -2.2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "sub",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": 1
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": 1,
+    "tampa_voa": [
+     0,
+     0.5
+    ],
+    "rotulo": "PRESSURE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": 1,
+    "tampa_voa": [
+     0.5,
+     1
+    ],
+    "alaga": [
+     0,
+     0.3
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "chuva": 1,
+    "galeria": "pequena",
+    "galeria_cheia": 1,
+    "tampa_voa": 1,
+    "alaga": 0.4,
+    "rotulo": "HIDDEN HOLE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "geral",
+    "chuva": 0.5,
+    "galeria": "grande",
+    "alaga": [
+     0.4,
+     0
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "galeria": "grande",
+    "rotulo": "VENTED COVERS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "galeria": "grande",
+    "tampa_voa": [
+     0,
+     0.15
+    ],
+    "rotulo": "LOCKED",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "sub",
+    "galeria": "grande",
+    "galeria_cheia": 0.5,
+    "rotulo": "BIGGER PIPES",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 16,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "rua",
+    "chuva": 1,
+    "galeria": "grande",
+    "galeria_cheia": 1
+   }
+  },
+  {
+   "linea": 17,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "carros": 2,
+    "boca": 1,
+    "pv": 1,
+    "foco": "geral",
+    "galeria": "grande"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 13,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 17,
+   "en": 0.05
+  }
+ ]
+}
