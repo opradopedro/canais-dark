@@ -1,0 +1,1397 @@
+{
+ "formato": "Myth",
+ "tema": "mito",
+ "paleta": "nordico",
+ "piano": 0,
+ "origem": "autoral (backlog Ragnarök; solstício/Yule). Fontes: Snorri Sturluson, Edda em prosa, Gylfaginning 49-53 https://www.gutenberg.org/ebooks/18947 ; Völuspá; Grímnismál 23",
+ "serie": "ragnarok",
+ "serie_titulo": "Ragnarök | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "norse mythology",
+  "ragnarok",
+  "odin",
+  "thor",
+  "loki",
+  "fenrir",
+  "viking",
+  "mythology",
+  "prose edda",
+  "story time"
+ ],
+ "codigo": "CL084",
+ "parte": 2,
+ "titulo": "Loki's punishment shakes the Earth to this day ⚔️ Ragnarök Part 2 #mythology #shorts",
+ "capa": "VENOM FOREVER",
+ "description": "Loki tricked a blind god into killing Balder, then hid in a waterfall as a salmon. The gods caught him, and his punishment, the Edda says, is why the earth shakes. Then comes the Fimbulwinter.\n\n> Part 3: {when_next}.\nWas Loki's punishment fair?\n\nRetold from the Prose Edda (Snorri Sturluson, c. 1220) and the Poetic Edda (Völuspá). A myth, not history.\n#mythology #norsemythology #ragnarok #vikings #shorts",
+ "anterior": "CL083",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "odin": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#3a3a4a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "thor": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "loki": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#2a5a3a"
+  },
+  "balder": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#ece6da"
+  },
+  "hod": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#5a5a5a"
+  },
+  "heimdall": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "freyr": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#6a5a2a"
+  },
+  "vidar": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "frigg": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a6a"
+  },
+  "sigyn": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#6a3a3a"
+  },
+  "rastejante": {
+   "tipo": "humano",
+   "rosto_cor": "#4a3a2a",
+   "membro": "#4a3a2a",
+   "roupa": "trapos",
+   "roupa_cor": "#2e2216",
+   "sem_rosto": true,
+   "cabelo": "careca",
+   "desgaste": 0.8
+  },
+  "cao": {
+   "tipo": "cao",
+   "pelo": "#141414",
+   "olhos_cor": "#ffd23a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "Loki killed the most loved god in Asgard, and now he had to *hide*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "rastejante",
+      "pose": "agachar",
+      "rosto": "calmo",
+      "u": 0.5,
+      "v": 0.93,
+      "esc": 1.15
+     }
+    ]
+   }
+  },
+  {
+   "texto": "If the gods caught him, his punishment would last until the end of the world.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "rastejante",
+      "pose": "agachar",
+      "rosto": "calmo",
+      "u": 0.5,
+      "v": 0.93,
+      "esc": 1.0,
+      "vira": 1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He built a house on a mountain with four doors, to watch every direction.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-salto",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "By day, he hid in the waterfall as a salmon.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-salto",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "pular",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "At night he wove a net, guessing how they'd catch him.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-entrada-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "apontar",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Then he saw the gods coming, burned the net, and jumped in the river.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-salto",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "pular",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But Kvasir, the wisest god, saw the net's pattern in the *ashes*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-entrada",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "They wove one just like it and dragged the river.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-salto",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "thor",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "odin",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Twice Loki slipped past. The third time, he leaped over the net.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-salto-tempestade",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "pular",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And Thor grabbed him in midair, by the *tail*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-salto-tempestade",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "thor",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "loki",
+      "pose": "susto",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Caught",
+     "valor": "by the tail",
+     "sub": "why salmon taper at the tail (Edda)",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Stay, because the punishment was worse than death.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-entrada-noite",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "thor",
+      "pose": "andar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "loki",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "They dragged Loki into a cave and bound him across three sharp stones.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "deitado",
+      "rosto": "medo",
+      "v": 0.8,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Above his face, the giantess Skadi hung a venomous snake.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-noite",
+    "cam": {
+     "z": [
+      1.2,
+      1.32
+     ],
+     "x": 0.53,
+     "y": 0.66
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "deitado",
+      "rosto": "choque",
+      "v": 0.8,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.36
+     },
+     {
+      "id": "rastejante",
+      "pose": "agachar",
+      "rosto": "calmo",
+      "u": 0.7,
+      "v": 0.93,
+      "esc": 1.0,
+      "vira": -1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Its poison drips onto him, drop by drop, forever.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "susto",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Only his wife Sigyn stayed, holding a bowl to catch the venom.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "sigyn",
+      "pose": "apontar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But when the bowl fills, she has to turn away to empty it.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-entrada-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "sigyn",
+      "pose": "andar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Then the venom hits, and Loki twists so hard the whole earth *shakes*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-tempestade",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "susto",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Earthquakes",
+     "valor": "Loki in pain",
+     "sub": "the Norse explanation",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "That's what an earthquake was, to the Vikings.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-beira-tempestade",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "chuva"
+    ]
+   }
+  },
+  {
+   "texto": "And deep in the rock, his chains slowly grow thin.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-noite",
+    "cam": {
+     "z": [
+      1.2,
+      1.32
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "loki",
+      "pose": "deitado",
+      "rosto": "raiva",
+      "v": 0.8,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Before they break, comes the Fimbulwinter: three winters, no summer between.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-topo-neve",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "neblina"
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Fimbulwinter",
+     "valor": "3 winters",
+     "sub": "with no summer between",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Snow from every direction. Frost that kills crops and herds.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-beira-neve",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "heimdall",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Brothers kill brothers for food. No oath means anything anymore.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-beira-neve",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "heimdall",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.32
+     },
+     {
+      "id": "vidar",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "escudo",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Then Sköll, the wolf who always chased the sun, catches her.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-topo-tempestade",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "cao",
+      "pose": "parado",
+      "rosto": "calmo",
+      "u": 0.5,
+      "v": 0.93,
+      "esc": 1.2,
+      "vira": 1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "His brother Hati swallows the *moon*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-topo-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "cao",
+      "pose": "parado",
+      "rosto": "calmo",
+      "u": 0.5,
+      "v": 0.93,
+      "esc": 1.2,
+      "vira": 1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And the world goes dark. Part three, {when_next}.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-nuvens-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "odin",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 9,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 16,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-ragnarok",
+ "elenco_3d": {
+  "odin": {
+   "semente": 8301,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "rei",
+   "camisa": "#3a3a4a",
+   "acessorio": "barba"
+  },
+  "thor": {
+   "semente": 8302,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "loki": {
+   "semente": 8303,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#2a5a3a"
+  },
+  "balder": {
+   "semente": 8304,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#ece6da"
+  },
+  "hod": {
+   "semente": 8305,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#5a5a5a"
+  },
+  "heimdall": {
+   "semente": 8306,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta"
+  },
+  "freyr": {
+   "semente": 8307,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a5a2a"
+  },
+  "vidar": {
+   "semente": 8308,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "frigg": {
+   "semente": 8309,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#3a4a6a"
+  },
+  "sigyn": {
+   "semente": 8310,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "roupa": "chines",
+   "camisa": "#6a3a3a"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "salto",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Running_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "fundo",
+    "plano": "medio",
+    "luz": "noite",
+    "criatura": {
+     "tipo": "rastejante",
+     "marca": "fundo"
+    }
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "salto",
+    "plano": "aberto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "salto",
+    "plano": "baixo",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Jump_Full_Short",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "entrada",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Interact",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "salto",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Jump_Full_Long",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "entrada",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Idle_B",
+      "rosto": "desconfiado",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "salto",
+    "plano": "aberto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "thor",
+      "acao": "Interact",
+      "rosto": "bravo"
+     },
+     {
+      "id": "odin",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "salto",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Jump_Full_Long",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "salto",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "thor",
+      "acao": "Melee_Unarmed_Attack_Punch_A",
+      "rosto": "bravo"
+     },
+     {
+      "id": "loki",
+      "acao": "Hit_A",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "entrada",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "thor",
+      "acao": "Walking_A",
+      "rosto": "bravo"
+     },
+     {
+      "id": "loki",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "fundo",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Lie_Idle",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "fundo",
+    "plano": "baixo",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Lie_Idle",
+      "rosto": "susto"
+     }
+    ],
+    "criatura": {
+     "tipo": "rastejante",
+     "marca": "fundo"
+    }
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "fundo",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Hit_B",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "fundo",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "sigyn",
+      "acao": "Holding_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "entrada",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "sigyn",
+      "acao": "Walking_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "fundo",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Hit_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "beira",
+    "plano": "aberto",
+    "luz": "tempestade"
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "fundo",
+    "plano": "baixo",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "loki",
+      "acao": "Lie_Idle",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "topo",
+    "plano": "aberto",
+    "luz": "neve"
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "beira",
+    "plano": "medio",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "heimdall",
+      "acao": "Idle_A",
+      "rosto": "medo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "beira",
+    "plano": "close",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "heimdall",
+      "acao": "Melee_1H_Attack_Chop",
+      "rosto": "bravo",
+      "segura": "espada"
+     },
+     {
+      "id": "vidar",
+      "acao": "Melee_Block",
+      "rosto": "bravo",
+      "segura": "escudo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 22,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "topo",
+    "plano": "medio",
+    "luz": "tempestade",
+    "criatura": {
+     "tipo": "cao_negro",
+     "marca": "topo"
+    }
+   }
+  },
+  {
+   "linea": 23,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "topo",
+    "plano": "close",
+    "luz": "noite",
+    "criatura": {
+     "tipo": "cao_negro",
+     "marca": "topo"
+    }
+   }
+  },
+  {
+   "linea": 24,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "nuvens",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "odin",
+      "acao": "Idle_A",
+      "rosto": "medo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

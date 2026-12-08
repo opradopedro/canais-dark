@@ -73,6 +73,51 @@
    "lugar": "montanha_nuvens/salto (tempestade)",
    "prompt": "a roaring waterfall plunging into a deep mountain pool, Franang's falls, a lone house with four doors on the cliff above, under a dark stormy sky",
    "seed": 229
+  },
+  "caverna_reino-fundo-noite": {
+   "lugar": "caverna_reino/fundo (noite)",
+   "prompt": "a dark cavern, three sharp stone slabs on the floor, a huge serpent hanging from the rock ceiling dripping venom, at night, blue moonlight and torches",
+   "seed": 145
+  },
+  "montanha_nuvens-salto": {
+   "lugar": "montanha_nuvens/salto (dia)",
+   "prompt": "a roaring waterfall plunging into a deep mountain pool, Franang's falls, a lone house with four doors on the cliff above, in daylight",
+   "seed": 152
+  },
+  "caverna_reino-entrada": {
+   "lugar": "caverna_reino/entrada (dia)",
+   "prompt": "a cave mouth in a rocky mountain gorge, a waterfall beside it, in daylight",
+   "seed": 166
+  },
+  "caverna_reino-fundo-tempestade": {
+   "lugar": "caverna_reino/fundo (tempestade)",
+   "prompt": "a dark cavern, three sharp stone slabs on the floor, a huge serpent hanging from the rock ceiling dripping venom, under a dark stormy sky",
+   "seed": 173
+  },
+  "montanha_nuvens-beira-tempestade": {
+   "lugar": "montanha_nuvens/beira (tempestade)",
+   "prompt": "a frozen Norse village on a cliff edge, snow burying the longhouses, starving people fighting over food, under a dark stormy sky",
+   "seed": 180
+  },
+  "montanha_nuvens-topo-neve": {
+   "lugar": "montanha_nuvens/topo (neve)",
+   "prompt": "a frozen mountain peak in an endless winter, black sky, two giant wolves chasing the sun and the moon across the sky, in falling snow",
+   "seed": 187
+  },
+  "montanha_nuvens-beira-neve": {
+   "lugar": "montanha_nuvens/beira (neve)",
+   "prompt": "a frozen Norse village on a cliff edge, snow burying the longhouses, starving people fighting over food, in falling snow",
+   "seed": 194
+  },
+  "montanha_nuvens-topo-noite": {
+   "lugar": "montanha_nuvens/topo (noite)",
+   "prompt": "a frozen mountain peak in an endless winter, black sky, two giant wolves chasing the sun and the moon across the sky, at night, blue moonlight and torches",
+   "seed": 208
+  },
+  "palacio_ceu-nuvens-noite": {
+   "lugar": "palacio_ceu/nuvens (noite)",
+   "prompt": "Asgard, a fortress city of golden-roofed Viking halls high above the clouds, at night, blue moonlight and torches",
+   "seed": 215
   }
  }
 }
