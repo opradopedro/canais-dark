@@ -1,0 +1,88 @@
+{
+ "mundo": "hm-santos-inocentes",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 59,
+ "cenarios": {
+  "bairro-frente_casa": {
+   "lugar": "bairro/frente_casa (noite)",
+   "prompt": "the wooden front door of a colorful old house in a neighborhood of Puebla, Mexico, a small porch light, a wrought iron window grille, at night, dark blue moonlight, deep shadows",
+   "seed": 100
+  },
+  "bairro-calcada": {
+   "lugar": "bairro/calcada (noite)",
+   "prompt": "a narrow cobblestone sidewalk in Puebla, Mexico, colorful old houses with wrought iron window grilles, at night, dark blue moonlight, deep shadows",
+   "seed": 107
+  },
+  "bairro-rua-dia": {
+   "lugar": "bairro/rua (dia)",
+   "prompt": "a narrow street of colorful old houses in Puebla, Mexico, a church dome at the end, leftover Christmas paper banners overhead, in pale overcast daylight",
+   "seed": 114
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "a family living room in an old house in Puebla, Mexico, a worn sofa, a Christmas nativity scene and a big wall mirror, in pale overcast daylight",
+   "seed": 121
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "the inside of the wooden front door of an old house in Puebla, Mexico, a tiled entry, a small altar with a candle, in pale overcast daylight",
+   "seed": 128
+  },
+  "casa_interior-janela-dia": {
+   "lugar": "casa_interior/janela (dia)",
+   "prompt": "a living room window with a wrought iron grille in an old house in Puebla, Mexico, a big wall mirror covered with a white sheet, in pale overcast daylight",
+   "seed": 135
+  },
+  "casa_interior-quarto-dia": {
+   "lugar": "casa_interior/quarto (dia)",
+   "prompt": "a young man's bedroom in Puebla, Mexico, an unmade bed, a football poster, clothes on a chair, in pale overcast daylight",
+   "seed": 142
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the inside of the wooden front door of an old house in Puebla, Mexico, a tiled entry, a small altar with a candle, at night, dark blue moonlight, deep shadows",
+   "seed": 149
+  },
+  "bairro-rua": {
+   "lugar": "bairro/rua (noite)",
+   "prompt": "a narrow street of colorful old houses in Puebla, Mexico, a church dome at the end, leftover Christmas paper banners overhead, at night, dark blue moonlight, deep shadows",
+   "seed": 156
+  },
+  "bairro-poste": {
+   "lugar": "bairro/poste (noite)",
+   "prompt": "a quiet street corner in Puebla, Mexico under one yellow street lamp, a closed corner store, at night, dark blue moonlight, deep shadows",
+   "seed": 163
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a family living room in an old house in Puebla, Mexico, a worn sofa, a Christmas nativity scene and a big wall mirror, at night, dark blue moonlight, deep shadows",
+   "seed": 100
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a young man's bedroom in Puebla, Mexico, an unmade bed, a football poster, clothes on a chair, at night, dark blue moonlight, deep shadows",
+   "seed": 107
+  },
+  "bairro-calcada-dia": {
+   "lugar": "bairro/calcada (dia)",
+   "prompt": "a narrow cobblestone sidewalk in Puebla, Mexico, colorful old houses with wrought iron window grilles, in pale overcast daylight",
+   "seed": 121
+  },
+  "bairro-poste-dia": {
+   "lugar": "bairro/poste (dia)",
+   "prompt": "a quiet street corner in Puebla, Mexico under one yellow street lamp, a closed corner store, in pale overcast daylight",
+   "seed": 128
+  },
+  "bairro-frente_casa-dia": {
+   "lugar": "bairro/frente_casa (dia)",
+   "prompt": "the wooden front door of a colorful old house in a neighborhood of Puebla, Mexico, a small porch light, a wrought iron window grille, in pale overcast daylight",
+   "seed": 135
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a living room window with a wrought iron grille in an old house in Puebla, Mexico, a big wall mirror covered with a white sheet, at night, dark blue moonlight, deep shadows",
+   "seed": 149
+  }
+ }
+}
