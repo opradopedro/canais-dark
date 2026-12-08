@@ -1,0 +1,63 @@
+{
+ "mundo": "sv-night-lift",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 55,
+ "cenarios": {
+  "floresta-pe_torre": {
+   "lugar": "floresta/pe_torre (noite)",
+   "prompt": "the base of a steel chairlift tower on a snowy ski slope in the Colorado Rockies, empty chairs hanging on the cable above, pine trees, at night, dark blue moonlight, deep shadows",
+   "seed": 127
+  },
+  "floresta-fundo": {
+   "lugar": "floresta/fundo (noite)",
+   "prompt": "a line of chairlift chairs disappearing up into falling snow on a dark mountain, at night, dark blue moonlight, deep shadows",
+   "seed": 134
+  },
+  "floresta-trilha": {
+   "lugar": "floresta/trilha (noite)",
+   "prompt": "a wide groomed ski run in the Colorado Rockies, a red snowcat with bright headlights, a chairlift line overhead, at night, dark blue moonlight, deep shadows",
+   "seed": 141
+  },
+  "floresta-entre_arvores": {
+   "lugar": "floresta/entre_arvores (noite)",
+   "prompt": "dense snowy pine trees beside a ski run, a chairlift cable and chairs passing overhead, at night, dark blue moonlight, deep shadows",
+   "seed": 148
+  },
+  "estrada-ponto-dia": {
+   "lugar": "estrada/ponto (dia)",
+   "prompt": "the base area of a ski resort, a closed wooden ski lodge with big windows next to the bottom chairlift station, snow, in pale overcast daylight",
+   "seed": 155
+  },
+  "floresta-pe_torre-dia": {
+   "lugar": "floresta/pe_torre (dia)",
+   "prompt": "the base of a steel chairlift tower on a snowy ski slope in the Colorado Rockies, empty chairs hanging on the cable above, pine trees, in pale overcast daylight",
+   "seed": 162
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "the inside of the glass front door of a wooden ski lodge, ski racks and a dark rental counter, in pale overcast daylight",
+   "seed": 169
+  },
+  "floresta-clareira": {
+   "lugar": "floresta/clareira (noite)",
+   "prompt": "the top station of a chairlift on a snowy Colorado mountain peak, a small dark lift house with a bull wheel, at night, dark blue moonlight, deep shadows",
+   "seed": 176
+  },
+  "estrada-ponto": {
+   "lugar": "estrada/ponto (noite)",
+   "prompt": "the base area of a ski resort, a closed wooden ski lodge with big windows next to the bottom chairlift station, snow, at night, dark blue moonlight, deep shadows",
+   "seed": 155
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the inside of the glass front door of a wooden ski lodge, ski racks and a dark rental counter, at night, dark blue moonlight, deep shadows",
+   "seed": 169
+  },
+  "casa_interior-janela-dia": {
+   "lugar": "casa_interior/janela (dia)",
+   "prompt": "inside a dark wooden ski lodge, big windows looking out at the bottom of a chairlift in the snow, in pale overcast daylight",
+   "seed": 183
+  }
+ }
+}
