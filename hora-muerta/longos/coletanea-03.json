@@ -1,0 +1,60 @@
+{
+ "titulo": "3 relatos de terror para escuchar en la oscuridad",
+ "descricao": "1. El plato de más\n2. Bebé azul\n3. Los niños de más",
+ "capa_texto": "3 RELATOS DE TERROR",
+ "series": [
+  "plato-de-mas",
+  "bebe-azul",
+  "ninos-de-mas"
+ ],
+ "partes": [
+  {
+   "codigo": "HM061",
+   "roteiro": "hora-muerta/stories/061-plato-de-mas-1.json",
+   "youtube": "vLWq00T_1fw",
+   "estado": "publicado",
+   "rotulo": "El plato de más"
+  },
+  {
+   "codigo": "HM062",
+   "roteiro": "hora-muerta/stories/062-plato-de-mas-2.json",
+   "youtube": "NwU2LFi8XWM",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM063",
+   "roteiro": "hora-muerta/stories/063-bebe-azul-1.json",
+   "youtube": "TFv2z-GYaaE",
+   "estado": "publicado",
+   "rotulo": "Bebé azul"
+  },
+  {
+   "codigo": "HM064",
+   "roteiro": "hora-muerta/stories/064-bebe-azul-2.json",
+   "youtube": "XcmWGVkHDgw",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM065",
+   "roteiro": "hora-muerta/stories/065-ninos-de-mas-1.json",
+   "youtube": "J6k1Lorw5ms",
+   "estado": "publicado",
+   "rotulo": "Los niños de más"
+  },
+  {
+   "codigo": "HM066",
+   "roteiro": "hora-muerta/stories/066-ninos-de-mas-2.json",
+   "youtube": "84yLT_88owo",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-09T02:55:46Z",
+ "feito": {
+  "youtube": "SC5z6JG6y6I",
+  "quando": "2026-12-09T03:41:45Z",
+  "min": 10.1
+ }
+}
