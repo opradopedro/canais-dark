@@ -1754,17 +1754,17 @@
 "tt": {
 "comentarios": 2,
 "compart": 1,
-"curtidas": 236,
-"posts": 27,
+"curtidas": 237,
+"posts": 28,
 "seguidores": 7,
-"views": 7485
+"views": 7500
 },
 "yt": {
 "comentarios": 1,
 "inscritos": 3,
 "likes": 25,
-"videos": 41,
-"views": 3689
+"videos": 42,
+"views": 3717
 }
 },
 "hm": {
@@ -1781,7 +1781,7 @@
 "inscritos": 78,
 "likes": 325,
 "videos": 53,
-"views": 15764
+"views": 15868
 }
 },
 "sv": {
@@ -1791,14 +1791,14 @@
 "curtidas": 43,
 "posts": 21,
 "seguidores": 0,
-"views": 1580
+"views": 1581
 },
 "yt": {
 "comentarios": 2,
 "inscritos": 31,
 "likes": 122,
 "videos": 40,
-"views": 7911
+"views": 7916
 }
 },
 "yb": {
@@ -1808,14 +1808,14 @@
 "curtidas": 299,
 "posts": 53,
 "seguidores": 8,
-"views": 9783
+"views": 9848
 },
 "yt": {
 "comentarios": 29,
 "inscritos": 108,
 "likes": 1708,
 "videos": 96,
-"views": 97017
+"views": 97729
 }
 }
 }
