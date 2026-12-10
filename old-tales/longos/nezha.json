@@ -17,5 +17,48 @@
   "nezha"
  ],
  "abertura": "old-tales/longos/nezha-abertura.json",
- "epilogo": "old-tales/longos/nezha-epilogo.json"
+ "epilogo": "old-tales/longos/nezha-epilogo.json",
+ "partes": [
+  {
+   "codigo": "CL068",
+   "roteiro": "old-tales/stories/068-nezha-1.json",
+   "youtube": "bPPIHVDKrNs",
+   "estado": "publicado",
+   "rotulo": "Part 1"
+  },
+  {
+   "codigo": "CL069",
+   "roteiro": "old-tales/stories/069-nezha-2.json",
+   "youtube": "AvcaGYyba2A",
+   "estado": "publicado",
+   "rotulo": "Part 2"
+  },
+  {
+   "codigo": "CL070",
+   "roteiro": "old-tales/stories/070-nezha-3.json",
+   "youtube": "cbSj1YC2R8I",
+   "estado": "publicado",
+   "rotulo": "Part 3"
+  },
+  {
+   "codigo": "CL071",
+   "roteiro": "old-tales/stories/071-nezha-4.json",
+   "youtube": "KmviVHtYUsY",
+   "estado": "publicado",
+   "rotulo": "Part 4"
+  },
+  {
+   "codigo": "CL072",
+   "roteiro": "old-tales/stories/072-nezha-5.json",
+   "youtube": "T7H9j7-Ko3k",
+   "estado": "publicado",
+   "rotulo": "Part 5"
+  }
+ ],
+ "liberar_em": "2026-12-10T07:06:59Z",
+ "feito": {
+  "youtube": "o4po0yro-SM",
+  "quando": "2026-12-10T07:52:30Z",
+  "min": 10.9
+ }
 }
