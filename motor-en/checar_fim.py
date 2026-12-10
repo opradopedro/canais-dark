@@ -96,6 +96,42 @@ def conferir(mp4, cauda=2.0, final=0.7):
 CONSERTAVEL = ("estouro no fim", "ultimo ")
 
 
+def _regravar_audio(mp4, b):
+    import os, tempfile
+    d = tempfile.mkdtemp()
+    raw, novo = os.path.join(d, "a.f32"), os.path.join(d, "novo.mp4")
+    np.asarray(b, dtype=np.float32).tofile(raw)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", raw,
+                    "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ac", "2",
+                    "-movflags", "+faststart", "-shortest", novo], check=True)
+    os.replace(novo, mp4)
+    os.remove(raw); os.rmdir(d)
+
+
+def _silenciar_estatica(mp4, voltas=2):
+    """Silencia (com rampa de 10 ms) cada trecho de estatica de TV achado pelo estatica.py, com 20 ms de folga."""
+    import estatica
+    for _ in range(voltas):
+        a = _audio(mp4).astype(np.float64)
+        rms, _ = _janelas(a)
+        t = np.arange(len(rms)) * JAN
+        corpo = (t >= 1.0) & (t < len(a) / SR - 3.0)
+        ref = float(np.percentile(rms[corpo], 90))
+        trechos = estatica.achar_estatica(a, SR, ref=ref)
+        if not trechos:
+            break
+        ganho = np.ones(len(a))
+        folga, rampa = int(0.02 * SR), int(0.01 * SR)
+        for i0, i1 in trechos:
+            i0, i1 = max(0, i0 - folga), min(len(a), i1 + folga)
+            ganho[i0:i1] = 0.0
+            ganho[max(0, i0 - rampa):i0] = np.minimum(ganho[max(0, i0 - rampa):i0], np.linspace(1, 0, i0 - max(0, i0 - rampa)))
+            ganho[i1:min(len(a), i1 + rampa)] = np.minimum(ganho[i1:min(len(a), i1 + rampa)],
+                                                           np.linspace(0, 1, min(len(a), i1 + rampa) - i1))
+        _regravar_audio(mp4, a * ganho)
+    return conferir(mp4)
+
+
 def consertar(mp4, voltas=5):
     """CONSERTO AUTOMATICO do fim (21/11: SV040 barrado 3 dias seguidos porque a ULTIMA PALAVRA da voz saiu 1,5 dB
     mais alta que a fala; nao era chiado nem susto). So mexe quando o laudo reprova APENAS por volume (estouro no fim /
@@ -107,6 +143,15 @@ def consertar(mp4, voltas=5):
     if r["ok"]:
         return r
     partes = [m.strip() for m in r["motivo"].split(";")]
+    if any(m.startswith("estatica de TV") for m in partes):
+        # 10/12: SV058 barrado 4x na nuvem por 0,12 s de estatica do Gemini no MEIO (46 s), com a mesma voz do banco
+        # a cada tentativa (o canal ficou sem Short em 10/12). Estalo de ruido branco nao e fala: silencia o trecho.
+        r = _silenciar_estatica(mp4)
+        print(f"conserto da estatica: {'OK' if r['ok'] else r['motivo']}", flush=True)
+        if r["ok"]:
+            r["consertado"] = "estatica"
+            return r
+        partes = [m.strip() for m in r["motivo"].split(";")]
     if not all(m.startswith(CONSERTAVEL) for m in partes):
         return r
     for volta in range(1, voltas + 1):
