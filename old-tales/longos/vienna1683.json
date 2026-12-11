@@ -1,0 +1,22 @@
+{
+ "_obs": "Video longo de Viena 1683 (formato do Pedro 15/11: 1 serie por longo). As partes CL088-CL092 entram sozinhas quando a parte 5 for publicada.",
+ "titulo": "The Siege of Vienna, 1683: 60 Days Inside the Walls and the Biggest Cavalry Charge in History | Full Story",
+ "descricao": "Live the Siege of Vienna from inside the walls: the emperor who fled, the war of tunnels and gunpowder under the bastions, the spy who walked through the Ottoman camp, the relief army on the Kahlenberg, and the charge of the Polish winged hussars on 12 September 1683.\n\nAll 5 parts in one video, plus what is true and what is legend: why the hussars wore wings, the Ottoman tents in Polish museums, and the coffee, croissant and bagel myths.\n\nYou are a fictional volunteer; the events and people are real.",
+ "tags": [
+  "battle of vienna",
+  "siege of vienna",
+  "1683",
+  "winged hussars",
+  "jan sobieski",
+  "ottoman empire",
+  "history full story",
+  "pov history",
+  "old tales"
+ ],
+ "capa_texto": "18,000 RIDERS",
+ "series": [
+  "vienna1683"
+ ],
+ "abertura": "old-tales/longos/vienna1683-abertura.json",
+ "epilogo": "old-tales/longos/vienna1683-epilogo.json"
+}

@@ -1,0 +1,163 @@
+{
+ "mundo": "cl-vienna1683",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "dark epic 17th century Baroque war illustration, Vienna 1683, smoke and gunpowder, steel, crimson and gold accents, dramatic moody light, realistic proportions, mature adult tone, not childish",
+ "ordem": 64,
+ "cenarios": {
+  "campo_batalha-vindo": {
+   "lugar": "campo_batalha/vindo (dia)",
+   "prompt": "an enormous Ottoman army camp around Vienna in 1683, thousands of colorful tents to the horizon, banners, in daylight",
+   "seed": 108
+  },
+  "esparta_cidade-escada-tempestade": {
+   "lugar": "esparta_cidade/escada (tempestade)",
+   "prompt": "the top of the thick star-shaped city walls of Vienna in 1683, cannons on the bastion, the city behind, under a dark stormy sky",
+   "seed": 115
+  },
+  "esparta_cidade-mercado": {
+   "lugar": "esparta_cidade/mercado (dia)",
+   "prompt": "a narrow street in old Vienna in 1683, shuttered shops, wounded soldiers on straw, a priest walking, in daylight",
+   "seed": 122
+  },
+  "esparta_cidade-praca": {
+   "lugar": "esparta_cidade/praca (dia)",
+   "prompt": "St. Stephen's Square in Vienna in 1683, the tall Gothic cathedral spire, frightened townspeople and militia with muskets, in daylight",
+   "seed": 129
+  },
+  "palacio_ceu-colunas": {
+   "lugar": "palacio_ceu/colunas (dia)",
+   "prompt": "an empty corridor of the Hofburg palace in Vienna, the imperial court gone, covered furniture, in daylight",
+   "seed": 136
+  },
+  "esparta_cidade-casa-noite": {
+   "lugar": "esparta_cidade/casa (noite)",
+   "prompt": "a narrow Viennese townhouse room in 1683, a wooden table with bread, a musket against the wall, candlelight, at night, blue moonlight and torches",
+   "seed": 143
+  },
+  "palacio_ceu-salao": {
+   "lugar": "palacio_ceu/salao (dia)",
+   "prompt": "a council room in the Hofburg palace in Vienna in 1683, a big map of the city walls on a table, officers in armor, in daylight",
+   "seed": 150
+  },
+  "esparta_cidade-escada": {
+   "lugar": "esparta_cidade/escada (dia)",
+   "prompt": "the top of the thick star-shaped city walls of Vienna in 1683, cannons on the bastion, the city behind, in daylight",
+   "seed": 157
+  },
+  "campo_batalha-beira_mato": {
+   "lugar": "campo_batalha/beira_mato (dia)",
+   "prompt": "the burned suburbs outside the walls of Vienna in 1683, smoking ruins, Ottoman siege trenches zigzagging toward the city, in daylight",
+   "seed": 164
+  },
+  "campo_batalha-beira_mato-tempestade": {
+   "lugar": "campo_batalha/beira_mato (tempestade)",
+   "prompt": "the burned suburbs outside the walls of Vienna in 1683, smoking ruins, Ottoman siege trenches zigzagging toward the city, under a dark stormy sky",
+   "seed": 171
+  },
+  "esparta_cidade-escada-noite": {
+   "lugar": "esparta_cidade/escada (noite)",
+   "prompt": "the top of the thick star-shaped city walls of Vienna in 1683, cannons on the bastion, the city behind, at night, blue moonlight and torches",
+   "seed": 178
+  },
+  "campo_batalha-beira_mato-noite": {
+   "lugar": "campo_batalha/beira_mato (noite)",
+   "prompt": "the burned suburbs outside the walls of Vienna in 1683, smoking ruins, Ottoman siege trenches zigzagging toward the city, at night, blue moonlight and torches",
+   "seed": 185
+  },
+  "caverna_reino-fundo-noite": {
+   "lugar": "caverna_reino/fundo (noite)",
+   "prompt": "a narrow dark mine tunnel under the walls of Vienna, wooden beams, a lantern, barrels of gunpowder, at night, blue moonlight and torches",
+   "seed": 192
+  },
+  "campo_batalha-pe_torre-tempestade": {
+   "lugar": "campo_batalha/pe_torre (tempestade)",
+   "prompt": "the breach in the Löbel bastion of Vienna, a crater of rubble, defenders behind a barricade of beams and barrels, under a dark stormy sky",
+   "seed": 115
+  },
+  "palacio_ceu-salao-noite": {
+   "lugar": "palacio_ceu/salao (noite)",
+   "prompt": "a council room in the Hofburg palace in Vienna in 1683, a big map of the city walls on a table, officers in armor, at night, blue moonlight and torches",
+   "seed": 122
+  },
+  "caverna_reino-entrada-noite": {
+   "lugar": "caverna_reino/entrada (noite)",
+   "prompt": "the entrance of a countermine tunnel inside the Vienna bastion, soldiers with shovels and lanterns, at night, blue moonlight and torches",
+   "seed": 129
+  },
+  "campo_batalha-pe_torre-noite": {
+   "lugar": "campo_batalha/pe_torre (noite)",
+   "prompt": "the breach in the Löbel bastion of Vienna, a crater of rubble, defenders behind a barricade of beams and barrels, at night, blue moonlight and torches",
+   "seed": 150
+  },
+  "esparta_cidade-casa": {
+   "lugar": "esparta_cidade/casa (dia)",
+   "prompt": "a narrow Viennese townhouse room in 1683, a wooden table with bread, a musket against the wall, candlelight, in daylight",
+   "seed": 164
+  },
+  "esparta_cidade-templo-noite": {
+   "lugar": "esparta_cidade/templo (noite)",
+   "prompt": "the cathedral of St. Stephen in Vienna in 1683, a watchman on the high spire looking over the siege, at night, blue moonlight and torches",
+   "seed": 178
+  },
+  "campo_batalha-vindo-noite": {
+   "lugar": "campo_batalha/vindo (noite)",
+   "prompt": "an enormous Ottoman army camp around Vienna in 1683, thousands of colorful tents to the horizon, banners, at night, blue moonlight and torches",
+   "seed": 108
+  },
+  "campo_batalha-curva-noite": {
+   "lugar": "campo_batalha/curva (noite)",
+   "prompt": "the top of the Kahlenberg hill above Vienna at dawn, a huge relief army with banners, the city and the Danube below, at night, blue moonlight and torches",
+   "seed": 150
+  },
+  "campo_batalha-curva": {
+   "lugar": "campo_batalha/curva (dia)",
+   "prompt": "the top of the Kahlenberg hill above Vienna at dawn, a huge relief army with banners, the city and the Danube below, in daylight",
+   "seed": 157
+  },
+  "campo_batalha-acostamento": {
+   "lugar": "campo_batalha/acostamento (dia)",
+   "prompt": "the vineyards on the slopes of the Kahlenberg above Vienna, soldiers fighting between rows of vines, in daylight",
+   "seed": 129
+  },
+  "campo_batalha-pe_torre": {
+   "lugar": "campo_batalha/pe_torre (dia)",
+   "prompt": "the breach in the Löbel bastion of Vienna, a crater of rubble, defenders behind a barricade of beams and barrels, in daylight",
+   "seed": 136
+  },
+  "caverna_reino-fundo": {
+   "lugar": "caverna_reino/fundo (dia)",
+   "prompt": "a narrow dark mine tunnel under the walls of Vienna, wooden beams, a lantern, barrels of gunpowder, in daylight",
+   "seed": 143
+  },
+  "campo_batalha-meio": {
+   "lugar": "campo_batalha/meio (dia)",
+   "prompt": "the middle of a 1683 battlefield outside Vienna, Polish winged hussars crashing into Ottoman lines, smoke, in daylight",
+   "seed": 150
+  },
+  "campo_batalha-meio-tempestade": {
+   "lugar": "campo_batalha/meio (tempestade)",
+   "prompt": "the middle of a 1683 battlefield outside Vienna, Polish winged hussars crashing into Ottoman lines, smoke, under a dark stormy sky",
+   "seed": 129
+  },
+  "campo_batalha-indo-dourado": {
+   "lugar": "campo_batalha/indo (dourado)",
+   "prompt": "the ruined Ottoman camp outside Vienna at sunset, abandoned tents, a green banner on the ground, the city walls far away, at sunset, golden orange light",
+   "seed": 143
+  },
+  "palacio_ceu-colunas-noite": {
+   "lugar": "palacio_ceu/colunas (noite)",
+   "prompt": "an empty corridor of the Hofburg palace in Vienna, the imperial court gone, covered furniture, at night, blue moonlight and torches",
+   "seed": 157
+  },
+  "esparta_cidade-escada-dourado": {
+   "lugar": "esparta_cidade/escada (dourado)",
+   "prompt": "the top of the thick star-shaped city walls of Vienna in 1683, cannons on the bastion, the city behind, at sunset, golden orange light",
+   "seed": 178
+  },
+  "esparta_cidade-praca-dourado": {
+   "lugar": "esparta_cidade/praca (dourado)",
+   "prompt": "St. Stephen's Square in Vienna in 1683, the tall Gothic cathedral spire, frightened townspeople and militia with muskets, at sunset, golden orange light",
+   "seed": 185
+  }
+ }
+}

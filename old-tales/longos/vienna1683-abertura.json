@@ -1,0 +1,342 @@
+{
+ "formato": "Soldier",
+ "tema": "epico",
+ "piano": 0,
+ "origem": "gringa: Polônia (husaria alada e a Batalha de Viena, 12/09/1683: tema sempre viral em vídeos poloneses, 'a maior carga de cavalaria da história') https://en.wikipedia.org/wiki/Battle_of_Vienna",
+ "serie": "vienna1683",
+ "serie_titulo": "The Siege of Vienna, 1683 | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "battle of vienna",
+  "1683",
+  "winged hussars",
+  "jan sobieski",
+  "ottoman empire",
+  "siege of vienna",
+  "history",
+  "pov history",
+  "story time",
+  "largest cavalry charge"
+ ],
+ "codigo": "CL088A",
+ "parte": 0,
+ "titulo": "Vienna 1683 (abertura do longo)",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "roupa": "tunica",
+   "roupa_cor": "#5a3a3a"
+  },
+  "starhemberg": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "kulczycki": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#6a4a2a",
+   "barba_estilo": "chinesa",
+   "barba": "#2a1a10"
+  },
+  "sobieski": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#7a1a1a",
+   "barba_estilo": "chinesa",
+   "barba": "#1a1a1a"
+  },
+  "kara": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#2a5a3a",
+   "barba_estilo": "chinesa",
+   "barba": "#1a1a1a"
+  },
+  "hussardo": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "greta": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#6a4a2a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "Sixty days under siege. Tunnels full of gunpowder. And a charge of eighteen thousand *riders*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-meio",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "hussardo",
+      "pose": "correr",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "This is the Siege of Vienna, 1683, lived from inside the walls.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-escada-tempestade",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The emperor who fled, the war underground, the spy, and the winged hussars.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "caverna_reino-fundo-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "agachar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "All five parts, start to finish.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-curva",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "sobieski",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 0,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-vienna1683",
+ "elenco_3d": {
+  "voce": {
+   "semente": 8801,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "roupa": "casual"
+  },
+  "starhemberg": {
+   "semente": 8802,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_esparta",
+   "acessorio": "barba"
+  },
+  "kulczycki": {
+   "semente": 8803,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "chines",
+   "camisa": "#6a4a2a",
+   "acessorio": "barba"
+  },
+  "sobieski": {
+   "semente": 8804,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "rei",
+   "camisa": "#7a1a1a",
+   "acessorio": "barba"
+  },
+  "kara": {
+   "semente": 8805,
+   "corpo": "medio",
+   "cabelo": "curto",
+   "roupa": "rei",
+   "camisa": "#2a5a3a",
+   "acessorio": "barba"
+  },
+  "hussardo": {
+   "semente": 8806,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta"
+  },
+  "greta": {
+   "semente": 8807,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "casual"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "meio",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "hussardo",
+      "acao": "Running_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "escada",
+    "plano": "aberto",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "caverna_reino",
+    "marca": "fundo",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Crouching",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "curva",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "sobieski",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}
