@@ -1,0 +1,48 @@
+{
+ "mundo": "sv-christmas-bus",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 56,
+ "cenarios": {
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "the driver's seat of a city bus at night, a big windshield with wipers pushing snow, a dashboard radio and a wide rear-view mirror, at night, dark blue moonlight, deep shadows",
+   "seed": 133
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "the inside of an empty city bus at night, rows of blue plastic seats, yellow handrails, snow on the dark windows, a long rear-view mirror, at night, dark blue moonlight, deep shadows",
+   "seed": 140
+  },
+  "estrada-meio": {
+   "lugar": "estrada/meio (noite)",
+   "prompt": "a snowy road along frozen Lake Superior at night in Duluth, Minnesota, a city bus with bright headlights, at night, dark blue moonlight, deep shadows",
+   "seed": 147
+  },
+  "bairro-poste": {
+   "lugar": "bairro/poste (noite)",
+   "prompt": "a closed bus depot in Duluth, Minnesota at night, a row of city buses in the snow under one tall lamp, at night, dark blue moonlight, deep shadows",
+   "seed": 154
+  },
+  "estrada-ponto": {
+   "lugar": "estrada/ponto (noite)",
+   "prompt": "a lonely snowy bus stop with a small shelter and one lamp next to the iron gate of an old cemetery, Duluth, Minnesota, at night, dark blue moonlight, deep shadows",
+   "seed": 161
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the rear door of a city bus at night, folding glass doors, a red stop button glowing, snow outside, at night, dark blue moonlight, deep shadows",
+   "seed": 168
+  },
+  "estrada-curva": {
+   "lugar": "estrada/curva (noite)",
+   "prompt": "a steep snowy hill street in Duluth, Minnesota at night, a city bus sliding slightly, Christmas lights on the houses, at night, dark blue moonlight, deep shadows",
+   "seed": 175
+  },
+  "cemiterio-entrada": {
+   "lugar": "cemiterio/entrada (noite)",
+   "prompt": "the iron gate of an old snowy cemetery in Duluth, Minnesota at night, footprints in the snow going in, at night, dark blue moonlight, deep shadows",
+   "seed": 168
+  }
+ }
+}
