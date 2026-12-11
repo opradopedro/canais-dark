@@ -1,0 +1,270 @@
+{
+ "codigo": "YB114",
+ "formato": "Evolucao",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "autoral (farol: fogueira no alto, lâmpada com espelho, lente de Fresnel de 1822 (anéis de prisma que dobram a luz num facho fino visível a ~40 km) e o ritmo de piscadas que diz qual farol é qual) https://en.wikipedia.org/wiki/Fresnel_lens",
+ "titulo": "You built a lighthouse 💡 #engineering #shorts",
+ "capa": "YOU BUILT A LIGHTHOUSE",
+ "descripcion": "Ships keep crashing on your coast at night, so you build a tower with a fire on top. Sailors still can't see it, or can't tell it apart from the town lights. Here's how a lighthouse really works.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "lighthouse",
+  "fresnel lens",
+  "ocean",
+  "ships",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Ships keep hitting the rocks on your coast at night.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you build a tall tower, and light a fire on top.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Sailors can see it, but only from a few kilometers away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Most of the light goes up into the sky, or down at the ground.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you put a lamp in a glass room, with a mirror behind it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Better. But a curved mirror still wastes a lot of light.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And at night, a sailor can't tell your light from the town's windows.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In 1822, a French physicist, Augustin Fresnel, designed a new kind of lens.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Rings of glass prisms surround the lamp, and each one bends the light sideways.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "All that light squeezes into one thin, powerful beam.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now ships can see it from dozens of kilometers away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then the lens turns, so the beam sweeps around, and sailors see a flash.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And every lighthouse gets its own rhythm, like two flashes every ten seconds.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Sailors check a chart, count the flashes, and know exactly where they are.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built a light that guides ships home. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "onda": 1.4,
+    "barcos": 1,
+    "bate": 0.8
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "farol",
+    "farol": "fogo",
+    "luz": 1,
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "farol",
+    "farol": "fogo",
+    "luz": 1,
+    "onda": 0.8,
+    "rotulo": "TOO WEAK",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "lanterna",
+    "farol": "fogo",
+    "luz": 1,
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "lanterna",
+    "farol": "lampada",
+    "luz": 1,
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "farol",
+    "farol": "lampada",
+    "luz": 1,
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "farol": "lampada",
+    "luz": 1,
+    "onda": 1,
+    "rotulo": "WHICH LIGHT?",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "lanterna",
+    "farol": "lente",
+    "luz": [
+     0,
+     0.4
+    ],
+    "onda": 0.8,
+    "rotulo": "FRESNEL, 1822"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "lanterna",
+    "farol": "lente",
+    "luz": 0.6,
+    "onda": 0.8,
+    "rotulo": "GLASS RINGS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "farol",
+    "farol": "lente",
+    "luz": 1,
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "farol": "lente",
+    "luz": 1,
+    "onda": 1,
+    "rotulo": "DOZENS OF KM",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "farol",
+    "farol": "lente",
+    "luz": 1,
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "farol",
+    "farol": "lente",
+    "luz": 1,
+    "onda": 0.8,
+    "rotulo": "ITS OWN RHYTHM"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "farol": "lente",
+    "luz": 1,
+    "onda": 1,
+    "barcos": 1
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "farol",
+    "farol": "lente",
+    "luz": 1,
+    "onda": 0.6
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

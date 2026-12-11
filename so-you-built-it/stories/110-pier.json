@@ -1,0 +1,303 @@
+{
+ "codigo": "YB110",
+ "formato": "Evolucao",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "autoral (píer: estacas de madeira comidas na linha d'água pelo teredo/'shipworm' e pela podridão; onda de tempestade levanta o deck baixo; solução: deck mais alto, estacas de concreto/creosotadas, tábuas com fresta) https://en.wikipedia.org/wiki/Shipworm",
+ "titulo": "You built a pier into the ocean 🌊 #engineering #shorts",
+ "capa": "YOU BUILT A PIER",
+ "descripcion": "You want to walk out over the ocean, so you build a wooden pier. Then tiny worms eat the posts, and one storm rips the deck right off. Here's how piers survive the sea.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "pier",
+  "ocean",
+  "shipworm",
+  "storm",
+  "civil engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "You want to walk out over the ocean, so you build a wooden pier.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Wooden posts, hammered into the sand, with planks on top. Easy.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A few years later, the posts look thinner right at the waterline.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Salt water rots the wood, and tiny shipworms bore tunnels inside it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then a winter storm arrives, with waves taller than your deck.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The waves slam the planks from below and lift them like a lid.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "By morning, the end of your pier is gone.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you rebuild it higher, above the biggest storm waves.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And you leave small gaps between the planks, so water can push through instead of lifting.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "For the posts, you switch to concrete. Worms can't eat it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And you drive them much deeper, through the sand, until they hit firm ground.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Waves shove the posts sideways too, so the deck ties them all together.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now a storm rolls right under your pier, and nothing moves.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built a pier that outlives the storms. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": 1.6,
+    "onda": 0.5
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": 1.6,
+    "onda": 0.5,
+    "marcas": [
+     {
+      "t": "Wooden piles",
+      "x": 5,
+      "y": -2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": 1.6,
+    "onda": 0.6,
+    "podre": [
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": 1.6,
+    "onda": 0.6,
+    "podre": [
+     0.5,
+     0.9
+    ],
+    "rotulo": "SHIPWORMS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": 1.6,
+    "onda": 2.8,
+    "chuva": 1,
+    "vento": 1,
+    "podre": 0.9
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": 1.6,
+    "onda": 2.8,
+    "chuva": 1,
+    "podre": 0.9,
+    "forca": 1,
+    "pier_cai": [
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": 1.6,
+    "onda": 1.4,
+    "podre": 0.9,
+    "pier_cai": [
+     0.4,
+     0.7
+    ],
+    "rotulo": "WASHED AWAY",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": [
+     1.6,
+     3.6
+    ],
+    "onda": 1.2,
+    "rotulo": "BUILD HIGHER",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "madeira",
+    "pier_h": 3.6,
+    "onda": 2.2,
+    "rotulo": "GAPS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "concreto",
+    "pier_h": 3.6,
+    "onda": 1.2,
+    "rotulo": "CONCRETE PILES",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "fundo",
+    "pier": "concreto",
+    "pier_h": 3.6,
+    "onda": 1,
+    "marcas": [
+     {
+      "t": "Deep piles",
+      "x": 7,
+      "y": -4
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "concreto",
+    "pier_h": 3.6,
+    "onda": 2.4,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "concreto",
+    "pier_h": 3.6,
+    "onda": 2.8,
+    "chuva": 1,
+    "vento": 1,
+    "rotulo": "STILL STANDING",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "pier": "concreto",
+    "pier_h": 3.6,
+    "onda": 0.6
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 3,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 13,
+   "en": 0.05
+  }
+ ]
+}

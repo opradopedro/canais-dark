@@ -149,3 +149,16 @@ Estoque antes: 11 roteiros prontos + 9 agendados (YB083-YB102) = até ~17/12. S�
 | YB107 | Curiosidade | por que celeiro é vermelho: falu rödfärg da mina de cobre de Falun (óxido de ferro + centeio + linhaça), protege e deixa a madeira respirar (campo: foco geral com o celeiro vermelho, chuva, rotulos) | gringa: Suécia https://en.wikipedia.org/wiki/Falu_red | FEITO |
 | YB108 | Curiosidade | Oroville 2017: cratera no vertedouro (água sob a laje), vertedouro de emergência em encosta nua erode, 188 mil evacuados, US$ 1,1 bi (riacho: perfil represa, vertedouro, vaza, transborda, enchente) | autoral (EUA) https://en.wikipedia.org/wiki/Oroville_Dam_crisis | FEITO |
 Obs. 08/12: Evolução segue sem palco novo (fila só tem YB082/085/087); o horário de Evolução usa Curiosidade. Mundo novo (oficina/arranha-céu/montanha/litoral do PLANO-KIRO-MUNDOS.md) continua sendo o próximo passo para destravar Evolução.
+
+## Rotina de sexta 11/12/2026 — Evolução destravada com o mundo novo `litoral` (costa em corte, PLANO-KIRO-MUNDOS nº 5)
+Estoque antes: Evolução 0 (o horário das 19h NY usava Curiosidade, "ESTOQUE BAIXO Evolucao" no aviso); Curiosidade até YB108 (~fim de dez.). Prévia conferida no container (motor-en/previa.py).
+
+| Código | Formato | Tema | Origem | Status |
+|---|---|---|---|---|
+| YB109 | Evolucao | casa na praia: erosão, paredão reto que cava o pé (scour) e tomba, paredão curvo + enrocamento, engorda de praia e espigões | autoral https://en.wikipedia.org/wiki/Seawall | FEITO |
+| YB110 | Evolucao | píer: estacas comidas pelo teredo, a onda arranca o deck baixo; deck mais alto com frestas, estacas de concreto fundas | autoral https://en.wikipedia.org/wiki/Shipworm | FEITO |
+| YB111 | Evolucao | porto: barcos destruídos, quebra-mar de pedra, a onda rola as pedras, tetrápodes (França 1950) que travam entre si; costa do Japão | gringa: Japão https://en.wikipedia.org/wiki/Tetrapod_(structure) | FEITO |
+| YB112 | Evolucao | aeroporto de Kansai: ilha aterrada sobre 20 m de argila, 8 m até 1990 (previsto 5,7), ~12 m no total, colunas com macaco, tufão Jebi 2018, muros mais altos | gringa: Japão https://www.scmp.com/week-asia/lifestyle-culture/article/3314436/japans-sinking-airport-how-much-lower-can-kansai-international-go | FEITO |
+| YB113 | Evolucao | muro contra tsunami: muro comum some sob a onda; Fudai 15,5 m (1972-1984, prefeito Wamura, 439 mortos em 1896/1933), em 2011 a vila foi poupada; sirenes e morro | gringa: Japão https://en.wikipedia.org/wiki/K%C5%8Dtoku_Wamura | FEITO |
+| YB114 | Evolucao | farol: fogueira fraca, lâmpada com espelho, lente de Fresnel (1822) num facho fino, rotação e ritmo de piscadas | autoral https://en.wikipedia.org/wiki/Fresnel_lens | FEITO |
+Próximo passo para Evolução: mais peças no litoral (eclusa, ponte no mar) ou mundo `montanha` (estrada em serpentina, túnel, avalanche, teleférico, barragem em arco).

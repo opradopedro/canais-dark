@@ -1,0 +1,310 @@
+{
+ "codigo": "YB113",
+ "formato": "Evolucao",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "gringa: Japão, comporta de Fudai (Iwate): 15,5 m, construída de 1972 a 1984 por insistência do prefeito Kotoku Wamura, que viu os tsunamis de 1896 e 1933 (439 mortos na vila); em 2011 a onda passou por cima, mas a vila foi poupada https://en.wikipedia.org/wiki/K%C5%8Dtoku_Wamura",
+ "titulo": "You built a wall against a tsunami 🇯🇵 #engineering #shorts",
+ "capa": "YOU BUILT A TSUNAMI WALL",
+ "descripcion": "Your village sits on a bay where tsunamis have killed hundreds. A normal sea wall won't stop one. In Fudai, Japan, a mayor built a wall everyone called too tall. In 2011, it saved the village.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "tsunami",
+  "sea wall",
+  "fudai",
+  "japan",
+  "2011 tsunami",
+  "civil engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Your village sits on a bay in Japan, where tsunamis come every few decades.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A normal storm wave is a few meters tall. You build a wall a bit taller.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But a tsunami isn't a wave on top of the sea. The whole sea moves.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It arrives like a wall of water, ten, twenty meters tall.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Your little wall disappears under it, and the water runs right into town.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In the village of Fudai, the mayor had seen two tsunamis kill 439 people.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So he demanded a wall fifteen and a half meters tall.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "People called it a waste of money. It took twelve years to finish.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In March 2011, the biggest tsunami in modern Japanese history hit the coast.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Next door, towns with lower walls were wiped away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In Fudai, some water went over the top. But the wall broke its force.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The village behind it was almost untouched.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Still, engineers know no wall is tall enough forever.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the wall is there to buy time, while sirens send everyone uphill.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built the wall that saved a village. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "onda": 0.6
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "muro",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 1.5,
+    "onda": 2.2,
+    "respingo": 0.3
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 1.5,
+    "tsunami": [
+     0,
+     0.35
+    ],
+    "rotulo": "THE WHOLE SEA",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 1.5,
+    "tsunami": [
+     0.35,
+     0.6
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "casa",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 1.5,
+    "tsunami": [
+     0.6,
+     1
+    ],
+    "casa_cai": [
+     0,
+     0.5
+    ],
+    "rotulo": "OVERTOPPED",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "onda": 0.6,
+    "rotulo": "FUDAI, JAPAN"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": [
+     1.5,
+     6
+    ],
+    "onda": 0.6,
+    "rotulo": "15.5 METERS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 6,
+    "onda": 0.6
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 6,
+    "tsunami": [
+     0,
+     0.5
+    ],
+    "rotulo": "MARCH 11, 2011",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 6,
+    "tsunami": [
+     0.5,
+     0.7
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 6,
+    "tsunami": [
+     0.7,
+     0.9
+    ],
+    "tsunami_h": 6.5,
+    "respingo": 1,
+    "rotulo": "FORCE BROKEN",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 6,
+    "onda": 0.6
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 6,
+    "onda": 1
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 6,
+    "onda": 0.6,
+    "rotulo": "RUN UPHILL",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "muro": "reto",
+    "muro_h": 6,
+    "onda": 0.6
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 10,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

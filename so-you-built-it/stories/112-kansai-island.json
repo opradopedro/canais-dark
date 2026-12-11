@@ -1,0 +1,316 @@
+{
+ "codigo": "YB112",
+ "formato": "Evolucao",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "gringa: Japão, Aeroporto de Kansai (Osaka): ilha artificial aterrada de 1987 a 1994 sobre ~20 m de argila mole; afundou ~8 m até 1990 (previsto 5,7 m) e cerca de 12 m no total; colunas do terminal com macacos para nivelar; muro elevado depois do tufão Jebi (2018) https://www.scmp.com/week-asia/lifestyle-culture/article/3314436/japans-sinking-airport-how-much-lower-can-kansai-international-go",
+ "titulo": "You built an airport in the sea. It's sinking. 🇯🇵 #engineering #shorts",
+ "capa": "YOU BUILT AN ISLAND",
+ "descripcion": "Osaka had no room for a new airport, so Japan built an island in the bay. Then the island started sinking, faster than anyone predicted. Here's how you build land in the sea, and keep it above water.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "artificial island",
+  "kansai airport",
+  "japan",
+  "osaka",
+  "land reclamation",
+  "civil engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Your city needs a huge new airport, but there's no flat land left.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you decide to build it in the sea. On an island you make yourself.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Ships suck sand from the seabed and spray it into one spot, for years.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The pile rises out of the water. Now you have land.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But the bay floor is twenty meters of soft clay, like a wet sponge.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The weight of your island squeezes the water out of it, and the clay sinks.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Engineers predicted almost six meters. By 1990, it had sunk over eight.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you keep piling sand on top, raising the island again.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And under the terminal, every column sits on a jack.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When one corner sinks, workers slide in steel plates to keep the building level.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The airport opened in 1994. Then a typhoon pushed the sea over the wall.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the walls around the island were raised again.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Today it has sunk around twelve meters in total, but it's slowing down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And it still handles millions of passengers a year.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built an airport in the sea. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "onda": 0.6,
+    "rotulo": "OSAKA, JAPAN"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "draga": 1,
+    "ilha": [
+     0,
+     0.3
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "draga": 1,
+    "ilha": [
+     0.3,
+     0.8
+    ],
+    "rotulo": "LAND FROM THE SEA",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "draga": 1,
+    "ilha": [
+     0.8,
+     1
+    ],
+    "ilha_muro": 1
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "fundo",
+    "onda": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "lama": 1,
+    "marcas": [
+     {
+      "t": "Soft clay",
+      "x": 14,
+      "y": -6.6
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "lama": 1,
+    "ilha_afunda": [
+     0,
+     1.2
+    ],
+    "rotulo": "SINKING",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "lama": 1,
+    "ilha_afunda": 1.2,
+    "rotulo": "8 M BY 1990",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "draga": 1,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "lama": 1,
+    "ilha_afunda": [
+     1.2,
+     0
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "aeroporto",
+    "rotulo": "ADJUSTABLE COLUMNS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "aeroporto",
+    "ilha_afunda": [
+     0.3,
+     0
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 2.6,
+    "mare": 1.4,
+    "chuva": 1,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "aeroporto",
+    "rotulo": "TYPHOON 2018",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 1.4,
+    "mare": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "aeroporto",
+    "rotulo": "HIGHER WALLS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "aeroporto",
+    "lama": 1,
+    "rotulo": "~12 M TOTAL"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "onda": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "aeroporto"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "onda": 0.6,
+    "ilha": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "aeroporto"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 5,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 10,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

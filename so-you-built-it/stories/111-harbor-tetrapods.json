@@ -1,0 +1,306 @@
+{
+ "codigo": "YB111",
+ "formato": "Evolucao",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "gringa: Japão (os tetrápodes de concreto que cobrem boa parte da costa japonesa viram assunto viral em vídeos e posts japoneses e coreanos; peça inventada na França em 1950) https://en.wikipedia.org/wiki/Tetrapod_(structure)",
+ "titulo": "You built a harbor. The waves ate it. 🇯🇵 #engineering #shorts",
+ "capa": "YOU BUILT A HARBOR",
+ "descripcion": "Your fishing boats need a safe place to stay. A wall of rocks stops the waves, until storms roll the rocks away. That's why Japan's coast is covered in strange four-legged concrete blocks.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "harbor",
+  "breakwater",
+  "tetrapod",
+  "japan",
+  "ocean",
+  "civil engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Your town has fishing boats, and the open sea keeps smashing them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Every storm, boats break loose and pile up on the beach.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you dump rocks in the water, building a long wall out at sea.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Waves break on the wall, and behind it, the water goes calm.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Your boats float safely. You just built a harbor!",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But every storm, the biggest waves roll the top rocks off the wall.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A few winters later, the wall is lower, and the waves pour over it again.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Bigger rocks would help, but rocks that big are hard to find.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In 1950, French engineers came up with a block you can cast anywhere.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A concrete tetrapod, with four legs pointing in four directions.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When you pile them up, the legs lock into each other, so waves can't roll them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And the gaps between them swallow the wave, instead of bouncing it back.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Japan liked them so much that long stretches of its coast are covered in them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now a storm hits, and your harbor stays flat as a pond.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built a harbor the sea can't tear apart. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "barcos": 3,
+    "onda": 1.8,
+    "bate": [
+     0,
+     0.6
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "barcos": 3,
+    "onda": 2.4,
+    "bate": 1,
+    "chuva": 1,
+    "rotulo": "SMASHED",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 1.2,
+    "quebramar": 1,
+    "rotulo": "BREAKWATER",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 2.2,
+    "quebramar": 1,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "barcos": 3,
+    "onda": 2.2,
+    "quebramar": 1
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 2.8,
+    "quebramar": 1,
+    "chuva": 1,
+    "leva": [
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 2.8,
+    "quebramar": 1,
+    "leva": [
+     0.5,
+     1
+    ],
+    "bate": 0.6,
+    "rotulo": "WASHED AWAY",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 1.6,
+    "quebramar": 1,
+    "leva": 1
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 1.2,
+    "quebramar": 1,
+    "tetrapodes": 1,
+    "rotulo": "1950, FRANCE"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 1.2,
+    "quebramar": 1,
+    "tetrapodes": 1,
+    "rotulo": "TETRAPOD",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 2.4,
+    "quebramar": 1,
+    "tetrapodes": 1,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "barcos": 3,
+    "onda": 2.4,
+    "quebramar": 1,
+    "tetrapodes": 1,
+    "marcas": [
+     {
+      "t": "Gaps eat the wave",
+      "x": 11,
+      "y": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "barcos": 3,
+    "onda": 1.6,
+    "quebramar": 1,
+    "tetrapodes": 1,
+    "rotulo": "JAPAN",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "barcos": 3,
+    "onda": 2.8,
+    "chuva": 1,
+    "quebramar": 1,
+    "tetrapodes": 1
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "barcos": 3,
+    "onda": 0.8,
+    "quebramar": 1,
+    "tetrapodes": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 1,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 2,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

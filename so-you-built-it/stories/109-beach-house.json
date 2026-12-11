@@ -1,0 +1,346 @@
+{
+ "codigo": "YB109",
+ "formato": "Evolucao",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "autoral (erosão costeira: paredão vertical reflete a onda e cava o pé (scour), paredão curvo + enrocamento, engorda de praia e espigões que seguram a areia que corre pela costa) https://en.wikipedia.org/wiki/Seawall ; https://en.wikipedia.org/wiki/Groyne",
+ "titulo": "You built a house on the beach 🌊 #engineering #shorts",
+ "capa": "YOU BUILT A BEACH HOUSE",
+ "descripcion": "Your dream house is right on the sand. Then the winter storms start eating the beach. A concrete wall seems like the answer, until the waves dig out its feet. Here's how coasts are really protected.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "beach house",
+  "coastal erosion",
+  "seawall",
+  "groyne",
+  "ocean",
+  "civil engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Your dream house sits right on the beach, a few steps from the waves.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Every winter, storms throw bigger waves at the sand.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And every wave carries a little bit of the beach away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A few years later, the sea is almost at your front door.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "One stormy night, the sand under your deck slides into the water.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you fill it back in and build a concrete wall to stop the sea.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now the waves hit the wall instead. Problem solved!",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But a flat wall bounces every wave straight back down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That rushing water digs the sand out from under its feet.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "With nothing to stand on, the wall tips over.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you rebuild it with a curved top that throws the water back out to sea.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And you pile heavy rocks at its base, so the waves break on them first.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The wall saves the house, but the beach in front keeps shrinking.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So ships pump sand from the seabed and spread it on the beach.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And rows of rocks reach into the sea, to catch the sand that drifts along the coast.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! Your beach house survived the sea, for now. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "geral",
+    "onda": 0.6
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "praia",
+    "onda": 2.2,
+    "chuva": 1,
+    "vento": 1
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "praia",
+    "onda": 2.2,
+    "erosao": [
+     0,
+     0.35
+    ],
+    "forca": 1
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "casa",
+    "onda": 1.6,
+    "erosao": [
+     0.35,
+     0.75
+    ],
+    "rotulo": "EROSION",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "casa",
+    "onda": 2.4,
+    "chuva": 1,
+    "erosao": [
+     0.75,
+     0.95
+    ],
+    "casa_cai": [
+     0,
+     0.12
+    ],
+    "rotulo": "DANGER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "muro",
+    "onda": 1.2,
+    "muro": "reto",
+    "erosao": 0.1
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "muro",
+    "onda": 2.2,
+    "muro": "reto",
+    "erosao": 0.1,
+    "forca": 1,
+    "respingo": 0.6
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "muro",
+    "onda": 2.2,
+    "muro": "reto",
+    "erosao": 0.1,
+    "forca": 1,
+    "escava": [
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "muro",
+    "onda": 2.2,
+    "muro": "reto",
+    "erosao": 0.1,
+    "escava": [
+     0.4,
+     1
+    ],
+    "rotulo": "SCOUR",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "muro",
+    "onda": 2.2,
+    "muro": "reto",
+    "erosao": 0.1,
+    "escava": 1,
+    "muro_cai": [
+     0,
+     0.6
+    ],
+    "rotulo": "COLLAPSE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "muro",
+    "onda": 2.2,
+    "muro": "curvo",
+    "erosao": 0.1,
+    "respingo": 0.3,
+    "rotulo": "CURVED WALL",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "muro",
+    "onda": 2.2,
+    "muro": "curvo",
+    "erosao": 0.1,
+    "enrocamento": 1,
+    "rotulo": "ROCK ARMOR",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "praia",
+    "onda": 1.4,
+    "muro": "curvo",
+    "erosao": 0.1,
+    "enrocamento": 1
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "praia",
+    "onda": 1,
+    "muro": "curvo",
+    "enrocamento": 1,
+    "areia": [
+     0,
+     1
+    ],
+    "rotulo": "NEW SAND",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "geral",
+    "onda": 1,
+    "muro": "curvo",
+    "enrocamento": 1,
+    "areia": 1,
+    "espigao": 1,
+    "rotulo": "GROYNES",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "litoral",
+   "p": {
+    "casa": 1,
+    "foco": "geral",
+    "onda": 0.6,
+    "muro": "curvo",
+    "enrocamento": 1,
+    "areia": 1,
+    "espigao": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 10,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 14,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}
