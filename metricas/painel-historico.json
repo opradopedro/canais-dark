@@ -1818,5 +1818,75 @@
 "views": 97729
 }
 }
+},
+"2026-12-11": {
+"cl": {
+"tt": {
+"comentarios": 2,
+"compart": 1,
+"curtidas": 240,
+"posts": 28,
+"seguidores": 7,
+"views": 7616
+},
+"yt": {
+"comentarios": 1,
+"inscritos": 3,
+"likes": 25,
+"videos": 42,
+"views": 3717
+}
+},
+"hm": {
+"tt": {
+"comentarios": 2,
+"compart": 4,
+"curtidas": 126,
+"posts": 28,
+"seguidores": 21,
+"views": 2433
+},
+"yt": {
+"comentarios": 10,
+"inscritos": 78,
+"likes": 325,
+"videos": 54,
+"views": 15868
+}
+},
+"sv": {
+"tt": {
+"comentarios": 0,
+"compart": 1,
+"curtidas": 43,
+"posts": 21,
+"seguidores": 0,
+"views": 1582
+},
+"yt": {
+"comentarios": 2,
+"inscritos": 31,
+"likes": 123,
+"videos": 41,
+"views": 7916
+}
+},
+"yb": {
+"tt": {
+"comentarios": 6,
+"compart": 4,
+"curtidas": 302,
+"posts": 54,
+"seguidores": 8,
+"views": 10059
+},
+"yt": {
+"comentarios": 29,
+"inscritos": 108,
+"likes": 1719,
+"videos": 97,
+"views": 97729
+}
+}
 }
 }
