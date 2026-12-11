@@ -297,6 +297,14 @@ jobs:
           T="Aviso dos canais: roteiro acabando ou video barrado"
           N=$(gh issue list --state open --search "\"$T\" in:title" --json number --jq '.[0].number // empty')
           { echo "Execucao: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; echo; echo '```'; cat "$A"; echo '```'; } > /tmp/aviso.md
+          # sem spam: o mesmo aviso (mesmo texto) so vai de novo depois de 24 h (cada comentario vira um e-mail)
+          if [ -n "$N" ]; then
+            DESDE=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            gh api "repos/${{ github.repository }}/issues/$N/comments?since=$DESDE&per_page=100" --jq '.[].body' > /tmp/avisos-24h.txt 2>/dev/null || : > /tmp/avisos-24h.txt
+            NOVO=0
+            while IFS= read -r L; do [ -z "$L" ] && continue; grep -qxF -- "$L" /tmp/avisos-24h.txt || { NOVO=1; break; }; done < "$A"
+            [ "$NOVO" = 1 ] || { echo "mesmo aviso ja enviado nas ultimas 24 h: sem novo e-mail"; exit 0; }
+          fi
           if [ -n "$N" ]; then gh issue comment "$N" --body-file /tmp/aviso.md; else gh issue create --title "$T" --body-file /tmp/aviso.md --assignee "${{ github.repository_owner }}"; fi
 
       - name: Guardar caixa de narracoes e sons
