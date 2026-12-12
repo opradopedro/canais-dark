@@ -272,7 +272,15 @@ def folga_na_fila(linha):
     Continua no log do Actions. Com 0 ou 1 agendado, avisa (amanha pode ficar vazio)."""
     import re
     m = re.search(r"NAO SUBIU .*Fila ainda tem (\d+) agendado", linha)
-    return bool(m) and int(m.group(1)) >= 2
+    if not m:
+        return False
+    n = int(m.group(1))
+    # 12/12: cota de voz do dia acabou de proposito (tts_guard guarda voz p/ canal sem video) e o canal ainda tem
+    # video agendado: o de hoje sai, e o proximo e feito com a cota nova (8h UTC), bem antes do proximo horario.
+    # Nao e risco de dia vazio; com 0 agendado continua avisando.
+    if n >= 1 and "LIMITE DE NARRACOES" in linha:
+        return True
+    return n >= 2
 
 
 def estoque(repo, canal, linhas):
