@@ -15,7 +15,7 @@ O TikTok acompanha o YouTube. Todo vídeo que entra no ar no YouTube vai para a 
 
 ## Passo a passo da rotina
 0. (16/11, Pedro: "isso não pode acontecer") `python tiktok/fila.py --pendentes`: para cada post enviado sem link, `vidiq_social_post_status` (grátis) e, se `completed`, `python tiktok/fila.py --marcar <youtube> <postId> <canal> <chave> <postUrl>` (mantém a hora original). Sem isso o painel mostra o vídeo como "não foi pro TikTok".
-1. `git pull origin producao` e `python tiktok/fila.py`. Lista vazia = nada a fazer.
+1. `git fetch origin producao && git checkout -B producao origin/producao` e CONFIRA que `git log -1 --format=%cI` é de poucas horas atrás (12/12: um clone velho que já existia no container listou 5 vídeos que já estavam no TikTok e 2 saíram DUPLICADOS). Só então `python tiktok/fila.py`. Lista vazia = nada a fazer.
 2. Para cada item: `vidiq_video_upload` com `url` = link do YouTube → `vidiq_job_poll` até `completed` (pega `uploadId`).
    Conferir que a duração do vídeo baixado bate com a do YouTube (ffprobe no `videoUrl`).
 3. `vidiq_social_post_draft_create` com `text` = `legenda`, `media` = o vídeo, destino TIKTOK com `platformAccountId` = `conta` e as 4 escolhas acima. SEM `publishAt`.
