@@ -83,7 +83,8 @@ def checar():
     try:
         g = json.load(open(os.path.join(RAIZ, "tiktok", "estatisticas.json"), encoding="utf-8"))["gerado"]
         h = (AGORA - dt.datetime.fromisoformat(g.replace("Z", "+00:00"))).total_seconds() / 3600
-        (prob if h > 14 else ok).append(f"Rotina do TikTok: ultima rodada ha {h:.0f} h" + (" - A ROTINA PAROU" if h > 14 else ""))
+        # a rotina roda 00h10, 17h10, 21h10 e 23h10 UTC: o vao normal 00h10->17h10 tem 17 h
+        (prob if h > 18 else ok).append(f"Rotina do TikTok: ultima rodada ha {h:.0f} h" + (" - A ROTINA PAROU" if h > 18 else ""))
     except Exception as e:
         prob.append(f"Rotina do TikTok: sem tiktok/estatisticas.json ({e})")
     try:
