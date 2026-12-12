@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-12T21:13:34Z",
+ "gerado": "2026-12-12T23:16:11Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -240,7 +240,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7716348259094121729",
      "quando": "2026-12-07T00:13:43+00:00",
-     "views": 40,
+     "views": 41,
      "likes": 2,
      "comentarios": 0,
      "compart": 0
@@ -301,7 +301,7 @@
     "curtidas": 146,
     "videos": 30
    },
-   "views": 2627
+   "views": 2628
   },
   "cl": {
    "handle": "oldtales.retold",
@@ -602,7 +602,7 @@
      "codigo": "CL075",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7718466728472235316",
      "quando": "2026-12-12T17:14:42+00:00",
-     "views": 42,
+     "views": 64,
      "likes": 1,
      "comentarios": 0,
      "compart": 0
@@ -613,7 +613,7 @@
     "curtidas": 255,
     "videos": 30
    },
-   "views": 8455
+   "views": 8477
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -1084,7 +1084,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7716348165112237330",
      "quando": "2026-12-07T00:13:43+00:00",
-     "views": 434,
+     "views": 436,
      "likes": 20,
      "comentarios": 0,
      "compart": 0
@@ -1164,18 +1164,28 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7718188412859141394",
      "quando": "2026-12-11T23:14:42+00:00",
-     "views": 222,
-     "likes": 6,
+     "views": 272,
+     "likes": 8,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "nm3dhzW-ak0",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7718559368920239380",
+     "quando": "2026-12-12T23:14:16+00:00",
+     "views": 1,
+     "likes": 0,
      "comentarios": 0,
      "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 8,
-    "curtidas": 316,
-    "videos": 55
+    "curtidas": 318,
+    "videos": 56
    },
-   "views": 10607
+   "views": 10660
   },
   "sv": {
    "handle": "siganllost.tales",
