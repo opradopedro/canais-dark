@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13T17:13:50Z",
+ "gerado": "2026-12-13T21:16:01Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -40,7 +40,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7708929486812679445",
      "quando": "2026-11-17T00:25:58+00:00",
-     "views": 92,
+     "views": 93,
      "likes": 1,
      "comentarios": 0,
      "compart": 0
@@ -300,7 +300,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7718575007223303430",
      "quando": "2026-12-13T00:14:50+00:00",
-     "views": 96,
+     "views": 98,
      "likes": 3,
      "comentarios": 0,
      "compart": 0
@@ -311,7 +311,7 @@
     "curtidas": 149,
     "videos": 31
    },
-   "views": 2732
+   "views": 2735
   },
   "cl": {
    "handle": "oldtales.retold",
@@ -612,7 +612,7 @@
      "codigo": "CL075",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7718466728472235316",
      "quando": "2026-12-12T17:14:42+00:00",
-     "views": 127,
+     "views": 133,
      "likes": 2,
      "comentarios": 0,
      "compart": 0
@@ -623,7 +623,7 @@
     "curtidas": 256,
     "videos": 30
    },
-   "views": 8544
+   "views": 8550
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -1184,18 +1184,18 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7718559368920239380",
      "quando": "2026-12-12T23:14:16+00:00",
-     "views": 148,
-     "likes": 3,
+     "views": 250,
+     "likes": 6,
      "comentarios": 0,
      "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 9,
-    "curtidas": 324,
+    "curtidas": 327,
     "videos": 56
    },
-   "views": 10841
+   "views": 10943
   },
   "sv": {
    "handle": "siganllost.tales",
@@ -1420,12 +1420,22 @@
      "likes": 0,
      "comentarios": 0,
      "compart": 0
+    },
+    {
+     "youtube": "SnqFMek6dw8",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@siganllost.tales/video/7718899467637837076",
+     "quando": "2026-12-13T21:13:43+00:00",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 0,
     "curtidas": 47,
-    "videos": 24
+    "videos": 25
    },
    "views": 1690
   }
