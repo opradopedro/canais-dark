@@ -18,8 +18,36 @@ def _rms(a, q):
     return np.sqrt((a[: n * q].reshape(n, q) ** 2).mean(axis=1)) if n else np.zeros(0)
 
 
+def _hf_db(x, sr):
+    """Quanto da energia do trecho esta acima de 3 kHz (dB). Estatica do Gemini (ruido branco) da ~-2 a -6 dB;
+    palavra falada (vogais, energia abaixo de 3 kHz) fica por volta de -15 a -30 dB."""
+    x = np.asarray(x, dtype="float64")
+    if len(x) < 16:
+        return 0.0
+    sp = np.abs(np.fft.rfft(x * np.hanning(len(x)))) ** 2 + 1e-15
+    f = np.fft.rfftfreq(len(x), 1 / sr)
+    return float(10 * np.log10(sp[f > 3000].sum() / sp.sum()))
+
+
+def parece_fala(x, sr, jan=0.04):
+    """O trecho tem VOZ (alguma janela de 40 ms com energia e quase toda abaixo de 3 kHz)? Estatica do Gemini e
+    ruido branco do comeco ao fim; uma palavra tem vogal. 14/12 (CL076): a ultima palavra ("Part five, tomorrow,
+    Tuesday.") era cortada como se fosse estatica e o Old Tales ficou 2 dias sem Short."""
+    x = np.asarray(x, dtype="float64")
+    q = int(jan * sr)
+    if len(x) < q:
+        return False
+    pico = 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-9)
+    for k in range(0, len(x) - q + 1, q // 2):
+        b = x[k:k + q]
+        if 20 * np.log10(np.sqrt((b ** 2).mean()) + 1e-9) > pico - 15.0 and _hf_db(b, sr) < -10.0:
+            return True
+    return False
+
+
 def _fim(a, sr, janela=1.5, ilha_max=0.45, silencio_min=0.1):
-    """Amostra onde cortar o fim (ou None)."""
+    """Amostra onde cortar o fim (ou None). A ilha so e cortada se SOAR como estatica (ruido agudo): palavra curta
+    dita depois de uma pausa ("..., Tuesday.") e fala e fica."""
     q = max(1, int(sr * Q)); rms = _rms(a, q); n = len(rms)
     if n < 10:
         return None
@@ -38,6 +66,8 @@ def _fim(a, sr, janela=1.5, ilha_max=0.45, silencio_min=0.1):
     while j - 1 >= ini and mudo[j - 1]:
         j -= 1
     if dur_ilha <= ilha_max and (k - j + 1) * Q >= silencio_min and (fim_ilha + 1) >= n - int(0.3 / Q):
+        if parece_fala(a[(k + 1) * q:(fim_ilha + 1) * q], sr):
+            return None
         return (k + 1) * q
     return None
 
@@ -76,16 +106,41 @@ def achar_estatica(mono, sr, ref=None, jan=0.04):
     return out
 
 
+def _fala_depois(mono, sr, i1, ref, olhar=0.6, jan=0.04):
+    """Ha voz (janela alta e grave) logo depois de i1? Um "s"/"t" no meio da ultima palavra ("Tue-s-day") passa no
+    teste de estatica, mas depois dele ainda vem vogal: entao nao e o fim da fala."""
+    q = int(jan * sr)
+    fim = min(len(mono), i1 + int(olhar * sr))
+    for k in range(i1, fim - q + 1, q):
+        b = np.asarray(mono[k:k + q], dtype="float64")
+        r = 20 * np.log10(np.sqrt((b ** 2).mean()) + 1e-9)
+        if r > ref - 25.0 and _hf_db(b, sr) < -10.0:
+            return True
+    return False
+
+
 def tirar_estatica(audio, sr, nome="narracao"):
-    """Estatica colada na fala (sem silencio antes): perto do fim corta dali em diante; no meio, silencia o trecho."""
+    """Estatica colada na fala (sem silencio antes): perto do fim corta dali em diante; no meio, silencia o trecho.
+    14/12 (CL076): perto do fim so corta se NAO vier voz depois; trecho curto (ate 0,2 s) entre voz e voz e consoante
+    ("s" de "Tuesday") e fica como esta."""
     a = np.array(audio, dtype="float32", copy=True)
     mono = a.mean(axis=1) if a.ndim > 1 else a
     trechos = achar_estatica(mono, sr)
     if not trechos:
         return a
     total = len(mono)
+    r40 = _rms(np.asarray(mono, dtype="float64"), int(0.04 * sr))
+    r40 = 20 * np.log10(r40 + 1e-9)
+    voz = r40[r40 > -40]
+    ref = float(np.percentile(voz, 90)) if len(voz) else -20.0
     for i0, i1 in reversed(trechos):
         i0 = max(0, i0 - int(0.01 * sr)); i1 = min(total, i1 + int(0.02 * sr))
+        if _fala_depois(mono, sr, i1, ref):
+            if i1 - i0 <= int(0.2 * sr):
+                continue  # consoante no meio da palavra, nao estatica
+            print(f"{nome}: silenciei estatica de TV em {i0 / sr:.2f}-{i1 / sr:.2f} s (tem voz depois)", flush=True)
+            a[i0:i1] = 0
+            continue
         if total - i1 < int(1.5 * sr):  # perto do fim: nada depois disso e fala
             print(f"{nome}: cortei estatica de TV colada no fim ({i0 / sr:.2f} s ate o fim, trecho de {(i1 - i0) / sr:.2f} s)", flush=True)
             a = a[:i0]; total = i0
