@@ -141,6 +141,10 @@ def _limpar_fim_antigo(audio, sr):
             k -= 1
     if corte is None:
         return audio
+    import estatica
+    if estatica.parece_fala(a[corte:], sr):
+        # 14/12 (CL076): palavra curta depois de pausa ("..., tomorrow, Tuesday.") e fala, nao estatica: fica
+        return audio
     print(f"narracao: cortei {len(a) / sr - corte / sr:.2f} s de estatica no fim da voz", flush=True)
     return audio[:corte]
 
