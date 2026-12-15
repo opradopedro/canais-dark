@@ -1,0 +1,63 @@
+{
+ "mundo": "hm-doce-uvas",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 61,
+ "cenarios": {
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a family dining room in an old house in Guadalajara, Mexico on New Year's Eve, a long table with a white tablecloth, small plates each with a cluster of green grapes, an empty chair at the head of the table, paper streamers, at night, dark blue moonlight, deep shadows",
+   "seed": 113
+  },
+  "casa_interior-cozinha": {
+   "lugar": "casa_interior/cozinha (noite)",
+   "prompt": "a home kitchen in Guadalajara, Mexico on New Year's Eve, a big bowl of green grapes on the counter, a pot of pozole on the stove, a calendar on the wall, at night, dark blue moonlight, deep shadows",
+   "seed": 120
+  },
+  "bairro-frente_casa": {
+   "lugar": "bairro/frente_casa (noite)",
+   "prompt": "the front of an old colorful house in Guadalajara, Mexico on New Year's Eve, a wrought iron gate, fireworks over the rooftops, at night, dark blue moonlight, deep shadows",
+   "seed": 127
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a simple bedroom in an old house in Guadalajara, Mexico, a bed, a nightstand with a framed photo of a smiling woman, a rosary, at night, dark blue moonlight, deep shadows",
+   "seed": 134
+  },
+  "bairro-rua": {
+   "lugar": "bairro/rua (noite)",
+   "prompt": "a narrow street of old colorful houses in Guadalajara, Mexico at midnight on New Year's Eve, people's silhouettes in windows, firework smoke, at night, dark blue moonlight, deep shadows",
+   "seed": 141
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the inside of the front door of an old house in Guadalajara, Mexico, a heavy wooden door with a small window, colored New Year lights outside, at night, dark blue moonlight, deep shadows",
+   "seed": 148
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "a family dining room in an old house in Guadalajara, Mexico on New Year's Eve, a long table with a white tablecloth, small plates each with a cluster of green grapes, an empty chair at the head of the table, paper streamers, in pale overcast daylight",
+   "seed": 120
+  },
+  "casa_interior-quarto-dia": {
+   "lugar": "casa_interior/quarto (dia)",
+   "prompt": "a simple bedroom in an old house in Guadalajara, Mexico, a bed, a nightstand with a framed photo of a smiling woman, a rosary, in pale overcast daylight",
+   "seed": 127
+  },
+  "bairro-frente_casa-dia": {
+   "lugar": "bairro/frente_casa (dia)",
+   "prompt": "the front of an old colorful house in Guadalajara, Mexico on New Year's Eve, a wrought iron gate, fireworks over the rooftops, in pale overcast daylight",
+   "seed": 141
+  },
+  "casa_interior-cozinha-dia": {
+   "lugar": "casa_interior/cozinha (dia)",
+   "prompt": "a home kitchen in Guadalajara, Mexico on New Year's Eve, a big bowl of green grapes on the counter, a pot of pozole on the stove, a calendar on the wall, in pale overcast daylight",
+   "seed": 148
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "the inside of the front door of an old house in Guadalajara, Mexico, a heavy wooden door with a small window, colored New Year lights outside, in pale overcast daylight",
+   "seed": 155
+  }
+ }
+}
