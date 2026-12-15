@@ -1,0 +1,60 @@
+{
+ "titulo": "3 relatos de terror para escuchar en la oscuridad",
+ "descricao": "1. El perro del velorio\n2. El duende de la repisa\n3. La posada de las tres",
+ "capa_texto": "3 RELATOS DE TERROR",
+ "series": [
+  "perro-velorio",
+  "duende-repisa",
+  "posada-tres"
+ ],
+ "partes": [
+  {
+   "codigo": "HM067",
+   "roteiro": "hora-muerta/stories/067-perro-velorio-1.json",
+   "youtube": "LDkow0PzQm8",
+   "estado": "publicado",
+   "rotulo": "El perro del velorio"
+  },
+  {
+   "codigo": "HM068",
+   "roteiro": "hora-muerta/stories/068-perro-velorio-2.json",
+   "youtube": "E1bdkBpkmVQ",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM069",
+   "roteiro": "hora-muerta/stories/069-duende-repisa-1.json",
+   "youtube": "EJoIEWXiOgI",
+   "estado": "publicado",
+   "rotulo": "El duende de la repisa"
+  },
+  {
+   "codigo": "HM070",
+   "roteiro": "hora-muerta/stories/070-duende-repisa-2.json",
+   "youtube": "DkcfESeJrjk",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM071",
+   "roteiro": "hora-muerta/stories/071-posada-tres-1.json",
+   "youtube": "OWejkziwceQ",
+   "estado": "publicado",
+   "rotulo": "La posada de las tres"
+  },
+  {
+   "codigo": "HM072",
+   "roteiro": "hora-muerta/stories/072-posada-tres-2.json",
+   "youtube": "CdTrBACJzic",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-15T13:29:06Z",
+ "feito": {
+  "youtube": "SC5z6JG6y6I",
+  "quando": "2026-12-15T13:29:10Z",
+  "obs": "ja estava no canal; nao montado de novo"
+ }
+}

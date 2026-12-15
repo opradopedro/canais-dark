@@ -1,0 +1,74 @@
+{
+ "titulo": "3 true scary stories to listen to in the dark",
+ "descricao": "1. The Lookout Rules\n2. Lady Midday\n3. The Night Procession",
+ "capa_texto": "3 TRUE SCARY STORIES",
+ "series": [
+  "lookout-rules",
+  "lady-midday",
+  "santa-compana"
+ ],
+ "partes": [
+  {
+   "codigo": "SV054",
+   "roteiro": "signal-lost/stories/054-lookout-rules-1.json",
+   "youtube": "n4-yX2toE9g",
+   "estado": "publicado",
+   "rotulo": "The Lookout Rules"
+  },
+  {
+   "codigo": "SV055",
+   "roteiro": "signal-lost/stories/055-lookout-rules-2.json",
+   "youtube": "M44U4cWNviY",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV056",
+   "roteiro": "signal-lost/stories/056-lookout-rules-3.json",
+   "youtube": "gZU3jmlCjDg",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV057",
+   "roteiro": "signal-lost/stories/057-lady-midday-1.json",
+   "youtube": "Immha0MZUec",
+   "estado": "publicado",
+   "rotulo": "Lady Midday"
+  },
+  {
+   "codigo": "SV058",
+   "roteiro": "signal-lost/stories/058-lady-midday-2.json",
+   "youtube": "XIHZ_wlWwA0",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV059",
+   "roteiro": "signal-lost/stories/059-lady-midday-3.json",
+   "youtube": "ST-EiofzHJQ",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV060",
+   "roteiro": "signal-lost/stories/060-santa-compana-1.json",
+   "youtube": "SnqFMek6dw8",
+   "estado": "publicado",
+   "rotulo": "The Night Procession"
+  },
+  {
+   "codigo": "SV061",
+   "roteiro": "signal-lost/stories/061-santa-compana-2.json",
+   "youtube": "7LVi6USsD5I",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-15T13:29:06Z",
+ "feito": {
+  "youtube": "42hBUEUqpmc",
+  "quando": "2026-12-15T13:29:08Z",
+  "obs": "ja estava no canal; nao montado de novo"
+ }
+}
