@@ -18,5 +18,48 @@
   "ronin47"
  ],
  "abertura": "old-tales/longos/ronin47-abertura.json",
- "epilogo": "old-tales/longos/ronin47-epilogo.json"
+ "epilogo": "old-tales/longos/ronin47-epilogo.json",
+ "partes": [
+  {
+   "codigo": "CL073",
+   "roteiro": "old-tales/stories/073-ronin47-1.json",
+   "youtube": "3kt7DFAQ6PI",
+   "estado": "publicado",
+   "rotulo": "Part 1"
+  },
+  {
+   "codigo": "CL074",
+   "roteiro": "old-tales/stories/074-ronin47-2.json",
+   "youtube": "XDQ1fbhc5aQ",
+   "estado": "publicado",
+   "rotulo": "Part 2"
+  },
+  {
+   "codigo": "CL075",
+   "roteiro": "old-tales/stories/075-ronin47-3.json",
+   "youtube": "35gq48_etjY",
+   "estado": "publicado",
+   "rotulo": "Part 3"
+  },
+  {
+   "codigo": "CL076",
+   "roteiro": "old-tales/stories/076-ronin47-4.json",
+   "youtube": "C0M5jet8PZI",
+   "estado": "publicado",
+   "rotulo": "Part 4"
+  },
+  {
+   "codigo": "CL077",
+   "roteiro": "old-tales/stories/077-ronin47-5.json",
+   "youtube": "sH92w-t2JLw",
+   "estado": "publicado",
+   "rotulo": "Part 5"
+  }
+ ],
+ "liberar_em": "2026-12-16T23:33:37Z",
+ "feito": {
+  "youtube": "UYK0RZCtacQ",
+  "quando": "2026-12-17T00:21:22Z",
+  "min": 11.4
+ }
 }
