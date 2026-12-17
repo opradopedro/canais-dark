@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17T21:13:47Z",
+ "gerado": "2026-12-17T23:15:43Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -340,7 +340,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7720059562962783494",
      "quando": "2026-12-17T00:16:26+00:00",
-     "views": 104,
+     "views": 105,
      "likes": 6,
      "comentarios": 0,
      "compart": 0
@@ -351,7 +351,7 @@
     "curtidas": 173,
     "videos": 35
    },
-   "views": 3177
+   "views": 3178
   },
   "cl": {
    "handle": "oldtales.retold",
@@ -672,18 +672,28 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7720012686737853716",
      "quando": "2026-12-16T21:13:46+00:00",
-     "views": 143,
-     "likes": 5,
+     "views": 157,
+     "likes": 6,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "1XvupUQGI0Q",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7720383736612785428",
+     "quando": "2026-12-17T21:13:58+00:00",
+     "views": 22,
+     "likes": 0,
      "comentarios": 0,
      "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 8,
-    "curtidas": 271,
-    "videos": 32
+    "curtidas": 272,
+    "videos": 33
    },
-   "views": 9151
+   "views": 9187
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -1154,7 +1164,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7716348165112237330",
      "quando": "2026-12-07T00:13:43+00:00",
-     "views": 451,
+     "views": 452,
      "likes": 22,
      "comentarios": 0,
      "compart": 1
@@ -1288,14 +1298,24 @@
      "likes": 25,
      "comentarios": 0,
      "compart": 0
+    },
+    {
+     "youtube": "tA3Z_vxJjk0",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7720414729851702549",
+     "quando": "2026-12-17T23:13:30+00:00",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 9,
     "curtidas": 394,
-    "videos": 60
+    "videos": 61
    },
-   "views": 12379
+   "views": 12380
   },
   "sv": {
    "handle": "siganllost.tales",
@@ -1550,6 +1570,16 @@
      "likes": 4,
      "comentarios": 0,
      "compart": 0
+    },
+    {
+     "youtube": "GD5xPXLLVn0",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@siganllost.tales/video/7720383694770310421",
+     "quando": "2026-12-17T21:13:58+00:00",
+     "views": 14,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
     }
    ],
    "perfil": {
@@ -1557,7 +1587,7 @@
     "curtidas": 58,
     "videos": 28
    },
-   "views": 1956
+   "views": 1970
   }
  }
 }
