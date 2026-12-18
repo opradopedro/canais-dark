@@ -1,0 +1,58 @@
+{
+ "mundo": "sv-ice-shack",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 58,
+ "cenarios": {
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "the cramped inside of a wooden ice fishing shack, a round hole in the ice floor with black water, a small propane heater, a bunk and a fishing rod, at night, dark blue moonlight, deep shadows",
+   "seed": 144
+  },
+  "floresta-fundo": {
+   "lugar": "floresta/fundo (noite)",
+   "prompt": "the dark frozen surface of a huge lake in Minnesota, black pine trees on the far shore, cracks in the ice, at night, dark blue moonlight, deep shadows",
+   "seed": 151
+  },
+  "estrada-ponto-dia": {
+   "lugar": "estrada/ponto (dia)",
+   "prompt": "the snowy shore of a frozen lake in northern Minnesota, a hand-painted sign 'ICE SHACK RENTALS', a pickup truck, pine trees, in pale overcast daylight",
+   "seed": 158
+  },
+  "estrada-meio-dia": {
+   "lugar": "estrada/meio (dia)",
+   "prompt": "an ice road across a huge frozen lake in Minnesota, marked with small pine branches stuck in the snow, flat white emptiness, in pale overcast daylight",
+   "seed": 165
+  },
+  "floresta-clareira": {
+   "lugar": "floresta/clareira (noite)",
+   "prompt": "a little village of colorful ice fishing shacks on a frozen lake in Minnesota, smoke from tiny chimneys, snow, at night, dark blue moonlight, deep shadows",
+   "seed": 172
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the narrow wooden door of an ice fishing shack, a hook latch, frost on the boards, a lantern hanging, at night, dark blue moonlight, deep shadows",
+   "seed": 179
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a tiny frosted window of an ice fishing shack looking out over a frozen lake, a dark figure standing on the ice outside, at night, dark blue moonlight, deep shadows",
+   "seed": 186
+  },
+  "estrada-ponto": {
+   "lugar": "estrada/ponto (noite)",
+   "prompt": "the snowy shore of a frozen lake in northern Minnesota, a hand-painted sign 'ICE SHACK RENTALS', a pickup truck, pine trees, at night, dark blue moonlight, deep shadows",
+   "seed": 165
+  },
+  "floresta-clareira-dia": {
+   "lugar": "floresta/clareira (dia)",
+   "prompt": "a little village of colorful ice fishing shacks on a frozen lake in Minnesota, smoke from tiny chimneys, snow, in pale overcast daylight",
+   "seed": 186
+  },
+  "floresta-fundo-dia": {
+   "lugar": "floresta/fundo (dia)",
+   "prompt": "the dark frozen surface of a huge lake in Minnesota, black pine trees on the far shore, cracks in the ice, in pale overcast daylight",
+   "seed": 193
+  }
+ }
+}
