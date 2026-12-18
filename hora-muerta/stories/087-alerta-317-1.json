@@ -1,8 +1,8 @@
 {
  "formato": "Regla",
- "origem": "gringa: EUA, trend dos 'mimics' no TikTok americano (vídeos de gente jurando que algo lá fora imita o toque do celular e a voz da família) https://dailydot.com/secret-of-the-mimic-tiktok (história nossa, serra de Chihuahua)",
- "serie": "el-imitador",
- "serie_titulo": "El imitador | Hora Muerta",
+ "origem": "gringa: EUA, analog horror de alertas de emergência (Local 58 e vídeos de 'Emergency Alert System' falsos, gênero viral no YouTube e TikTok americanos) https://en.wikipedia.org/wiki/Local_58 (história nossa, Ciudad de México)",
+ "serie": "alerta-317",
+ "serie_titulo": "La alerta de las 3:17 | Hora Muerta",
  "partes": 2,
  "tags": [
   "historias de terror",
@@ -12,21 +12,21 @@
   "shorts de terror",
   "miedo",
   "relatos cortos de terror",
-  "imitador",
-  "mimic",
-  "voces en el bosque",
-  "sierra tarahumara",
-  "chihuahua"
+  "alerta sismica",
+  "alerta de emergencia",
+  "analog horror",
+  "ciudad de mexico",
+  "cdmx"
  ],
  "codigo": "HM087",
  "parte": 1,
- "titulo": "Su tono de llamada sonó en el bosque, y su celular estaba en su mano 🌲 Parte 1 #terror #shorts",
- "capa": "NO BUSQUES TU CELULAR",
- "descripcion": "Sofía cuida la cabaña de su tío en la sierra de Chihuahua. El vecino le deja tres reglas, y la primera noche escucha su propio tono de llamada entre los pinos. Su celular estaba en su mano.\n\n▶ Parte 2: mañana, {fecha_siguiente}.\n¿Tú habrías abierto?\n\nHistoria de ficción narrada. Nueva historia todos los días.\n#terror #historiasdeterror #relatosdeterror #relatoscortos",
+ "titulo": "Sonó la alerta sísmica a las 3:17 y no estaba temblando 🚨 Parte 1 #terror #shorts",
+ "capa": "NO TE ASOMES",
+ "descripcion": "3:17 de la madrugada en la Ciudad de México. Suena la alerta sísmica, pero no tiembla. El mensaje en el celular de Valentina dice: no se asome. Ella se asomó.\n\n▶ Parte 2: mañana, {fecha_siguiente}.\n¿Tú te habrías asomado?\n\nHistoria de ficción narrada. Nueva historia todos los días.\n#terror #historiasdeterror #relatosdeterror #relatoscortos",
  "autor": "claude",
  "visual": "ilustrado",
  "elenco": {
-  "sofia": {
+  "vale": {
    "tipo": "humano",
    "rosto_cor": "#e8c49a",
    "cabelo": "longo",
@@ -34,19 +34,19 @@
    "roupa": "jaqueta",
    "roupa_cor": "#5a5040"
   },
-  "eusebio": {
+  "emilio": {
    "tipo": "humano",
    "rosto_cor": "#b8865a",
-   "cabelo": "normal",
-   "cabelo_cor": "#8a8a8a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
    "roupa": "jaqueta",
    "roupa_cor": "#40405a"
   },
-  "irma": {
+  "queta": {
    "tipo": "humano",
    "rosto_cor": "#e8c49a",
-   "cabelo": "longo",
-   "cabelo_cor": "#2a1a10",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
    "roupa": "tunica",
    "roupa_cor": "#7a3a4a"
   },
@@ -62,10 +62,10 @@
  },
  "lineas": [
   {
-   "texto": "Si escuchas tu tono de llamada en el bosque, no busques tu *celular*.",
+   "texto": "Si suena la alerta y no está temblando, no te *asomes*.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "floresta-entre_arvores",
+    "fundo": "bairro-rua",
     "cam": {
      "z": [
       1.75,
@@ -90,390 +90,10 @@
    }
   },
   {
-   "texto": "Porque lo tienes en la mano.",
+   "texto": "Afuera hay algo que solo quiere que lo mires.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-janela",
-    "cam": {
-     "z": [
-      1.3,
-      1.15
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "sofia",
-      "pose": "apontar",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Sofía cuidaba la cabaña de su tío en la sierra, cerca de Creel.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "estrada-meio-dia",
-    "cam": {
-     "z": [
-      1.0,
-      1.12
-     ],
-     "x": 0.5,
-     "y": 0.55
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "sofia",
-      "pose": "andar",
-      "rosto": "calmo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "El vecino, don Eusebio, le llevó leña y tres reglas.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "floresta-clareira-dia",
-    "cam": {
-     "z": [
-      1.3,
-      1.15
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "eusebio",
-      "pose": "apontar",
-      "rosto": "calmo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.32
-     },
-     {
-      "id": "sofia",
-      "pose": "parado",
-      "rosto": "calmo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.68
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Si oyes tu teléfono sonar allá afuera, no lo busques.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "floresta-clareira-dia",
-    "cam": {
-     "z": [
-      1.45,
-      1.6
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "eusebio",
-      "pose": "parado",
-      "rosto": "determinado",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Después de oscurecer, no hables fuerte. Lo que oye, lo aprende.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "floresta-clareira-dia",
-    "cam": {
-     "z": [
-      1.6,
-      1.45
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "eusebio",
-      "pose": "parado",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Si alguien conocido te llama de afuera, pregúntale algo que solo él sepa.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-porta-dia",
-    "cam": {
-     "z": [
-      1.15,
-      1.3
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "eusebio",
-      "pose": "apontar",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Sofía se rio. Cuentos para gente de ciudad.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-sala",
-    "cam": {
-     "z": [
-      1.3,
-      1.15
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "sofia",
-      "pose": "parado",
-      "rosto": "sorriso",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "A las tres, sonó su tono de llamada. Afuera, entre los pinos.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "floresta-entre_arvores",
-    "cam": {
-     "z": [
-      1.0,
-      1.12
-     ],
-     "x": 0.5,
-     "y": 0.55
-    },
-    "fx": [
-     "escuro"
-    ]
-   }
-  },
-  {
-   "texto": "Ella tenía el celular en la mano. La pantalla, apagada.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-quarto",
-    "cam": {
-     "z": [
-      1.6,
-      1.45
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "sofia",
-      "pose": "apontar",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "El tono se acercó. Y se detuvo junto a la ventana.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-janela",
-    "cam": {
-     "z": [
-      1.15,
-      1.3
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "sofia",
-      "pose": "parado",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Al otro día, don Eusebio no quiso entrar.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "floresta-clareira-dia",
-    "cam": {
-     "z": [
-      1.3,
-      1.15
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "eusebio",
-      "pose": "parado",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Esa noche, le grabó un audio a su mamá. En voz alta.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-sala",
-    "cam": {
-     "z": [
-      1.15,
-      1.3
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "sofia",
-      "pose": "apontar",
-      "rosto": "calmo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Hola, ma. Todo bien por acá. Te quiero.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-sala",
-    "cam": {
-     "z": [
-      1.6,
-      1.45
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "sofia",
-      "pose": "parado",
-      "rosto": "sorriso",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Afuera, alguien repitió el audio. Palabra por palabra. Con *su* voz.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-janela",
-    "cam": {
-     "z": [
-      1.45,
-      1.6
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [
-     "escuro",
-     "tremor@0.5",
-     "flash@0.5"
-    ],
-    "atores": [
-     {
-      "id": "sofia",
-      "pose": "susto",
-      "rosto": "choque",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Hola, ma. Todo bien por acá. Te quiero.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "floresta-fundo",
+    "fundo": "bairro-rua",
     "cam": {
      "z": [
       1.12,
@@ -499,10 +119,122 @@
    }
   },
   {
-   "texto": "Sofía se tapó la boca. Apagó la lámpara.",
+   "texto": "Valentina vivía sola en un departamento de la Narvarte.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-sala",
+    "fundo": "bairro-frente_casa",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "A las 3:17, sonó la alerta sísmica. En la calle y en su celular.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-quarto",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
+      "pose": "susto",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Brincó de la cama, lista para salir. Pero nada temblaba.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-quarto",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "En la pantalla, un mensaje que nunca había visto.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-quarto",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
+      "pose": "apontar",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Alerta. No es un sismo. Permanezca adentro.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-quarto",
     "cam": {
      "z": [
       1.45,
@@ -516,7 +248,109 @@
     ],
     "atores": [
      {
-      "id": "sofia",
+      "id": "vale",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "No mire al cielo ni por las ventanas.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-sala",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Si alguien conocido toca su puerta, no abra.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-porta",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "La alerta se calló. Y la ciudad se quedó en silencio total.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "bairro-poste",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ]
+   }
+  },
+  {
+   "texto": "Ni perros, ni carros, ni vecinos bajando por la escalera.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-porta",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
       "pose": "agachar",
       "rosto": "medo",
       "v": 0.93,
@@ -527,10 +361,115 @@
    }
   },
   {
-   "texto": "Entre los árboles, algo alto miraba la cabaña.",
+   "texto": "Valentina pensó que era un error del gobierno. Y se asomó.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "floresta-fundo",
+    "fundo": "casa_interior-janela",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
+      "pose": "apontar",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "En todas las azoteas había gente de pie. Inmóvil. Mirando hacia arriba.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "bairro-rua",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ]
+   }
+  },
+  {
+   "texto": "Doña Queta, la del tercero, en camisón.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "bairro-rua",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "queta",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Entonces, entre los edificios, algo enorme *caminó*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "bairro-rua",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "alta",
+      "pose": "parado",
+      "rosto": "calmo",
+      "u": 0.5,
+      "v": 0.93,
+      "esc": 1.5,
+      "vira": 1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Tan alto como los tinacos. Sin hacer ruido.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-janela",
     "cam": {
      "z": [
       1.3,
@@ -556,25 +495,25 @@
    }
   },
   {
-   "texto": "Unos pasos subieron al porche. Despacio.",
+   "texto": "Valentina se tapó la boca para no gritar.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-porta",
+    "fundo": "casa_interior-janela",
     "cam": {
      "z": [
-      1.15,
-      1.3
+      1.45,
+      1.6
      ],
      "x": 0.5,
-     "y": 0.6
+     "y": 0.58
     },
     "fx": [
      "escuro"
     ],
     "atores": [
      {
-      "id": "sofia",
-      "pose": "parado",
+      "id": "vale",
+      "pose": "susto",
       "rosto": "medo",
       "v": 0.93,
       "esc": 1.0,
@@ -584,10 +523,66 @@
    }
   },
   {
-   "texto": "Tres golpes en la puerta.",
+   "texto": "Y todos los vecinos voltearon al mismo tiempo. Hacia su ventana.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-porta",
+    "fundo": "bairro-rua",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "queta",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Ella cerró la cortina, temblando.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-janela",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "vale",
+      "pose": "agachar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Su celular sonó otra vez. Una alerta nueva.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-quarto",
     "cam": {
      "z": [
       1.6,
@@ -601,8 +596,8 @@
     ],
     "atores": [
      {
-      "id": "sofia",
-      "pose": "agachar",
+      "id": "vale",
+      "pose": "apontar",
       "rosto": "medo",
       "v": 0.93,
       "esc": 1.0,
@@ -612,10 +607,10 @@
    }
   },
   {
-   "texto": "Sofía, ábreme. Soy yo. Con su propia *voz*.",
+   "texto": "Usted *miró*.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-porta",
+    "fundo": "casa_interior-quarto",
     "cam": {
      "z": [
       1.2,
@@ -632,7 +627,7 @@
     ],
     "atores": [
      {
-      "id": "sofia",
+      "id": "vale",
       "pose": "susto",
       "rosto": "choque",
       "v": 0.93,
@@ -652,10 +647,10 @@
    }
   },
   {
-   "texto": "¿Tú habrías abierto? Parte dos, {dia_siguiente}.",
+   "texto": "¿Tú te habrías asomado? Parte dos, {dia_siguiente}.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-porta",
+    "fundo": "casa_interior-quarto",
     "cam": {
      "z": [
       1.3,
@@ -669,7 +664,7 @@
     ],
     "atores": [
      {
-      "id": "sofia",
+      "id": "vale",
       "pose": "parado",
       "rosto": "medo",
       "v": 0.93,
@@ -693,24 +688,24 @@
    "mas": 0.05
   }
  ],
- "mundo": "hm-el-imitador",
+ "mundo": "hm-alerta-317",
  "elenco_3d": {
-  "sofia": {
+  "vale": {
    "semente": 8711,
    "corpo": "magro",
    "cabelo": "longo",
    "roupa": "casual"
   },
-  "eusebio": {
+  "emilio": {
    "semente": 8712,
-   "corpo": "idoso",
-   "cabelo": "grisalho",
+   "corpo": "medio",
+   "cabelo": "curto",
    "roupa": "casual"
   },
-  "irma": {
+  "queta": {
    "semente": 8713,
-   "corpo": "medio",
-   "cabelo": "longo",
+   "corpo": "idoso",
+   "cabelo": "grisalho",
    "roupa": "vestido"
   }
  },
@@ -718,42 +713,42 @@
   {
    "linea": 0,
    "cena": {
-    "cenario": "floresta",
-    "marca": "entre_arvores",
+    "cenario": "bairro",
+    "marca": "poste",
     "plano": "close",
-    "luz": "noite",
-    "criatura": {
-     "tipo": "alta",
-     "marca": "entre_arvores"
-    }
-   }
-  },
-  {
-   "linea": 1,
-   "cena": {
-    "cenario": "casa_interior",
-    "marca": "janela",
-    "plano": "medio",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
-      "acao": "Holding_A",
+      "id": "vale",
+      "acao": "Idle_A",
       "rosto": "medo"
      }
     ]
    }
   },
   {
+   "linea": 1,
+   "cena": {
+    "cenario": "bairro",
+    "marca": "rua",
+    "plano": "aberto",
+    "luz": "noite",
+    "criatura": {
+     "tipo": "alta",
+     "marca": "rua"
+    }
+   }
+  },
+  {
    "linea": 2,
    "cena": {
-    "cenario": "estrada",
-    "marca": "meio",
+    "cenario": "bairro",
+    "marca": "frente_casa",
     "plano": "aberto",
-    "luz": "dia",
+    "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
+      "id": "vale",
       "acao": "Walking_A",
       "rosto": "neutro"
      }
@@ -763,20 +758,15 @@
   {
    "linea": 3,
    "cena": {
-    "cenario": "floresta",
-    "marca": "clareira",
-    "plano": "medio",
-    "luz": "dia",
+    "cenario": "casa_interior",
+    "marca": "quarto",
+    "plano": "close",
+    "luz": "noite",
     "atores": [
      {
-      "id": "eusebio",
-      "acao": "Interact",
-      "rosto": "neutro"
-     },
-     {
-      "id": "sofia",
-      "acao": "Idle_A",
-      "rosto": "neutro"
+      "id": "vale",
+      "acao": "Hit_B",
+      "rosto": "susto"
      }
     ]
    }
@@ -784,13 +774,13 @@
   {
    "linea": 4,
    "cena": {
-    "cenario": "floresta",
-    "marca": "clareira",
-    "plano": "close",
-    "luz": "dia",
+    "cenario": "casa_interior",
+    "marca": "quarto",
+    "plano": "medio",
+    "luz": "noite",
     "atores": [
      {
-      "id": "eusebio",
+      "id": "vale",
       "acao": "Idle_A",
       "rosto": "desconfiado"
      }
@@ -800,15 +790,15 @@
   {
    "linea": 5,
    "cena": {
-    "cenario": "floresta",
-    "marca": "clareira",
+    "cenario": "casa_interior",
+    "marca": "quarto",
     "plano": "close",
-    "luz": "dia",
+    "luz": "noite",
     "atores": [
      {
-      "id": "eusebio",
-      "acao": "Idle_B",
-      "rosto": "medo"
+      "id": "vale",
+      "acao": "Holding_A",
+      "rosto": "desconfiado"
      }
     ]
    }
@@ -817,13 +807,13 @@
    "linea": 6,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "porta",
-    "plano": "medio",
-    "luz": "dia",
+    "marca": "quarto",
+    "plano": "close",
+    "luz": "noite",
     "atores": [
      {
-      "id": "eusebio",
-      "acao": "Interact",
+      "id": "vale",
+      "acao": "Holding_A",
       "rosto": "medo"
      }
     ]
@@ -834,13 +824,13 @@
    "cena": {
     "cenario": "casa_interior",
     "marca": "sala",
-    "plano": "medio",
+    "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
+      "id": "vale",
       "acao": "Idle_A",
-      "rosto": "sorriso"
+      "rosto": "medo"
      }
     ]
    }
@@ -848,39 +838,39 @@
   {
    "linea": 8,
    "cena": {
-    "cenario": "floresta",
-    "marca": "entre_arvores",
-    "plano": "aberto",
-    "luz": "noite"
-   }
-  },
-  {
-   "linea": 9,
-   "cena": {
     "cenario": "casa_interior",
-    "marca": "quarto",
-    "plano": "close",
+    "marca": "porta",
+    "plano": "medio",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
-      "acao": "Holding_A",
+      "id": "vale",
+      "acao": "Idle_B",
       "rosto": "medo"
      }
     ]
    }
   },
   {
+   "linea": 9,
+   "cena": {
+    "cenario": "bairro",
+    "marca": "poste",
+    "plano": "aberto",
+    "luz": "noite"
+   }
+  },
+  {
    "linea": 10,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "janela",
-    "plano": "medio",
+    "marca": "porta",
+    "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
-      "acao": "Idle_B",
+      "id": "vale",
+      "acao": "Crouch_Idle",
       "rosto": "medo"
      }
     ]
@@ -889,15 +879,15 @@
   {
    "linea": 11,
    "cena": {
-    "cenario": "floresta",
-    "marca": "clareira",
+    "cenario": "casa_interior",
+    "marca": "janela",
     "plano": "medio",
-    "luz": "dia",
+    "luz": "noite",
     "atores": [
      {
-      "id": "eusebio",
-      "acao": "Idle_A",
-      "rosto": "medo"
+      "id": "vale",
+      "acao": "Interact",
+      "rosto": "desconfiado"
      }
     ]
    }
@@ -905,31 +895,24 @@
   {
    "linea": 12,
    "cena": {
-    "cenario": "casa_interior",
-    "marca": "sala",
-    "plano": "medio",
-    "luz": "noite",
-    "atores": [
-     {
-      "id": "sofia",
-      "acao": "Holding_A",
-      "rosto": "neutro"
-     }
-    ]
+    "cenario": "bairro",
+    "marca": "rua",
+    "plano": "aberto",
+    "luz": "noite"
    }
   },
   {
    "linea": 13,
    "cena": {
-    "cenario": "casa_interior",
-    "marca": "sala",
-    "plano": "close",
+    "cenario": "bairro",
+    "marca": "rua",
+    "plano": "medio",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
+      "id": "queta",
       "acao": "Idle_A",
-      "rosto": "sorriso"
+      "rosto": "neutro"
      }
     ]
    }
@@ -937,29 +920,26 @@
   {
    "linea": 14,
    "cena": {
-    "cenario": "casa_interior",
-    "marca": "janela",
-    "plano": "close",
+    "cenario": "bairro",
+    "marca": "rua",
+    "plano": "aberto",
     "luz": "noite",
-    "atores": [
-     {
-      "id": "sofia",
-      "acao": "Hit_A",
-      "rosto": "susto"
-     }
-    ]
+    "criatura": {
+     "tipo": "alta",
+     "marca": "rua"
+    }
    }
   },
   {
    "linea": 15,
    "cena": {
-    "cenario": "floresta",
-    "marca": "fundo",
-    "plano": "aberto",
+    "cenario": "casa_interior",
+    "marca": "janela",
+    "plano": "medio",
     "luz": "noite",
     "criatura": {
      "tipo": "alta",
-     "marca": "fundo"
+     "marca": "janela"
     }
    }
   },
@@ -967,13 +947,13 @@
    "linea": 16,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "sala",
+    "marca": "janela",
     "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
-      "acao": "Crouch_Idle",
+      "id": "vale",
+      "acao": "Hit_A",
       "rosto": "medo"
      }
     ]
@@ -982,27 +962,30 @@
   {
    "linea": 17,
    "cena": {
-    "cenario": "floresta",
-    "marca": "fundo",
+    "cenario": "bairro",
+    "marca": "rua",
     "plano": "medio",
     "luz": "noite",
-    "criatura": {
-     "tipo": "alta",
-     "marca": "fundo"
-    }
+    "atores": [
+     {
+      "id": "queta",
+      "acao": "Idle_B",
+      "rosto": "sorriso"
+     }
+    ]
    }
   },
   {
    "linea": 18,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "porta",
-    "plano": "medio",
+    "marca": "janela",
+    "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
-      "acao": "Idle_B",
+      "id": "vale",
+      "acao": "Crouch_Idle",
       "rosto": "medo"
      }
     ]
@@ -1012,13 +995,13 @@
    "linea": 19,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "porta",
+    "marca": "quarto",
     "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
-      "acao": "Crouch_Idle",
+      "id": "vale",
+      "acao": "Holding_A",
       "rosto": "medo"
      }
     ]
@@ -1028,19 +1011,19 @@
    "linea": 20,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "porta",
+    "marca": "quarto",
     "plano": "baixo",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
-      "acao": "Hit_B",
+      "id": "vale",
+      "acao": "Hit_A",
       "rosto": "susto"
      }
     ],
     "criatura": {
      "tipo": "alta",
-     "marca": "porta"
+     "marca": "quarto"
     }
    }
   },
@@ -1048,12 +1031,12 @@
    "linea": 21,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "porta",
+    "marca": "quarto",
     "plano": "medio",
     "luz": "noite",
     "atores": [
      {
-      "id": "sofia",
+      "id": "vale",
       "acao": "Idle_A",
       "rosto": "medo"
      }
