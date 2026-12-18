@@ -1,0 +1,58 @@
+{
+ "mundo": "hm-rosca-reyes",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 64,
+ "cenarios": {
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "the dining room of a Mexican family house in Toluca on January 6th, a big oval Rosca de Reyes on the table, hot chocolate cups, a long wooden table, at night, dark blue moonlight, deep shadows",
+   "seed": 143
+  },
+  "bairro-frente_casa": {
+   "lugar": "bairro/frente_casa (noite)",
+   "prompt": "the front of a two-story family house in a neighborhood of Toluca, Mexico, painted walls, a metal gate, leftover Christmas lights, at night, dark blue moonlight, deep shadows",
+   "seed": 150
+  },
+  "bairro-rua-dia": {
+   "lugar": "bairro/rua (dia)",
+   "prompt": "a quiet street in Toluca, Mexico, small shops closed, a cold winter morning, a garbage truck, in pale overcast daylight",
+   "seed": 157
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a simple bedroom in a house in Toluca, Mexico, a bed with a white pillow, a small black porcelain figure on it, at night, dark blue moonlight, deep shadows",
+   "seed": 164
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a bedroom window of a house in Toluca, Mexico at night, a thin man in an old 1990s suit standing in the street outside, at night, dark blue moonlight, deep shadows",
+   "seed": 171
+  },
+  "bairro-poste": {
+   "lugar": "bairro/poste (noite)",
+   "prompt": "a street lamp on a corner of Toluca, Mexico at night, the volcano Nevado de Toluca far away, at night, dark blue moonlight, deep shadows",
+   "seed": 178
+  },
+  "casa_interior-quarto-dia": {
+   "lugar": "casa_interior/quarto (dia)",
+   "prompt": "a simple bedroom in a house in Toluca, Mexico, a bed with a white pillow, a small black porcelain figure on it, in pale overcast daylight",
+   "seed": 150
+  },
+  "casa_interior-cozinha-dia": {
+   "lugar": "casa_interior/cozinha (dia)",
+   "prompt": "the kitchen of a Mexican family house in Toluca, a big steaming pot of tamales on the stove, corn husks on the table, in pale overcast daylight",
+   "seed": 164
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the front door of a Mexican family house in Toluca, a metal gate, an old calendar with February 2nd circled, at night, dark blue moonlight, deep shadows",
+   "seed": 178
+  },
+  "bairro-frente_casa-dia": {
+   "lugar": "bairro/frente_casa (dia)",
+   "prompt": "the front of a two-story family house in a neighborhood of Toluca, Mexico, painted walls, a metal gate, leftover Christmas lights, in pale overcast daylight",
+   "seed": 192
+  }
+ }
+}
