@@ -1,0 +1,305 @@
+{
+ "formato": "Day",
+ "tema": "calmo",
+ "paleta": "japao",
+ "piano": 0,
+ "origem": "autoral (Ōmisoka em Edo: dívidas pagas até o amanhecer, soba, 108 sinos, incêndios de inverno e os bombeiros de Edo). Fontes: Saikaku, Seken Munezan'yō (1692) https://en.wikipedia.org/wiki/Ihara_Saikaku ; https://en.wikipedia.org/wiki/%C5%8Cmisoka ; https://en.wikipedia.org/wiki/Firefighting_in_Japan ; https://en.wikipedia.org/wiki/Kura_(storehouse)",
+ "serie": "edo-new-year",
+ "serie_titulo": "New Year's Eve in Edo, 1830 | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "history",
+  "edo period",
+  "japan history",
+  "new years eve",
+  "omisoka",
+  "edo firefighters",
+  "samurai era",
+  "pov history",
+  "story time",
+  "a day in history"
+ ],
+ "codigo": "CL093A",
+ "parte": 0,
+ "titulo": "New Year's Eve in Edo (abertura do longo)",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a6a"
+  },
+  "jinbei": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#4a3a2a"
+  },
+  "okane": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#6a2a3a"
+  },
+  "gonzo": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#2a2a30",
+   "barba_estilo": "chinesa",
+   "barba": "#141010"
+  },
+  "ronin": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#3a3a3a"
+  },
+  "tatsu": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#1e2a4a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "One night to pay every debt. One fire racing through a wooden city. And one *dawn*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-alto-tempestade",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "This is New Year's Eve in Edo, 1830, lived by a young apprentice.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-noite",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The debt collectors, the hundred and eight bells, the firemen on the roofs.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ]
+   }
+  },
+  {
+   "texto": "All five parts, start to finish.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 0,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-edo-new-year",
+ "elenco_3d": {
+  "voce": {
+   "semente": 9301,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#3a4a6a"
+  },
+  "jinbei": {
+   "semente": 9302,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#4a3a2a"
+  },
+  "okane": {
+   "semente": 9303,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#6a2a3a"
+  },
+  "gonzo": {
+   "semente": 9304,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#2a2a30",
+   "acessorio": "barba"
+  },
+  "ronin": {
+   "semente": 9305,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#3a3a3a"
+  },
+  "tatsu": {
+   "semente": 9306,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#1e2a4a"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "alto",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Walking_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "medio",
+    "luz": "noite"
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_B",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

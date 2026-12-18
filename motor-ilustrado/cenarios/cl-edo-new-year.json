@@ -113,6 +113,11 @@
    "lugar": "templo_oriental/torii (dia)",
    "prompt": "a red torii gate of a shrine in Edo on New Year's morning, people passing under it, pine trees, a clear winter sky, in daylight",
    "seed": 147
+  },
+  "palacio_ceu-salao": {
+   "lugar": "palacio_ceu/salao (dia)",
+   "prompt": "the large reception room of a rich rice merchant's house in Edo in 1830, tatami mats, sliding screens painted with gold, sacks of rice and boxes of coins, in daylight",
+   "seed": 112
   }
  }
 }

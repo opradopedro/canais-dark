@@ -1,0 +1,968 @@
+{
+ "formato": "Day",
+ "tema": "calmo",
+ "paleta": "japao",
+ "piano": 0,
+ "origem": "autoral (Ōmisoka em Edo: dívidas pagas até o amanhecer, soba, 108 sinos, incêndios de inverno e os bombeiros de Edo). Fontes: Saikaku, Seken Munezan'yō (1692) https://en.wikipedia.org/wiki/Ihara_Saikaku ; https://en.wikipedia.org/wiki/%C5%8Cmisoka ; https://en.wikipedia.org/wiki/Firefighting_in_Japan ; https://en.wikipedia.org/wiki/Kura_(storehouse)",
+ "serie": "edo-new-year",
+ "serie_titulo": "New Year's Eve in Edo, 1830 | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "history",
+  "edo period",
+  "japan history",
+  "new years eve",
+  "omisoka",
+  "edo firefighters",
+  "samurai era",
+  "pov history",
+  "story time",
+  "a day in history"
+ ],
+ "codigo": "CL093E",
+ "parte": 6,
+ "titulo": "New Year's Eve in Edo (epilogo do longo)",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a6a"
+  },
+  "jinbei": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#4a3a2a"
+  },
+  "okane": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#6a2a3a"
+  },
+  "gonzo": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#2a2a30",
+   "barba_estilo": "chinesa",
+   "barba": "#141010"
+  },
+  "ronin": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#3a3a3a"
+  },
+  "tatsu": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#1e2a4a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "So how much of that night was real?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "You, Jinbei and Tatsu were invented. The customs were not.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "In old Japan, the last day of the year really was the day to settle debts.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "gonzo",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "In 1692, the writer Ihara Saikaku filled a book with stories of people dodging collectors that night.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-poco-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Seken Munezan'yo",
+     "valor": "1692",
+     "sub": "Saikaku's stories of New Year's Eve debts",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Faking illness, hiding, pawning anything they owned, just to reach the morning.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-poco-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "ronin",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And the date? Edo celebrated by the moon, so New Year landed in late January or February.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca-neve",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "neblina"
+    ]
+   }
+  },
+  {
+   "texto": "In 1873, Japan switched to the Western calendar. Now New Year is January first.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Calendar change",
+     "valor": "1873",
+     "sub": "Japan adopts the Gregorian calendar",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Fire was the real terror of Edo. Wooden houses, paper doors, dry winter winds.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-alto-tempestade",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "chuva"
+    ]
+   }
+  },
+  {
+   "texto": "The Great Fire of Meireki, in 1657, burned most of the city. Estimates go up to a hundred thousand dead.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-tempestade",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "chuva",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Great Fire of Meireki",
+     "valor": "1657",
+     "sub": "most of Edo destroyed",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Around 1720, the magistrate Ooka Tadasuke organized the town fire brigades.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-tempestade",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "tatsu",
+      "pose": "correr",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "nome",
+     "titulo": "Ooka Tadasuke",
+     "sub": "Edo magistrate who organized the town firefighters",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Each group had its own letter, its own coats, and its own matoi standard.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-alto-tempestade",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "tatsu",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And yes, they mostly fought fire by tearing houses down. Water pumps were too weak.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-alto-tempestade",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "chuva"
+    ],
+    "atores": [
+     {
+      "id": "tatsu",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Firemen were the rock stars of Edo. Woodblock artists printed them like heroes.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "tatsu",
+      "pose": "triunfo",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The clay storehouses, the kura, really did save fortunes. Some still stand in Japanese towns.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-jardim",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "okane",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Kura",
+     "valor": "still standing",
+     "sub": "in towns like Kawagoe, 'Little Edo'",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "A lot of that night survives today.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo-noite",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ]
+   }
+  },
+  {
+   "texto": "Millions of people in Japan still eat toshikoshi soba on December thirty-first.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-taverna-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "apontar",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Temples still ring their bells a hundred and eight times at midnight.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ]
+   }
+  },
+  {
+   "texto": "And people still write their first calligraphy of the year, and hope for Mount Fuji in their first dream.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "apontar",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Even paying off debts before the new year is still a thing many Japanese families try to do.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jinbei",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Edo itself is gone. In 1868, it got a new name. Tokyo.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Edo becomes Tokyo",
+     "valor": "1868",
+     "sub": "'eastern capital'",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "So, if you had to choose one Edo New Year custom to bring home, which would it be?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 8,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-edo-new-year",
+ "elenco_3d": {
+  "voce": {
+   "semente": 9301,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#3a4a6a"
+  },
+  "jinbei": {
+   "semente": 9302,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#4a3a2a"
+  },
+  "okane": {
+   "semente": 9303,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#6a2a3a"
+  },
+  "gonzo": {
+   "semente": 9304,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#2a2a30",
+   "acessorio": "barba"
+  },
+  "ronin": {
+   "semente": 9305,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#3a3a3a"
+  },
+  "tatsu": {
+   "semente": 9306,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#1e2a4a"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_B",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "gonzo",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "poco",
+    "plano": "medio",
+    "luz": "noite"
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "poco",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "ronin",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "aberto",
+    "luz": "neve"
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "alto",
+    "plano": "aberto",
+    "luz": "tempestade"
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "aberto",
+    "luz": "tempestade"
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "tatsu",
+      "acao": "Running",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "alto",
+    "plano": "close",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "tatsu",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "alto",
+    "plano": "medio",
+    "luz": "tempestade",
+    "atores": [
+     {
+      "id": "tatsu",
+      "acao": "Work",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "tatsu",
+      "acao": "Cheering",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "okane",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "aberto",
+    "luz": "noite"
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "taverna",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Holding_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "medio",
+    "luz": "noite"
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Interact",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jinbei",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "aberto",
+    "luz": "dourado"
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}
