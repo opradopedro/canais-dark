@@ -1,0 +1,68 @@
+{
+ "mundo": "sv-polar-plunge",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 58,
+ "cenarios": {
+  "floresta-clareira-dia": {
+   "lugar": "floresta/clareira (dia)",
+   "prompt": "the snowy shore of frozen Lake Superior on New Year's Day, a big rectangular hole cut in the ice, a crowd in swimsuits and towels, steam in the cold air, in pale overcast daylight",
+   "seed": 125
+  },
+  "floresta-fundo-dia": {
+   "lugar": "floresta/fundo (dia)",
+   "prompt": "the dark gray frozen surface of Lake Superior, black water in a hole in the ice, a pale figure under the surface, in pale overcast daylight",
+   "seed": 132
+  },
+  "estrada-ponto-dia": {
+   "lugar": "estrada/ponto (dia)",
+   "prompt": "a snowy beach parking lot on Lake Superior in Wisconsin, a banner 'NEW YEAR'S POLAR PLUNGE', cars and a fire truck, pine trees, in pale overcast daylight",
+   "seed": 139
+  },
+  "bairro-rua-dia": {
+   "lugar": "bairro/rua (dia)",
+   "prompt": "a quiet snowy street of a small Wisconsin lake town, wooden houses, a pickup truck parked in a driveway, in pale overcast daylight",
+   "seed": 146
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "the cozy living room of a small wooden house in Wisconsin, a couch, a heater, frost growing on the inside of the windows, at night, dark blue moonlight, deep shadows",
+   "seed": 153
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "a narrow hallway of a wooden house in Wisconsin, wet footprints on the floorboards leading to a bathroom door, at night, dark blue moonlight, deep shadows",
+   "seed": 160
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a small bathroom and bedroom in a wooden house in Wisconsin, a bathtub full of icy water, a fogged mirror, at night, dark blue moonlight, deep shadows",
+   "seed": 167
+  },
+  "estrada-ponto": {
+   "lugar": "estrada/ponto (noite)",
+   "prompt": "a snowy beach parking lot on Lake Superior in Wisconsin, a banner 'NEW YEAR'S POLAR PLUNGE', cars and a fire truck, pine trees, at night, dark blue moonlight, deep shadows",
+   "seed": 139
+  },
+  "floresta-fundo": {
+   "lugar": "floresta/fundo (noite)",
+   "prompt": "the dark gray frozen surface of Lake Superior, black water in a hole in the ice, a pale figure under the surface, at night, dark blue moonlight, deep shadows",
+   "seed": 146
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a frosted window of a house in Wisconsin, a pale man in an old wool swimsuit standing in the snow outside, at night, dark blue moonlight, deep shadows",
+   "seed": 153
+  },
+  "bairro-rua": {
+   "lugar": "bairro/rua (noite)",
+   "prompt": "a quiet snowy street of a small Wisconsin lake town, wooden houses, a pickup truck parked in a driveway, at night, dark blue moonlight, deep shadows",
+   "seed": 160
+  },
+  "floresta-clareira": {
+   "lugar": "floresta/clareira (noite)",
+   "prompt": "the snowy shore of frozen Lake Superior on New Year's Day, a big rectangular hole cut in the ice, a crowd in swimsuits and towels, steam in the cold air, at night, dark blue moonlight, deep shadows",
+   "seed": 167
+  }
+ }
+}

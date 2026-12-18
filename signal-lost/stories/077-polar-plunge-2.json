@@ -1,9 +1,9 @@
 {
  "formato": "Survivor",
  "paleta": "sv",
- "origem": "autoral (regras de uma cabana de pesca no gelo alugada num lago congelado de Minnesota na virada do ano)",
- "serie": "ice-shack",
- "serie_titulo": "The Ice Shack | Signal Lost",
+ "origem": "autoral (o 'polar bear plunge' de Ano-Novo, mergulho coletivo no lago congelado no dia 1º de janeiro; Lago Superior, Wisconsin)",
+ "serie": "polar-plunge",
+ "serie_titulo": "One More Swimmer | Signal Lost",
  "partes": 2,
  "tags": [
   "horror stories",
@@ -11,22 +11,22 @@
   "creepypasta",
   "horror shorts",
   "rules horror",
-  "ice fishing",
+  "polar plunge",
+  "new years day",
   "frozen lake",
-  "minnesota",
-  "new years eve",
+  "lake superior",
   "signal lost"
  ],
  "codigo": "SV077",
  "parte": 2,
  "anterior": "SV076",
- "titulo": "The man who fell through the ice in 1987 wanted his ring back 🧊 Part 2 #horror #shorts",
- "capa": "COVER THE HOLE",
- "description": "Nate broke the rules of the ice shack. Now a man with no footprints is knocking on his door, asking for the wedding ring that came up on his fishing line, and the knocking is starting to come from below.\n\nWould you spend a night on a frozen lake?\n\nNarrated fiction. New part every day.\n#horror #horrorstories #scarystories #creepypasta",
+ "titulo": "The swimmer who drowned in 1957 needed someone to take his place 🧊 Part 2 #horror #shorts",
+ "capa": "TAKE HIM BACK",
+ "description": "An extra swimmer came out of the frozen lake and followed Ben home. The name on the clipboard belongs to a man who drowned at the plunge in 1957, and Ben has until dark to take him back.\n\nWhat would you have done?\n\nNarrated fiction. New part every day.\n#horror #horrorstories #scarystories #creepypasta",
  "autor": "claude",
  "visual": "ilustrado",
  "elenco": {
-  "nate": {
+  "ben": {
    "tipo": "humano",
    "rosto_cor": "#d4a679",
    "cabelo": "curtinho",
@@ -34,7 +34,7 @@
    "roupa": "jaqueta",
    "roupa_cor": "#5a5040"
   },
-  "walt": {
+  "carol": {
    "tipo": "humano",
    "rosto_cor": "#b8865a",
    "cabelo": "normal",
@@ -53,10 +53,10 @@
  },
  "lineas": [
   {
-   "texto": "A man with no footprints wanted his ring. Nate didn't *move*.",
+   "texto": "Something was lying in his bathtub, under the ice. Ben slammed the *door*.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-porta",
+    "fundo": "floresta-fundo",
     "cam": {
      "z": [
       1.75,
@@ -81,10 +81,10 @@
    }
   },
   {
-   "texto": "I fell through right here, the voice said. New Year's, eighty-seven.",
+   "texto": "His phone rang. It was Carol, from the plunge.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-porta",
+    "fundo": "casa_interior-sala",
     "cam": {
      "z": [
       1.6,
@@ -92,6 +92,62 @@
      ],
      "x": 0.5,
      "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "ben",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "That name on my clipboard. Walter Haines.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "estrada-ponto",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "carol",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He went under at the 1957 plunge. Never found.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-fundo",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
     },
     "fx": [
      "escuro"
@@ -110,14 +166,155 @@
    }
   },
   {
-   "texto": "My wife's waiting. Just open the door.",
+   "texto": "Every few years, he comes out with the swimmers.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "estrada-ponto",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "carol",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He goes home with whoever walks out beside him.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "estrada-ponto",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "carol",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And he needs someone to stay down there. In his place.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-fundo",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "sem_rosto",
+      "pose": "parado",
+      "rosto": "calmo",
+      "u": 0.5,
+      "v": 0.93,
+      "esc": 1.0,
+      "vira": 1
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Take him back before dark. And don't look at him.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "estrada-ponto",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "carol",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The house got colder. Ice crept across the floorboards.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "casa_interior-sala",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "ben",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "In every mirror, the pale man stood closer.",
    "pausa": 0.5,
    "cena": {
     "fundo": "casa_interior-janela",
     "cam": {
      "z": [
-      1.15,
-      1.3
+      1.3,
+      1.15
      ],
      "x": 0.5,
      "y": 0.6
@@ -139,38 +336,10 @@
    }
   },
   {
-   "texto": "Nate grabbed the radio and called Walt.",
+   "texto": "Ben grabbed his keys and ran for the truck.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-sala",
-    "cam": {
-     "z": [
-      1.6,
-      1.45
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "nate",
-      "pose": "apontar",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Walt went quiet. Then he asked about the ring.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "estrada-ponto",
+    "fundo": "bairro-rua",
     "cam": {
      "z": [
       1.15,
@@ -184,8 +353,8 @@
     ],
     "atores": [
      {
-      "id": "walt",
-      "pose": "parado",
+      "id": "ben",
+      "pose": "correr",
       "rosto": "medo",
       "v": 0.93,
       "esc": 1.0,
@@ -195,10 +364,10 @@
    }
   },
   {
-   "texto": "D and M. Danny and Marie. My brother.",
+   "texto": "The back seat sank, like someone sat behind him.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "estrada-ponto",
+    "fundo": "bairro-rua",
     "cam": {
      "z": [
       1.6,
@@ -212,9 +381,9 @@
     ],
     "atores": [
      {
-      "id": "walt",
+      "id": "ben",
       "pose": "parado",
-      "rosto": "triste",
+      "rosto": "medo",
       "v": 0.93,
       "esc": 1.0,
       "u": 0.5
@@ -223,7 +392,7 @@
    }
   },
   {
-   "texto": "He went through in that shack. We never found him.",
+   "texto": "Cold water dripped onto his neck. He didn't look.",
    "pausa": 0.5,
    "cena": {
     "fundo": "estrada-ponto",
@@ -240,36 +409,8 @@
     ],
     "atores": [
      {
-      "id": "walt",
+      "id": "ben",
       "pose": "parado",
-      "rosto": "triste",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Every year he comes for whoever leaves the hole open.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "estrada-ponto",
-    "cam": {
-     "z": [
-      1.6,
-      1.45
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "walt",
-      "pose": "apontar",
       "rosto": "medo",
       "v": 0.93,
       "esc": 1.0,
@@ -279,10 +420,38 @@
    }
   },
   {
-   "texto": "Then the knocking stopped at the door.",
+   "texto": "At the lake, the hole had almost frozen over.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-porta",
+    "fundo": "floresta-clareira",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "ben",
+      "pose": "andar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He walked to the edge. Wet footsteps walked behind him.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira",
     "cam": {
      "z": [
       1.15,
@@ -296,64 +465,8 @@
     ],
     "atores": [
      {
-      "id": "nate",
-      "pose": "parado",
-      "rosto": "determinado",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "And started again. Under the floor.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-sala",
-    "cam": {
-     "z": [
-      1.32,
-      1.2
-     ],
-     "x": 0.5,
-     "y": 0.66
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "nate",
-      "pose": "susto",
-      "rosto": "choque",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Thump. Thump. Right beneath the ice.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-sala",
-    "cam": {
-     "z": [
-      1.45,
-      1.6
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "nate",
-      "pose": "agachar",
+      "id": "ben",
+      "pose": "andar",
       "rosto": "medo",
       "v": 0.93,
       "esc": 1.0,
@@ -363,16 +476,16 @@
    }
   },
   {
-   "texto": "Two pale hands came up through the hole, *grabbing*.",
+   "texto": "Then two freezing hands landed on his shoulders.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-sala",
+    "fundo": "floresta-clareira",
     "cam": {
      "z": [
       1.6,
       1.45
      ],
-     "x": 0.53,
+     "x": 0.5,
      "y": 0.58
     },
     "fx": [
@@ -382,58 +495,50 @@
     ],
     "atores": [
      {
-      "id": "nate",
+      "id": "ben",
       "pose": "susto",
-      "rosto": "choque",
+      "rosto": "medo",
       "v": 0.93,
       "esc": 1.0,
-      "u": 0.36
-     },
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Come with me, a voice gurgled. It's warm down there.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-fundo",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
      {
       "id": "sem_rosto",
       "pose": "parado",
       "rosto": "calmo",
-      "u": 0.7,
+      "u": 0.5,
       "v": 0.93,
       "esc": 1.0,
-      "vira": -1
+      "vira": 1
      }
     ]
    }
   },
   {
-   "texto": "Nate slammed the wooden cover down over the hole and sat on it, praying.",
+   "texto": "Ben shut his eyes and dropped the clipboard in the water.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "casa_interior-sala",
-    "cam": {
-     "z": [
-      1.15,
-      1.3
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [
-     "escuro"
-    ],
-    "atores": [
-     {
-      "id": "nate",
-      "pose": "agachar",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Under him, fingers scratched the wood until dawn.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "casa_interior-sala",
+    "fundo": "floresta-clareira",
     "cam": {
      "z": [
       1.6,
@@ -447,9 +552,9 @@
     ],
     "atores": [
      {
-      "id": "nate",
-      "pose": "agachar",
-      "rosto": "medo",
+      "id": "ben",
+      "pose": "parado",
+      "rosto": "raiva",
       "v": 0.93,
       "esc": 1.0,
       "u": 0.5
@@ -458,10 +563,10 @@
    }
   },
   {
-   "texto": "At sunrise, Walt drove his old truck out on the ice.",
+   "texto": "The hands let go. A long splash. Then silence.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "estrada-meio-dia",
+    "fundo": "floresta-fundo",
     "cam": {
      "z": [
       1.0,
@@ -470,84 +575,16 @@
      "x": 0.5,
      "y": 0.55
     },
-    "fx": [],
-    "atores": [
-     {
-      "id": "walt",
-      "pose": "andar",
-      "rosto": "triste",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
+    "fx": [
+     "escuro"
     ]
    }
   },
   {
-   "texto": "Nate handed him the ring. Walt held it and cried.",
+   "texto": "At home, the tub was empty. Bone dry.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "estrada-ponto-dia",
-    "cam": {
-     "z": [
-      1.6,
-      1.45
-     ],
-     "x": 0.5,
-     "y": 0.58
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "walt",
-      "pose": "apontar",
-      "rosto": "triste",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.32
-     },
-     {
-      "id": "nate",
-      "pose": "parado",
-      "rosto": "triste",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.68
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Maybe now he'll finally rest, he said. Marie waited thirty years for him.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "estrada-ponto-dia",
-    "cam": {
-     "z": [
-      1.15,
-      1.3
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "walt",
-      "pose": "parado",
-      "rosto": "triste",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Nate packed up and stepped outside.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "floresta-clareira-dia",
+    "fundo": "casa_interior-quarto",
     "cam": {
      "z": [
       1.3,
@@ -556,38 +593,14 @@
      "x": 0.5,
      "y": 0.6
     },
-    "fx": [],
+    "fx": [
+     "escuro"
+    ],
     "atores": [
      {
-      "id": "nate",
-      "pose": "andar",
-      "rosto": "calmo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "Wet footprints led from the shack, across the ice.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "estrada-meio-dia",
-    "cam": {
-     "z": [
-      1.0,
-      1.12
-     ],
-     "x": 0.5,
-     "y": 0.55
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "nate",
+      "id": "ben",
       "pose": "parado",
-      "rosto": "medo",
+      "rosto": "triste",
       "v": 0.93,
       "esc": 1.0,
       "u": 0.5
@@ -596,36 +609,10 @@
    }
   },
   {
-   "texto": "All the way to his truck.",
+   "texto": "But words were written on the fogged mirror. See you next *year*.",
    "pausa": 0.5,
    "cena": {
-    "fundo": "estrada-ponto-dia",
-    "cam": {
-     "z": [
-      1.3,
-      1.15
-     ],
-     "x": 0.5,
-     "y": 0.6
-    },
-    "fx": [],
-    "atores": [
-     {
-      "id": "nate",
-      "pose": "parado",
-      "rosto": "medo",
-      "v": 0.93,
-      "esc": 1.0,
-      "u": 0.5
-     }
-    ]
-   }
-  },
-  {
-   "texto": "The passenger door was open. The seat was *soaked*.",
-   "pausa": 0.5,
-   "cena": {
-    "fundo": "estrada-ponto-dia",
+    "fundo": "casa_interior-quarto",
     "cam": {
      "z": [
       1.2,
@@ -635,13 +622,14 @@
      "y": 0.66
     },
     "fx": [
+     "escuro",
      "tremor@0.3",
      "flash@0.3",
      "vermelho"
     ],
     "atores": [
      {
-      "id": "nate",
+      "id": "ben",
       "pose": "susto",
       "rosto": "choque",
       "v": 0.93,
@@ -661,10 +649,10 @@
    }
   },
   {
-   "texto": "Would you spend a night on a frozen lake?",
+   "texto": "What would you have done?",
    "pausa": 0.5,
    "cena": {
-    "fundo": "floresta-fundo-dia",
+    "fundo": "floresta-fundo",
     "cam": {
      "z": [
       1.12,
@@ -673,14 +661,16 @@
      "x": 0.5,
      "y": 0.55
     },
-    "fx": []
+    "fx": [
+     "escuro"
+    ]
    }
   }
  ],
  "eventos": [
   {
    "tipo": "golpe",
-   "linea": 11,
+   "linea": 15,
    "en": 0.3
   },
   {
@@ -690,15 +680,15 @@
    "mas": 0.05
   }
  ],
- "mundo": "sv-ice-shack",
+ "mundo": "sv-polar-plunge",
  "elenco_3d": {
-  "nate": {
+  "ben": {
    "semente": 7611,
    "corpo": "medio",
    "cabelo": "curto",
    "roupa": "casual"
   },
-  "walt": {
+  "carol": {
    "semente": 7612,
    "corpo": "idoso",
    "cabelo": "grisalho",
@@ -715,9 +705,9 @@
     "luz": "noite",
     "atores": [
      {
-      "id": "nate",
-      "acao": "Crouch_Idle",
-      "rosto": "medo"
+      "id": "ben",
+      "acao": "Hit_B",
+      "rosto": "susto"
      }
     ]
    }
@@ -726,38 +716,12 @@
    "linea": 1,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "porta",
-    "plano": "close",
-    "luz": "noite",
-    "criatura": {
-     "tipo": "sem_rosto",
-     "marca": "porta"
-    }
-   }
-  },
-  {
-   "linea": 2,
-   "cena": {
-    "cenario": "casa_interior",
-    "marca": "janela",
-    "plano": "medio",
-    "luz": "noite",
-    "criatura": {
-     "tipo": "sem_rosto",
-     "marca": "janela"
-    }
-   }
-  },
-  {
-   "linea": 3,
-   "cena": {
-    "cenario": "casa_interior",
     "marca": "sala",
     "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "nate",
+      "id": "ben",
       "acao": "Holding_A",
       "rosto": "medo"
      }
@@ -765,15 +729,44 @@
    }
   },
   {
+   "linea": 2,
+   "cena": {
+    "cenario": "estrada",
+    "marca": "ponto",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "carol",
+      "acao": "Holding_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "fundo",
+    "plano": "aberto",
+    "luz": "noite",
+    "criatura": {
+     "tipo": "sem_rosto",
+     "marca": "fundo"
+    }
+   }
+  },
+  {
    "linea": 4,
    "cena": {
     "cenario": "estrada",
     "marca": "ponto",
-    "plano": "medio",
+    "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "walt",
+      "id": "carol",
       "acao": "Idle_A",
       "rosto": "medo"
      }
@@ -789,9 +782,9 @@
     "luz": "noite",
     "atores": [
      {
-      "id": "walt",
+      "id": "carol",
       "acao": "Idle_B",
-      "rosto": "triste"
+      "rosto": "medo"
      }
     ]
    }
@@ -799,17 +792,14 @@
   {
    "linea": 6,
    "cena": {
-    "cenario": "estrada",
-    "marca": "ponto",
-    "plano": "close",
+    "cenario": "floresta",
+    "marca": "fundo",
+    "plano": "medio",
     "luz": "noite",
-    "atores": [
-     {
-      "id": "walt",
-      "acao": "Idle_A",
-      "rosto": "triste"
-     }
-    ]
+    "criatura": {
+     "tipo": "sem_rosto",
+     "marca": "fundo"
+    }
    }
   },
   {
@@ -821,7 +811,7 @@
     "luz": "noite",
     "atores": [
      {
-      "id": "walt",
+      "id": "carol",
       "acao": "Interact",
       "rosto": "medo"
      }
@@ -832,14 +822,14 @@
    "linea": 8,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "porta",
+    "marca": "sala",
     "plano": "medio",
     "luz": "noite",
     "atores": [
      {
-      "id": "nate",
+      "id": "ben",
       "acao": "Idle_A",
-      "rosto": "desconfiado"
+      "rosto": "medo"
      }
     ]
    }
@@ -848,29 +838,26 @@
    "linea": 9,
    "cena": {
     "cenario": "casa_interior",
-    "marca": "sala",
-    "plano": "baixo",
+    "marca": "janela",
+    "plano": "medio",
     "luz": "noite",
-    "atores": [
-     {
-      "id": "nate",
-      "acao": "Hit_B",
-      "rosto": "susto"
-     }
-    ]
+    "criatura": {
+     "tipo": "sem_rosto",
+     "marca": "janela"
+    }
    }
   },
   {
    "linea": 10,
    "cena": {
-    "cenario": "casa_interior",
-    "marca": "sala",
-    "plano": "close",
+    "cenario": "bairro",
+    "marca": "rua",
+    "plano": "medio",
     "luz": "noite",
     "atores": [
      {
-      "id": "nate",
-      "acao": "Crouch_Idle",
+      "id": "ben",
+      "acao": "Running",
       "rosto": "medo"
      }
     ]
@@ -879,34 +866,30 @@
   {
    "linea": 11,
    "cena": {
-    "cenario": "casa_interior",
-    "marca": "sala",
+    "cenario": "bairro",
+    "marca": "rua",
     "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "nate",
-      "acao": "Hit_A",
-      "rosto": "susto"
+      "id": "ben",
+      "acao": "Idle_B",
+      "rosto": "medo"
      }
-    ],
-    "criatura": {
-     "tipo": "sem_rosto",
-     "marca": "sala"
-    }
+    ]
    }
   },
   {
    "linea": 12,
    "cena": {
-    "cenario": "casa_interior",
-    "marca": "sala",
-    "plano": "medio",
+    "cenario": "estrada",
+    "marca": "ponto",
+    "plano": "close",
     "luz": "noite",
     "atores": [
      {
-      "id": "nate",
-      "acao": "Crouch_Idle",
+      "id": "ben",
+      "acao": "Idle_A",
       "rosto": "medo"
      }
     ]
@@ -915,14 +898,14 @@
   {
    "linea": 13,
    "cena": {
-    "cenario": "casa_interior",
-    "marca": "sala",
-    "plano": "close",
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "aberto",
     "luz": "noite",
     "atores": [
      {
-      "id": "nate",
-      "acao": "Crouch_Idle",
+      "id": "ben",
+      "acao": "Walking_A",
       "rosto": "medo"
      }
     ]
@@ -931,15 +914,15 @@
   {
    "linea": 14,
    "cena": {
-    "cenario": "estrada",
-    "marca": "meio",
-    "plano": "aberto",
-    "luz": "dia",
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "medio",
+    "luz": "noite",
     "atores": [
      {
-      "id": "walt",
+      "id": "ben",
       "acao": "Walking_A",
-      "rosto": "triste"
+      "rosto": "medo"
      }
     ]
    }
@@ -947,20 +930,15 @@
   {
    "linea": 15,
    "cena": {
-    "cenario": "estrada",
-    "marca": "ponto",
+    "cenario": "floresta",
+    "marca": "clareira",
     "plano": "close",
-    "luz": "dia",
+    "luz": "noite",
     "atores": [
      {
-      "id": "walt",
-      "acao": "Holding_A",
-      "rosto": "triste"
-     },
-     {
-      "id": "nate",
-      "acao": "Idle_A",
-      "rosto": "triste"
+      "id": "ben",
+      "acao": "Hit_B",
+      "rosto": "medo"
      }
     ]
    }
@@ -968,17 +946,14 @@
   {
    "linea": 16,
    "cena": {
-    "cenario": "estrada",
-    "marca": "ponto",
-    "plano": "medio",
-    "luz": "dia",
-    "atores": [
-     {
-      "id": "walt",
-      "acao": "Idle_A",
-      "rosto": "triste"
-     }
-    ]
+    "cenario": "floresta",
+    "marca": "fundo",
+    "plano": "close",
+    "luz": "noite",
+    "criatura": {
+     "tipo": "sem_rosto",
+     "marca": "fundo"
+    }
    }
   },
   {
@@ -986,13 +961,13 @@
    "cena": {
     "cenario": "floresta",
     "marca": "clareira",
-    "plano": "medio",
-    "luz": "dia",
+    "plano": "close",
+    "luz": "noite",
     "atores": [
      {
-      "id": "nate",
-      "acao": "Walking_A",
-      "rosto": "neutro"
+      "id": "ben",
+      "acao": "Throw",
+      "rosto": "bravo"
      }
     ]
    }
@@ -1000,31 +975,24 @@
   {
    "linea": 18,
    "cena": {
-    "cenario": "estrada",
-    "marca": "meio",
+    "cenario": "floresta",
+    "marca": "fundo",
     "plano": "aberto",
-    "luz": "dia",
-    "atores": [
-     {
-      "id": "nate",
-      "acao": "Idle_A",
-      "rosto": "medo"
-     }
-    ]
+    "luz": "noite"
    }
   },
   {
    "linea": 19,
    "cena": {
-    "cenario": "estrada",
-    "marca": "ponto",
+    "cenario": "casa_interior",
+    "marca": "quarto",
     "plano": "medio",
-    "luz": "dia",
+    "luz": "noite",
     "atores": [
      {
-      "id": "nate",
-      "acao": "Idle_B",
-      "rosto": "medo"
+      "id": "ben",
+      "acao": "Idle_A",
+      "rosto": "triste"
      }
     ]
    }
@@ -1032,20 +1000,20 @@
   {
    "linea": 20,
    "cena": {
-    "cenario": "estrada",
-    "marca": "ponto",
+    "cenario": "casa_interior",
+    "marca": "quarto",
     "plano": "baixo",
-    "luz": "dia",
+    "luz": "noite",
     "atores": [
      {
-      "id": "nate",
+      "id": "ben",
       "acao": "Hit_A",
       "rosto": "susto"
      }
     ],
     "criatura": {
      "tipo": "sem_rosto",
-     "marca": "ponto"
+     "marca": "quarto"
     }
    }
   },
@@ -1055,7 +1023,7 @@
     "cenario": "floresta",
     "marca": "fundo",
     "plano": "aberto",
-    "luz": "dia"
+    "luz": "noite"
    }
   }
  ],
