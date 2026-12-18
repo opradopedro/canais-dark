@@ -1,0 +1,338 @@
+{
+ "codigo": "YB115",
+ "formato": "Evolucao",
+ "mundo": "montanha",
+ "autor": "claude",
+ "origem": "autoral (estrada de montanha nos Alpes: avalanches enterram a pista; soluções: galeria de concreto com teto inclinado, cercas de neve no alto e avalanches provocadas com explosivos) https://en.wikipedia.org/wiki/Avalanche_control",
+ "titulo": "You built a road through the mountains 🏔️ #engineering #shorts",
+ "capa": "YOU BUILT A MOUNTAIN ROAD",
+ "descripcion": "You blast a road into the side of a mountain. It's perfect, until the first winter, when an avalanche buries it. Here's how mountain roads survive the snow.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "mountain road",
+  "avalanche",
+  "avalanche gallery",
+  "alps",
+  "snow",
+  "civil engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "You need a road across the mountains, so you blast a shelf right into the rock.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Asphalt, a guardrail, and an amazing view. Cars start driving through.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then winter comes, and snow piles up on the slope above you.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "One warm afternoon, the whole layer breaks loose at once.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Thousands of tons of snow slide down and bury your road.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "You dig it out, and a week later, it happens again.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you build a concrete roof over the road, called an avalanche gallery.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Its roof is tilted like the slope, so snow can't stop on top of it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now the avalanche slides right over the roof and keeps going down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Underneath, cars keep driving like nothing happened.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But you can't put a roof on the whole mountain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So up high, you build rows of steel snow fences.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "They pin the snow in place, so giant slabs can't break loose.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And when too much snow builds up anyway, crews set it off on purpose, with explosives.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Many small slides are far safer than one giant one.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built a road that winter can't close. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "estrada": 1,
+    "neve": 0.2
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "carro": [
+     0,
+     1
+    ],
+    "neve": 0.2
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "estrada": 1,
+    "neve": [
+     0.3,
+     0.9
+    ],
+    "nevasca": 1
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "estrada": 1,
+    "neve": 0.9,
+    "avalanche": [
+     0,
+     0.35
+    ],
+    "rotulo": "AVALANCHE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.9,
+    "avalanche": [
+     0.35,
+     1
+    ],
+    "forca": 1
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.9,
+    "avalanche": 1,
+    "rotulo": "BURIED",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.6,
+    "galeria": [
+     0,
+     1
+    ],
+    "rotulo": "AVALANCHE GALLERY",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.6,
+    "galeria": 1,
+    "marcas": [
+     {
+      "t": "Tilted roof",
+      "x": 0.5,
+      "y": 10.2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "estrada": 1,
+    "neve": 0.9,
+    "galeria": 1,
+    "avalanche": [
+     0,
+     1
+    ],
+    "forca": 1
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.9,
+    "galeria": 1,
+    "avalanche": 1,
+    "carro": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "estrada": 1,
+    "neve": 0.9,
+    "galeria": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "estrada": 1,
+    "neve": 0.9,
+    "galeria": 1,
+    "cercas_neve": 1,
+    "rotulo": "SNOW FENCES",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "estrada": 1,
+    "neve": 0.9,
+    "galeria": 1,
+    "cercas_neve": 1,
+    "avalanche": [
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "estrada": 1,
+    "neve": 0.9,
+    "galeria": 1,
+    "cercas_neve": 1,
+    "explosao": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "estrada": 1,
+    "neve": 0.7,
+    "galeria": 1,
+    "cercas_neve": 1,
+    "avalanche": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "estrada": 1,
+    "neve": 0.7,
+    "galeria": 1,
+    "cercas_neve": 1,
+    "carro": [
+     0,
+     1
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 3,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 5,
+   "en": 0.4
+  },
+  {
+   "tipo": "certo",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

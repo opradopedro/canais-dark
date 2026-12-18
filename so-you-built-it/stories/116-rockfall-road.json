@@ -1,0 +1,305 @@
+{
+ "codigo": "YB116",
+ "formato": "Evolucao",
+ "mundo": "montanha",
+ "autor": "claude",
+ "origem": "autoral (estrada aos pés de encosta rochosa: gelo e degelo soltam pedras; soluções: tela de aço sobre a rocha, barreira de cabos que absorve o impacto e chumbadores cravados na rocha) https://en.wikipedia.org/wiki/Rockfall",
+ "titulo": "You built a road under a cliff 🪨 #engineering #shorts",
+ "capa": "YOU BUILT A CLIFF ROAD",
+ "descripcion": "Your mountain road runs right under a wall of rock. Then the rocks start falling. Here's how engineers catch boulders before they hit a single car.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "rockfall",
+  "mountain road",
+  "rock netting",
+  "civil engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Your new mountain road runs right under a wall of rock.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It's the only way through, so thousands of cars use it every day.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But every night, water seeps into tiny cracks in the rock and freezes.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Ice expands, and slowly pries the stones loose.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "One morning, they let go, bouncing down the slope like bowling balls.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And they land right on your road.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you cover the whole slope in a giant steel net.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now loose rocks can't bounce. They slide down under the net and pile up at the bottom.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But a few big boulders tear through, or come from higher up.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So right above the road, you build a fence of steel cables.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When a boulder hits it, the cables stretch and brake like a catcher's glove.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Some fences can stop a rock as heavy as a truck.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And the rock face right over the road gets steel bolts, meters deep, pinning it together.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now rocks still fall, but they never reach the cars.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built a road that catches falling rocks. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "estrada": 1,
+    "neve": 0.15
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "carro": [
+     0,
+     1
+    ],
+    "neve": 0.15
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "estrada": 1,
+    "neve": 0.15,
+    "marcas": [
+     {
+      "t": "Water freezes in cracks",
+      "x": 7,
+      "y": 9.5
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "estrada": 1,
+    "neve": 0.15,
+    "rotulo": "FREEZE AND THAW",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "estrada": 1,
+    "neve": 0.15,
+    "pedras": [
+     0,
+     0.7
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.15,
+    "pedras": [
+     0.7,
+     1
+    ],
+    "rotulo": "ROCKFALL",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "estrada": 1,
+    "neve": 0.15,
+    "tela": 1,
+    "rotulo": "STEEL MESH",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "estrada": 1,
+    "neve": 0.15,
+    "tela": 1,
+    "pedras": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "estrada": 1,
+    "neve": 0.15,
+    "pedras": [
+     0,
+     0.6
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.15,
+    "barreira": 1,
+    "rotulo": "CATCH FENCE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.15,
+    "barreira": 1,
+    "pedras": [
+     0,
+     1
+    ],
+    "forca": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.15,
+    "barreira": 1,
+    "pedras": 1
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "neve": 0.15,
+    "barreira": 1,
+    "chumbadores": 1,
+    "rotulo": "ROCK BOLTS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "estrada": 1,
+    "neve": 0.15,
+    "tela": 1,
+    "barreira": 1,
+    "chumbadores": 1,
+    "pedras": [
+     0,
+     1
+    ],
+    "carro": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "estrada": 1,
+    "neve": 0.15,
+    "tela": 1,
+    "barreira": 1,
+    "chumbadores": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 5,
+   "en": 0.4
+  },
+  {
+   "tipo": "certo",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

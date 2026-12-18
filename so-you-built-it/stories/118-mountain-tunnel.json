@@ -1,0 +1,321 @@
+{
+ "codigo": "YB118",
+ "formato": "Evolucao",
+ "mundo": "montanha",
+ "autor": "claude",
+ "origem": "gringa: Noruega, túnel de Lærdal (24,5 km, aberto em 2000, o túnel rodoviário mais longo do mundo; perfurado e detonado; 3 cavernas com luz azul e amarela a cada ~6 km contra o cansaço do motorista; usina de tratamento do ar), sempre viral em vídeos noruegueses https://en.wikipedia.org/wiki/L%C3%A6rdal_Tunnel ; método de chumbadores + concreto projetado https://en.wikipedia.org/wiki/Shotcrete",
+ "titulo": "You built a tunnel through a mountain 🇳🇴 #engineering #shorts",
+ "capa": "YOU BUILT A TUNNEL",
+ "descripcion": "The road over the mountain closes every winter, so you go through it instead. Then the rock starts falling and water pours in. Here's how Norway built the longest road tunnel on Earth.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "tunnel",
+  "laerdal tunnel",
+  "norway",
+  "drill and blast",
+  "shotcrete",
+  "civil engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "The road over your mountain closes every winter, so you decide to go through it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "First, a giant drill rig bores dozens of holes into the rock face.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "You pack them with explosives, and everyone stands back.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Each blast moves you forward about five meters. Then you haul out the rubble and do it again.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But a few meters in, chunks of rock start falling from the ceiling.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you drill steel bolts deep into the rock around the tunnel, stitching it together.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then you spray it with fast-setting concrete, called shotcrete.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Where the rock is really weak, steel arches hold up the roof.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then water starts dripping in. Mountains are full of it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you add a waterproof membrane, and drains under the road to carry it away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Inside, car exhaust has nowhere to go, so giant fans push fresh air through.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Norway's Laerdal Tunnel runs for 24.5 kilometers. It opened in 2000.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Twenty minutes of the same gray walls can put drivers to sleep.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So every six kilometers, there's a huge cave lit in blue and yellow, like sunrise.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built a road straight through a mountain. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "neve": 0.7,
+    "nevasca": 1
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "furos": 1,
+    "rotulo": "DRILL"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "furos": 1,
+    "explosao_tunel": [
+     0,
+     1
+    ],
+    "tunel": [
+     0,
+     1
+    ],
+    "rotulo": "BLAST"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "desaba": [
+     0,
+     1
+    ],
+    "rotulo": "ROCKFALL",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "chumbadores_tunel": 1,
+    "rotulo": "ROCK BOLTS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "chumbadores_tunel": 1,
+    "concreto": [
+     0,
+     0.5
+    ],
+    "rotulo": "SHOTCRETE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "chumbadores_tunel": 1,
+    "concreto": 0.5,
+    "cambotas": 1
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "concreto": 0.5,
+    "agua_tunel": [
+     0,
+     1
+    ],
+    "rotulo": "WATER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "concreto": 1,
+    "dreno": 1,
+    "rotulo": "DRAINS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "concreto": 1,
+    "dreno": 1,
+    "ventila": 1,
+    "luz_tunel": "branca",
+    "carro_tunel": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "neve": 0.7,
+    "tunel": 1,
+    "concreto": 1,
+    "piso": 1,
+    "luz_tunel": "branca",
+    "rotulo": "24.5 KM"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "concreto": 1,
+    "dreno": 1,
+    "ventila": 1,
+    "luz_tunel": "branca",
+    "carro_tunel": 1
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "montanha",
+   "p": {
+    "foco": "tunel",
+    "neve": 0.7,
+    "tunel": 1,
+    "piso": 1,
+    "concreto": 1,
+    "dreno": 1,
+    "luz_tunel": "azul",
+    "carro_tunel": 1,
+    "rotulo": "BLUE CAVES",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "neve": 0.7,
+    "tunel": 1,
+    "concreto": 1,
+    "piso": 1,
+    "luz_tunel": "azul"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.4
+  },
+  {
+   "tipo": "certo",
+   "linea": 5,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.4
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

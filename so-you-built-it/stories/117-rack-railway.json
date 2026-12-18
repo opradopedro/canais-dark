@@ -1,0 +1,317 @@
+{
+ "codigo": "YB117",
+ "formato": "Evolucao",
+ "mundo": "montanha",
+ "autor": "claude",
+ "origem": "gringa: Suíça (a ferrovia do Monte Pilatus, de 1889, a cremalheira mais íngreme do mundo, 48%, sempre volta em vídeos suíços e alemães) https://en.wikipedia.org/wiki/Pilatus_Railway ; Mount Washington Cog Railway (1869) https://en.wikipedia.org/wiki/Mount_Washington_Cog_Railway",
+ "titulo": "You built a train up a mountain 🇨🇭 #engineering #shorts",
+ "capa": "YOU BUILT A MOUNTAIN TRAIN",
+ "descripcion": "You want a train to the top of a mountain, but steel wheels on steel rails just spin and slide. Here's the trick that lets a Swiss train climb a 48 percent slope.\n\nWhat should we build next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "engineering",
+  "rack railway",
+  "cog railway",
+  "pilatus",
+  "switzerland",
+  "train",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Tourists want to reach the top of your mountain, so you build a railway.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The train rolls across the valley without any problem.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then the slope starts, and the wheels begin to spin.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Steel wheels on steel rails barely grip. Most trains struggle above about four percent.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Your mountain is forty-eight. The train slides back down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Heavier trains? More weight just makes them harder to stop going down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So you stop relying on friction. Between the rails, you add a third one, with teeth.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Under the train, a gear wheel bites into those teeth, like a bike chain on a sprocket.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now the train can't slip. Every turn of the gear lifts it up the mountain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And going down, the gear holds it back, like a brake that can't fail.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The first mountain cog railway opened in 1869, on Mount Washington in the United States.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But on a slope this steep, a normal rack can jump. So for Mount Pilatus, Swiss engineers turned the teeth sideways.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Two gears grab them from both sides, so the train can't lift off the track.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It opened in 1889, and it's still the steepest rack railway in the world.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Congratulations! You just built a train that climbs a mountain. What should we build next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "trilho": 1,
+    "trem": 0,
+    "neve": 0.35
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "montanha",
+   "p": {
+    "foco": "vale",
+    "trilho": 1,
+    "trem": [
+     0,
+     0.3
+    ],
+    "neve": 0.35
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "trem": 0.38,
+    "patina": [
+     0,
+     0.6
+    ],
+    "neve": 0.35
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "trem": 0.38,
+    "patina": 0.8,
+    "neve": 0.35,
+    "rotulo": "NO GRIP",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "trem": [
+     0.38,
+     0.28
+    ],
+    "patina": 1,
+    "neve": 0.35,
+    "rotulo": "48% SLOPE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "trem": 0.3,
+    "patina": 0.5,
+    "neve": 0.35
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": 0.3,
+    "neve": 0.35,
+    "rotulo": "RACK RAIL",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": [
+     0.3,
+     0.42
+    ],
+    "neve": 0.35,
+    "marcas": [
+     {
+      "t": "Cog wheel",
+      "x": -7,
+      "y": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": [
+     0.42,
+     0.6
+    ],
+    "neve": 0.35
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": [
+     0.6,
+     0.55
+    ],
+    "neve": 0.35,
+    "rotulo": "BUILT-IN BRAKE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": 0.6,
+    "neve": 0.35,
+    "rotulo": "1869"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": [
+     0.6,
+     0.75
+    ],
+    "neve": 0.5
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "montanha",
+   "p": {
+    "foco": "trem",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": [
+     0.75,
+     0.85
+    ],
+    "neve": 0.5,
+    "rotulo": "TEETH ON BOTH SIDES",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": [
+     0.85,
+     1
+    ],
+    "neve": 0.6,
+    "rotulo": "PILATUS, 1889",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "trilho": 1,
+    "cremalheira": 1,
+    "trem": 1,
+    "neve": 0.6
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.4
+  },
+  {
+   "tipo": "certo",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 12,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}
