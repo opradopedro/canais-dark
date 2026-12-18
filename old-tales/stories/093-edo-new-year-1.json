@@ -1,0 +1,1181 @@
+{
+ "formato": "Day",
+ "tema": "calmo",
+ "paleta": "japao",
+ "piano": 0,
+ "origem": "autoral (Ōmisoka em Edo: dívidas pagas até o amanhecer, soba, 108 sinos, incêndios de inverno e os bombeiros de Edo). Fontes: Saikaku, Seken Munezan'yō (1692) https://en.wikipedia.org/wiki/Ihara_Saikaku ; https://en.wikipedia.org/wiki/%C5%8Cmisoka ; https://en.wikipedia.org/wiki/Firefighting_in_Japan ; https://en.wikipedia.org/wiki/Kura_(storehouse)",
+ "serie": "edo-new-year",
+ "serie_titulo": "New Year's Eve in Edo, 1830 | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "history",
+  "edo period",
+  "japan history",
+  "new years eve",
+  "omisoka",
+  "edo firefighters",
+  "samurai era",
+  "pov history",
+  "story time",
+  "a day in history"
+ ],
+ "codigo": "CL093",
+ "parte": 1,
+ "titulo": "It's New Year's Eve in Edo, and your shop has until dawn to pay 🏮 Edo Part 1 #history #shorts",
+ "capa": "PAY BY DAWN",
+ "description": "Edo, 1830, the last day of the year. In old Japan every debt had to be paid before the New Year dawned. Your master owes thirty gold coins, and he hands you a lantern and a book of everyone who owes the shop.\n\n> Part 2: {when_next}.\nWould you go knocking on doors tonight?\n\nBased on the real customs of New Year's Eve in Edo (old Tokyo). You are a fictional apprentice; the customs, the firefighters and the city are real.\n#history #japan #edoperiod #newyear #shorts",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a6a"
+  },
+  "jinbei": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "normal",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "roupa_cor": "#4a3a2a"
+  },
+  "okane": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#6a2a3a"
+  },
+  "gonzo": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#2a2a30",
+   "barba_estilo": "chinesa",
+   "barba": "#141010"
+  },
+  "ronin": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#3a3a3a"
+  },
+  "tatsu": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#1e2a4a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "It's New Year's Eve in Edo. If your master can't pay by dawn, you *lose everything*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "gonzo",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The shop, the beds, the rice. Gone, before the first sunrise of the year.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "It's 1830. You're nineteen, an apprentice in a lantern-paper shop in Nihonbashi.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Edo",
+     "valor": "about 1 million people",
+     "sub": "today's Tokyo",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "And today is the last day of the year. But not in December.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca-neve",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Japan follows the moon. New Year falls in late January or February.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca-neve",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Lunar calendar",
+     "valor": "New Year in Jan/Feb",
+     "sub": "used in Japan until 1873",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "You swept a year of soot from the ceilings, with bamboo brooms.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "You pounded rice into sticky mochi, until your arms burned.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-jardim",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "apontar",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "okane",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Pine and bamboo now stand at the door, to welcome the god of the new year.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Then a big man walks in, without bowing.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "gonzo",
+      "pose": "andar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Gonzo, the collector for the rice merchant. He drops a paper on the counter.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "gonzo",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "nome",
+     "titulo": "Gonzo",
+     "sub": "debt collector for a rice merchant",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Thirty gold ryo. Your master, Jinbei, owes it all, for rice bought on credit.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jinbei",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "The debt",
+     "valor": "30 gold ryo",
+     "sub": "years of wages for a worker",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "In Edo, you buy on credit, and pay on the last night of the year.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Before dawn, Gonzo says. Or the merchant takes the shop.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "gonzo",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Jinbei sits down slowly. He looks very old today.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jinbei",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The shop's money box holds eight ryo. Not even close.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "okane",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But half the street owes the shop, too. Lanterns, paper, umbrellas, on credit.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jinbei",
+      "pose": "apontar",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Jinbei opens a thick book. Every name, every debt, written in ink.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jinbei",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He puts it in your hands. With a paper lantern.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Collect what you can. Everyone will be hiding from someone tonight.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jinbei",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The sun goes down over Edo. Ten thousand lanterns start to move.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-alto",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "Tonight, the whole city is either running or chasing.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-noite",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "correr",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And you, for the first time, are *chasing*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-poco-noite",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "andar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Would you go knocking on doors tonight? Part two, {when_next}.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-mercado-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 8,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 21,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-edo-new-year",
+ "elenco_3d": {
+  "voce": {
+   "semente": 9301,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#3a4a6a"
+  },
+  "jinbei": {
+   "semente": 9302,
+   "corpo": "idoso",
+   "cabelo": "grisalho",
+   "roupa": "chines",
+   "camisa": "#4a3a2a"
+  },
+  "okane": {
+   "semente": 9303,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#6a2a3a"
+  },
+  "gonzo": {
+   "semente": 9304,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#2a2a30",
+   "acessorio": "barba"
+  },
+  "ronin": {
+   "semente": 9305,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#3a3a3a"
+  },
+  "tatsu": {
+   "semente": 9306,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#1e2a4a"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "gonzo",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Walking_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "aberto",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_B",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "medio",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Work",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Interact",
+      "rosto": "sorriso"
+     },
+     {
+      "id": "okane",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "gonzo",
+      "acao": "Walking_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "gonzo",
+      "acao": "Interact",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jinbei",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_B",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "gonzo",
+      "acao": "Idle_B",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jinbei",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "okane",
+      "acao": "Holding_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "jinbei",
+      "acao": "Interact",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "jinbei",
+      "acao": "Holding_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Holding_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "jinbei",
+      "acao": "Idle_B",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "alto",
+    "plano": "aberto",
+    "luz": "dourado"
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Running",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "poco",
+    "plano": "baixo",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Walking_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 22,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

@@ -1,0 +1,118 @@
+{
+ "mundo": "cl-edo-new-year",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "Edo period Japanese illustration inspired by ukiyo-e woodblock prints, Tokyo in 1830, wooden houses with tiled roofs, paper lanterns, indigo and vermilion accents, winter, dramatic moody light, realistic proportions, mature adult tone, not childish",
+ "ordem": 66,
+ "cenarios": {
+  "palacio_ceu-salao-noite": {
+   "lugar": "palacio_ceu/salao (noite)",
+   "prompt": "the large reception room of a rich rice merchant's house in Edo in 1830, tatami mats, sliding screens painted with gold, sacks of rice and boxes of coins, at night, blue moonlight and torches",
+   "seed": 105
+  },
+  "aldeia_china-casa-noite": {
+   "lugar": "aldeia_china/casa (noite)",
+   "prompt": "the inside of a small lantern-paper shop in Edo in 1830, stacks of washi paper, a low counter with an abacus and a thick account book, paper lanterns hanging, at night, blue moonlight and torches",
+   "seed": 112
+  },
+  "aldeia_china-mercado": {
+   "lugar": "aldeia_china/mercado (dia)",
+   "prompt": "a busy merchant street in Nihonbashi, Edo (old Tokyo) in 1830, shops with indigo noren curtains, pine kadomatsu decorations at the doors, people in kimono carrying bundles, in daylight",
+   "seed": 119
+  },
+  "aldeia_china-alto": {
+   "lugar": "aldeia_china/alto (dia)",
+   "prompt": "the tiled rooftops of Edo in 1830 seen from above, a tall wooden fire watchtower with a bell on top, smoke on the horizon, in daylight",
+   "seed": 126
+  },
+  "aldeia_china-praca-neve": {
+   "lugar": "aldeia_china/praca (neve)",
+   "prompt": "the wooden Nihonbashi bridge in Edo in 1830, crowds of people in winter kimono, boats on the river, Mount Fuji far away, in falling snow",
+   "seed": 133
+  },
+  "aldeia_china-casa": {
+   "lugar": "aldeia_china/casa (dia)",
+   "prompt": "the inside of a small lantern-paper shop in Edo in 1830, stacks of washi paper, a low counter with an abacus and a thick account book, paper lanterns hanging, in daylight",
+   "seed": 140
+  },
+  "aldeia_china-jardim": {
+   "lugar": "aldeia_china/jardim (dia)",
+   "prompt": "a small courtyard behind a shop in Edo in 1830, a thick white clay-walled kura storehouse with a heavy black door, in daylight",
+   "seed": 147
+  },
+  "aldeia_china-poco": {
+   "lugar": "aldeia_china/poco (dia)",
+   "prompt": "a narrow alley of nagaya wooden tenement row houses in Edo in 1830, a shared well, paper sliding doors, laundry poles, in daylight",
+   "seed": 154
+  },
+  "aldeia_china-mercado-noite": {
+   "lugar": "aldeia_china/mercado (noite)",
+   "prompt": "a busy merchant street in Nihonbashi, Edo (old Tokyo) in 1830, shops with indigo noren curtains, pine kadomatsu decorations at the doors, people in kimono carrying bundles, at night, blue moonlight and torches",
+   "seed": 161
+  },
+  "aldeia_china-poco-noite": {
+   "lugar": "aldeia_china/poco (noite)",
+   "prompt": "a narrow alley of nagaya wooden tenement row houses in Edo in 1830, a shared well, paper sliding doors, laundry poles, at night, blue moonlight and torches",
+   "seed": 168
+  },
+  "aldeia_china-praca-noite": {
+   "lugar": "aldeia_china/praca (noite)",
+   "prompt": "the wooden Nihonbashi bridge in Edo in 1830, crowds of people in winter kimono, boats on the river, Mount Fuji far away, at night, blue moonlight and torches",
+   "seed": 126
+  },
+  "aldeia_china-alto-noite": {
+   "lugar": "aldeia_china/alto (noite)",
+   "prompt": "the tiled rooftops of Edo in 1830 seen from above, a tall wooden fire watchtower with a bell on top, smoke on the horizon, at night, blue moonlight and torches",
+   "seed": 105
+  },
+  "aldeia_china-taverna-noite": {
+   "lugar": "aldeia_china/taverna (noite)",
+   "prompt": "a small night soba noodle stall on a street in Edo in 1830, a red paper lantern, steam rising, people slurping noodles from bowls, at night, blue moonlight and torches",
+   "seed": 112
+  },
+  "aldeia_china-templo-noite": {
+   "lugar": "aldeia_china/templo (noite)",
+   "prompt": "a Buddhist temple in Edo on New Year's Eve, a huge bronze bell in a wooden bell tower, a monk swinging a big log to strike it, at night, blue moonlight and torches",
+   "seed": 119
+  },
+  "aldeia_china-praca-tempestade": {
+   "lugar": "aldeia_china/praca (tempestade)",
+   "prompt": "the wooden Nihonbashi bridge in Edo in 1830, crowds of people in winter kimono, boats on the river, Mount Fuji far away, under a dark stormy sky",
+   "seed": 133
+  },
+  "aldeia_china-alto-tempestade": {
+   "lugar": "aldeia_china/alto (tempestade)",
+   "prompt": "the tiled rooftops of Edo in 1830 seen from above, a tall wooden fire watchtower with a bell on top, smoke on the horizon, under a dark stormy sky",
+   "seed": 140
+  },
+  "aldeia_china-mercado-tempestade": {
+   "lugar": "aldeia_china/mercado (tempestade)",
+   "prompt": "a busy merchant street in Nihonbashi, Edo (old Tokyo) in 1830, shops with indigo noren curtains, pine kadomatsu decorations at the doors, people in kimono carrying bundles, under a dark stormy sky",
+   "seed": 147
+  },
+  "aldeia_china-casa-tempestade": {
+   "lugar": "aldeia_china/casa (tempestade)",
+   "prompt": "the inside of a small lantern-paper shop in Edo in 1830, stacks of washi paper, a low counter with an abacus and a thick account book, paper lanterns hanging, under a dark stormy sky",
+   "seed": 154
+  },
+  "aldeia_china-jardim-tempestade": {
+   "lugar": "aldeia_china/jardim (tempestade)",
+   "prompt": "a small courtyard behind a shop in Edo in 1830, a thick white clay-walled kura storehouse with a heavy black door, under a dark stormy sky",
+   "seed": 126
+  },
+  "aldeia_china-praca": {
+   "lugar": "aldeia_china/praca (dia)",
+   "prompt": "the wooden Nihonbashi bridge in Edo in 1830, crowds of people in winter kimono, boats on the river, Mount Fuji far away, in daylight",
+   "seed": 133
+  },
+  "templo_oriental-templo": {
+   "lugar": "templo_oriental/templo (dia)",
+   "prompt": "a Shinto shrine in Edo on New Year's Day, people bowing and clapping, a big rope with a bell, offering box, in daylight",
+   "seed": 140
+  },
+  "templo_oriental-torii": {
+   "lugar": "templo_oriental/torii (dia)",
+   "prompt": "a red torii gate of a shrine in Edo on New Year's morning, people passing under it, pine trees, a clear winter sky, in daylight",
+   "seed": 147
+  }
+ }
+}
