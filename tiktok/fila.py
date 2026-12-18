@@ -44,11 +44,48 @@ DADOS = "https://opradopedro.github.io/canais-dark/dados.json"
 RAIZ = os.path.dirname(AQUI)
 
 
+_DADOS_CACHE = {}
+
+
+def _dados():
+    """dados.json do painel (baixado 1 vez por execucao). Levanta excecao se falhar."""
+    if "d" not in _DADOS_CACHE:
+        _DADOS_CACHE["d"] = json.load(urllib.request.urlopen(DADOS, timeout=60))
+    return _DADOS_CACHE["d"]
+
+
+def agendados_vencidos(cid, dias=3):
+    """18/12: o feed do YouTube demora a listar o Short que acabou de sair do agendamento. Em 18/12 o SV064
+    entrou no ar 00:00Z e nao estava no feed na rodada das 00:10Z: ficou 17 h fora do TikTok (e-mail do vigia).
+    Aqui entram os videos que o painel mostra como AGENDADOS com hora de publicacao ja passada (ultimos <dias>).
+    Continuam passando pela conferencia do oEmbed (so responde para video publico) antes de postar."""
+    agora = dt.datetime.now(dt.timezone.utc)
+    out = []
+    try:
+        dados = _dados()
+    except Exception:
+        return out
+    for c in dados.get("canais", []):
+        if c.get("id") != cid:
+            continue
+        for i in c.get("itens", []):
+            m = re.search(r"(?:youtu\.be/|shorts/|v=)([\w-]{11})", i.get("youtube") or "")
+            if not m or not i.get("publica_em"):
+                continue
+            try:
+                quando = dt.datetime.fromisoformat(i["publica_em"].replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if agora - dt.timedelta(days=dias) <= quando <= agora:
+                out.append({"id": m.group(1), "titulo": i.get("titulo") or "", "publicado": quando})
+    return out
+
+
 def visuais(cid):
     """youtubeId -> "visual" do roteiro (dados.json do painel liga o video ao arquivo do roteiro)."""
     out = {}
     try:
-        dados = json.load(urllib.request.urlopen(DADOS, timeout=60))
+        dados = _dados()
     except Exception as e:
         print("dados.json falhou (%s): canal com filtro de visual fica de fora nesta rodada" % e, file=sys.stderr)
         return out
@@ -175,7 +212,11 @@ def fila():
             continue  # conta ainda nao ligada na vidIQ
         vis = visuais(cid) if cfg.get("so_visual") else None
         n = 0
-        for v in publicos(cfg["yt"]):
+        lista = publicos(cfg["yt"])
+        no_feed = {v["id"] for v in lista}
+        lista = sorted(lista + [v for v in agendados_vencidos(cid) if v["id"] not in no_feed],
+                       key=lambda v: v["publicado"])
+        for v in lista:
             if v["publicado"] < INICIO or v["id"] in feitos or v["id"] in ign:
                 continue
             if vis is not None and vis.get(v["id"]) != cfg["so_visual"]:
