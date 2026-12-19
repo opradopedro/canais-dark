@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-19T17:17:17Z",
+ "gerado": "2026-12-19T21:13:13Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -702,7 +702,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7720383736612785428",
      "quando": "2026-12-17T21:13:58+00:00",
-     "views": 578,
+     "views": 580,
      "likes": 19,
      "comentarios": 0,
      "compart": 0
@@ -712,7 +712,7 @@
      "codigo": "CL079",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7720693402588744968",
      "quando": "2026-12-18T17:15:29+00:00",
-     "views": 107,
+     "views": 110,
      "likes": 0,
      "comentarios": 0,
      "compart": 0
@@ -722,7 +722,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7721064465541696769",
      "quando": "2026-12-19T17:15:04+00:00",
-     "views": 0,
+     "views": 79,
      "likes": 0,
      "comentarios": 0,
      "compart": 0
@@ -733,7 +733,7 @@
     "curtidas": 292,
     "videos": 35
    },
-   "views": 9885
+   "views": 9969
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -1204,7 +1204,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7716348165112237330",
      "quando": "2026-12-07T00:13:43+00:00",
-     "views": 465,
+     "views": 467,
      "likes": 22,
      "comentarios": 0,
      "compart": 1
@@ -1273,11 +1273,7 @@
      "youtube": "CJxkz912mUQ",
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7717817107232115989",
-     "quando": "2026-12-10T23:12:56+00:00",
-     "views": 355,
-     "likes": 9,
-     "comentarios": 0,
-     "compart": 0
+     "quando": "2026-12-10T23:12:56+00:00"
     },
     {
      "youtube": "sQnA31Znhd0",
@@ -1354,7 +1350,7 @@
      "codigo": "YB095",
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7720785938032495890",
      "quando": "2026-12-18T23:14:58+00:00",
-     "views": 119,
+     "views": 136,
      "likes": 3,
      "comentarios": 0,
      "compart": 0
@@ -1365,7 +1361,7 @@
     "curtidas": 403,
     "videos": 62
    },
-   "views": 12846
+   "views": 12510
   },
   "sv": {
    "handle": "siganllost.tales",
