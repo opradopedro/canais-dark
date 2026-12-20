@@ -37,6 +37,9 @@ def proximo_horario(ocupados):
     return dia.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+VISUAIS_NOVOS = ("3d", "cartoon", "ilustrado")
+
+
 def serie_de(f):
     h = carregar(f)
     return h.get("serie", h["codigo"]), h.get("parte", 1)
@@ -76,8 +79,9 @@ def produzir(historia, a, base):
     print("legenda alinhada:", sincronia.ajustar(base + "_trilha.m4a", base + "_tempos.json", "es"), flush=True)
     run(sys.executable, f"{AQUI}/render.py", historia, base + "_tempos.json", base + "_video.mp4")
     run(sys.executable, f"{AQUI}/capa.py", historia, base + "_tempos.json", base + "_capa.jpg")
-    if os.environ.get("CARTOON_PREP"):
+    if os.environ.get("CARTOON_PREP") and os.path.exists(base + "_roteiro.json"):
         return  # motor cartoon em fatias: o MP4 e montado depois (motor-en/cartoon_montar.py)
+    # estilo antigo (reserva): o render.py ja desenhou o video inteiro aqui; segue o caminho normal e sobe daqui
     run("ffmpeg", "-v", "error", "-y", "-i", base + "_video.mp4", "-i", base + "_trilha.m4a", "-c:v", "libx264",
         "-crf", "26", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", "-shortest", base + ".mp4")
     os.remove(base + "_video.mp4")  # a voz limpa fica para a conferencia da legenda (revisar) e sai depois
@@ -130,6 +134,12 @@ def main():
         pend = [fs for fs in series.values() if any(carregar(f)["codigo"] not in ja for f in fs)]
         # REGRA do Pedro (31/10): serie pela metade termina primeiro; logo depois, ideia do Pedro ("prioridade": "pedro")
         pend = ordenar_series(pend, ja, carregar)
+        # REGRA do Pedro (11/11): roteiro do estilo antigo (sem "visual" 3d/cartoon/ilustrado) e RESERVA: so entra
+        # quando nao ha serie nova, mesmo que seja parte 2 de serie antiga (20/12: o HM022 sumiu do canal, virou
+        # "serie pela metade", passou na frente do HM081 e travou o Hora Muerta 5 execucoes seguidas)
+        novos = [fs for fs in pend if any(carregar(f).get("visual") in VISUAIS_NOVOS for f in fs)]
+        if novos:
+            pend = novos + [fs for fs in pend if fs not in novos]
         # serie pela metade (parte 1 subiu, a 2 travou numa execucao anterior) termina hoje mesmo com a fila cheia:
         # a parte 1 promete a 2 para "manana"
         meio = bool(pend) and any(carregar(f)["codigo"] in ja for f in pend[0])
@@ -187,7 +197,7 @@ def main():
         if a.subir:
             up["publicar_em"] = slots[k]
         json.dump(up, open(base + "_upload.json", "w"), ensure_ascii=False, indent=1)
-        if os.environ.get("CARTOON_PREP"):
+        if os.environ.get("CARTOON_PREP") and os.path.exists(base + "_roteiro.json"):
             print(f"PREPARADO {cod}: voz, legenda e capa prontas; o video sai nas fatias do motor cartoon", flush=True)
             continue
         print("video:", base + ".mp4", flush=True)
