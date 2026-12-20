@@ -2454,10 +2454,10 @@
 "tt": {
 "comentarios": 2,
 "compart": 1,
-"curtidas": 292,
+"curtidas": null,
 "posts": 36,
-"seguidores": 8,
-"views": 10085
+"seguidores": null,
+"views": 10102
 },
 "yt": {
 "comentarios": 1,
@@ -2474,7 +2474,7 @@
 "curtidas": 193,
 "posts": 38,
 "seguidores": 26,
-"views": 3466
+"views": 3469
 },
 "yt": {
 "comentarios": 10,
@@ -2508,7 +2508,7 @@
 "curtidas": 407,
 "posts": 63,
 "seguidores": 9,
-"views": 13037
+"views": 13038
 },
 "yt": {
 "comentarios": 30,
