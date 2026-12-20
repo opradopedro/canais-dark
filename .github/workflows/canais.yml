@@ -253,6 +253,8 @@ jobs:
           for u in "$D"/*_upload.json; do
             [ -f "$u" ] || continue
             b="${u%_upload.json}"
+            # sem _roteiro.json = estilo antigo, ja desenhado e enviado pelo produce.py (nao vai para as fatias)
+            [ -f "$b"_roteiro.json ] || { echo "$(basename "$b"): estilo antigo, ja subiu pelo produce.py"; continue; }
             cp "$u" "$b"_roteiro.json "$b"_tempos.json "$b"_trilha.m4a /tmp/cartoon-prod/
             [ -f "$b"_capa.jpg ] && cp "$b"_capa.jpg /tmp/cartoon-prod/
           done
