@@ -1,0 +1,60 @@
+{
+ "titulo": "3 relatos de terror para escuchar en la oscuridad",
+ "descricao": "1. El imitador\n2. El año viejo\n3. La cámara del timbre",
+ "capa_texto": "3 RELATOS DE TERROR",
+ "series": [
+  "imitador",
+  "ano-viejo",
+  "camara-timbre"
+ ],
+ "partes": [
+  {
+   "codigo": "HM073",
+   "roteiro": "hora-muerta/stories/073-imitador-1.json",
+   "youtube": "tHyUdlUt_sw",
+   "estado": "publicado",
+   "rotulo": "El imitador"
+  },
+  {
+   "codigo": "HM074",
+   "roteiro": "hora-muerta/stories/074-imitador-2.json",
+   "youtube": "6Zxk8SxRK5w",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM075",
+   "roteiro": "hora-muerta/stories/075-ano-viejo-1.json",
+   "youtube": "0bHRNK1_3Ek",
+   "estado": "publicado",
+   "rotulo": "El año viejo"
+  },
+  {
+   "codigo": "HM076",
+   "roteiro": "hora-muerta/stories/076-ano-viejo-2.json",
+   "youtube": "_utR5VA0-ik",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM077",
+   "roteiro": "hora-muerta/stories/077-camara-timbre-1.json",
+   "youtube": "jNYQmfkY3io",
+   "estado": "publicado",
+   "rotulo": "La cámara del timbre"
+  },
+  {
+   "codigo": "HM078",
+   "roteiro": "hora-muerta/stories/078-camara-timbre-2.json",
+   "youtube": "O4A5pZJokiM",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-21T07:50:16Z",
+ "feito": {
+  "youtube": "SC5z6JG6y6I",
+  "quando": "2026-12-21T07:50:17Z",
+  "obs": "ja estava no canal; nao montado de novo"
+ }
+}
