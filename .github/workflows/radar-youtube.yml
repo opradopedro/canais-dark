@@ -75,7 +75,10 @@ jobs:
           SEGUIDAS=1
           for RUN in $(gh api "repos/$R/actions/workflows/radar-youtube.yml/runs?status=completed&per_page=3" --jq '.workflow_runs[].id'); do
             [ "$RUN" = "${{ github.run_id }}" ] && continue
-            F=$(gh api "repos/$R/actions/runs/$RUN/jobs" --jq '[.jobs[].steps[]? | select(.name=="Postar no YouTube" and .conclusion=="failure")] | length' 2>/dev/null || echo 0)
+            # 22/12: com continue-on-error a API mostra "Postar no YouTube" como success mesmo quando falha;
+            # por isso a contagem nunca passava de 1 (Radar ficou 3 dias parado sem e-mail). Este passo "Avisar"
+            # so roda quando o envio falhou: se ele nao foi pulado naquela rodada, ela falhou.
+            F=$(gh api "repos/$R/actions/runs/$RUN/jobs" --jq '[.jobs[].steps[]? | select(.name=="Avisar se falhou 3 rodadas seguidas" and .conclusion!="skipped")] | length' 2>/dev/null || echo 0)
             [ "${F:-0}" -gt 0 ] || break
             SEGUIDAS=$((SEGUIDAS + 1))
           done
