@@ -1,0 +1,78 @@
+{
+ "mundo": "hm-wendigo",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 65,
+ "cenarios": {
+  "floresta-entre_arvores": {
+   "lugar": "floresta/entre_arvores (noite)",
+   "prompt": "dense tall pine trunks covered in snow, dark gaps between them, a very tall thin shape far away in the mist, at night, dark blue moonlight, deep shadows",
+   "seed": 140
+  },
+  "floresta-fundo": {
+   "lugar": "floresta/fundo (noite)",
+   "prompt": "deep inside a frozen pine forest in northern Minnesota, deep snow, mist between the trunks, at night, dark blue moonlight, deep shadows",
+   "seed": 147
+  },
+  "floresta-clareira-dia": {
+   "lugar": "floresta/clareira (dia)",
+   "prompt": "a logging camp in a snowy clearing of a pine forest in northern Minnesota, old trailers, a pickup truck, stacked logs, in pale overcast daylight",
+   "seed": 154
+  },
+  "floresta-toco-dia": {
+   "lugar": "floresta/toco (dia)",
+   "prompt": "a big pile of cut pine logs and a chainsaw in the snow at a logging camp in Minnesota, in pale overcast daylight",
+   "seed": 161
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "the inside of an old trailer used as a mess hall at a logging camp, a small table, a wood stove, a coffee pot, frosted windows, in pale overcast daylight",
+   "seed": 168
+  },
+  "floresta-clareira": {
+   "lugar": "floresta/clareira (noite)",
+   "prompt": "a logging camp in a snowy clearing of a pine forest in northern Minnesota, old trailers, a pickup truck, stacked logs, at night, dark blue moonlight, deep shadows",
+   "seed": 175
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a frosted trailer window at a logging camp, snowy pine forest outside, at night, dark blue moonlight, deep shadows",
+   "seed": 182
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a cramped trailer bedroom with metal bunk beds and wool blankets at a logging camp, at night, dark blue moonlight, deep shadows",
+   "seed": 189
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the metal door of a trailer at a logging camp, snow piled against it, a pair of empty work boots on the step, at night, dark blue moonlight, deep shadows",
+   "seed": 196
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "the metal door of a trailer at a logging camp, snow piled against it, a pair of empty work boots on the step, in pale overcast daylight",
+   "seed": 203
+  },
+  "floresta-trilha-dia": {
+   "lugar": "floresta/trilha (dia)",
+   "prompt": "a narrow snowy trail between tall pines in northern Minnesota, boot prints in the snow, in pale overcast daylight",
+   "seed": 210
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "the inside of an old trailer used as a mess hall at a logging camp, a small table, a wood stove, a coffee pot, frosted windows, at night, dark blue moonlight, deep shadows",
+   "seed": 217
+  },
+  "estrada-meio-dia": {
+   "lugar": "estrada/meio (dia)",
+   "prompt": "a snowy dirt road through a pine forest in northern Minnesota, a logging truck coming at dawn, in pale overcast daylight",
+   "seed": 175
+  },
+  "estrada-ponto-dia": {
+   "lugar": "estrada/ponto (dia)",
+   "prompt": "a lonely gas station diner on a snowy highway in Minnesota, neon sign, a truck parked, in pale overcast daylight",
+   "seed": 182
+  }
+ }
+}
