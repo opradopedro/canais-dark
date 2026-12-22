@@ -1,0 +1,53 @@
+{
+ "mundo": "hm-gasolinera-404",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 66,
+ "cenarios": {
+  "estrada-ponto": {
+   "lugar": "estrada/ponto (noite)",
+   "prompt": "a small gas station on federal highway 45 in Zacatecas, Mexico at night, white fluorescent light over the pumps, desert around, at night, dark blue moonlight, deep shadows",
+   "seed": 141
+  },
+  "estrada-meio": {
+   "lugar": "estrada/meio (noite)",
+   "prompt": "an empty two-lane highway through the desert of Zacatecas, Mexico, a black car with no license plates, at night, dark blue moonlight, deep shadows",
+   "seed": 148
+  },
+  "casa_interior-cozinha": {
+   "lugar": "casa_interior/cozinha (noite)",
+   "prompt": "the small convenience store of a Mexican gas station, a counter with a cash register, snacks, a coffee machine, at night, dark blue moonlight, deep shadows",
+   "seed": 155
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "the back office of a Mexican gas station, old security monitors, an old notebook on the desk, a calendar, in pale overcast daylight",
+   "seed": 162
+  },
+  "estrada-curva": {
+   "lugar": "estrada/curva (noite)",
+   "prompt": "a highway curve in the desert of Zacatecas, Mexico, two red tail lights disappearing, at night, dark blue moonlight, deep shadows",
+   "seed": 148
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "the back office of a Mexican gas station, old security monitors, an old notebook on the desk, a calendar, at night, dark blue moonlight, deep shadows",
+   "seed": 162
+  },
+  "casa_interior-cozinha-dia": {
+   "lugar": "casa_interior/cozinha (dia)",
+   "prompt": "the small convenience store of a Mexican gas station, a counter with a cash register, snacks, a coffee machine, in pale overcast daylight",
+   "seed": 176
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "the glass front of a Mexican gas station store at night, the pumps outside under white light, at night, dark blue moonlight, deep shadows",
+   "seed": 183
+  },
+  "estrada-acostamento": {
+   "lugar": "estrada/acostamento (noite)",
+   "prompt": "the gravel shoulder of a desert highway in Zacatecas, Mexico, cactus and a road sign, at night, dark blue moonlight, deep shadows",
+   "seed": 190
+  }
+ }
+}
