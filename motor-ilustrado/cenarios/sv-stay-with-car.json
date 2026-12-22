@@ -1,0 +1,58 @@
+{
+ "mundo": "sv-stay-with-car",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 60,
+ "cenarios": {
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the driver side window of a car in a blizzard seen from inside, ice crystals, a bare hand knocking on the glass, at night, dark blue moonlight, deep shadows",
+   "seed": 115
+  },
+  "estrada-meio": {
+   "lugar": "estrada/meio (noite)",
+   "prompt": "Interstate 80 in Wyoming during a blizzard, a long line of cars and semi trucks stuck and half buried in snow, at night, dark blue moonlight, deep shadows",
+   "seed": 122
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "the inside of a small car stuck in a blizzard, frosted windows, a phone on the dashboard, a blanket, a candle in a tin can, at night, dark blue moonlight, deep shadows",
+   "seed": 129
+  },
+  "estrada-acostamento": {
+   "lugar": "estrada/acostamento (noite)",
+   "prompt": "the snowy shoulder of Interstate 80 in Wyoming, a buried car, a reflector post, blowing snow, at night, dark blue moonlight, deep shadows",
+   "seed": 136
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a car windshield covered in snow from inside, a dark shape of a man pressed against the glass, at night, dark blue moonlight, deep shadows",
+   "seed": 143
+  },
+  "estrada-curva": {
+   "lugar": "estrada/curva (noite)",
+   "prompt": "a line of snowed-in cars on a curve of a Wyoming interstate, faint headlights in the whiteout, at night, dark blue moonlight, deep shadows",
+   "seed": 150
+  },
+  "estrada-vindo-dia": {
+   "lugar": "estrada/vindo (dia)",
+   "prompt": "a frozen interstate highway in Wyoming at dawn, a yellow snowplow with flashing lights coming toward the viewer, in pale overcast daylight",
+   "seed": 150
+  },
+  "estrada-ponto-dia": {
+   "lugar": "estrada/ponto (dia)",
+   "prompt": "a highway rest area in Wyoming under deep snow, a police car with lights, an ambulance, in pale overcast daylight",
+   "seed": 157
+  },
+  "estrada-acostamento-dia": {
+   "lugar": "estrada/acostamento (dia)",
+   "prompt": "the snowy shoulder of Interstate 80 in Wyoming, a buried car, a reflector post, blowing snow, in pale overcast daylight",
+   "seed": 164
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a cheap roadside motel room in Wyoming, a bed, a heater, snow outside the window, at night, dark blue moonlight, deep shadows",
+   "seed": 171
+  }
+ }
+}
