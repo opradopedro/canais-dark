@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T17:17:19Z",
+ "gerado": "2026-12-22T21:17:07Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -240,7 +240,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7716348259094121729",
      "quando": "2026-12-07T00:13:43+00:00",
-     "views": 45,
+     "views": 46,
      "likes": 3,
      "comentarios": 0,
      "compart": 0
@@ -390,18 +390,18 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7722177584364244245",
      "quando": "2026-12-22T17:14:34+00:00",
-     "views": 0,
-     "likes": 0,
+     "views": 83,
+     "likes": 5,
      "comentarios": 0,
      "compart": 0
     }
    ],
    "perfil": {
-    "seguidores": 27,
-    "curtidas": 202,
+    "seguidores": 28,
+    "curtidas": 207,
     "videos": 40
    },
-   "views": 3628
+   "views": 3712
   },
   "cl": {
    "handle": "oldtales.retold",
@@ -762,7 +762,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7721435658685828372",
      "quando": "2026-12-20T17:15:12+00:00",
-     "views": 458,
+     "views": 459,
      "likes": 13,
      "comentarios": 0,
      "compart": 0
@@ -772,8 +772,18 @@
      "codigo": "CL082",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7721806702772964628",
      "quando": "2026-12-21T17:15:28+00:00",
-     "views": 301,
+     "views": 334,
      "likes": 6,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "5bKb-X-aQdE",
+     "codigo": "CL083",
+     "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7722239237378034965",
+     "quando": "2026-12-22T21:13:54+00:00",
+     "views": 0,
+     "likes": 0,
      "comentarios": 0,
      "compart": 0
     }
@@ -781,9 +791,9 @@
    "perfil": {
     "seguidores": 8,
     "curtidas": 311,
-    "videos": 37
+    "videos": 38
    },
-   "views": 10809
+   "views": 10843
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -1103,7 +1113,11 @@
      "youtube": "EZkbQEoxhuc",
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7713704463881538823",
-     "quando": "2026-11-29T21:13:27+00:00"
+     "quando": "2026-11-29T21:13:27+00:00",
+     "views": 136,
+     "likes": 5,
+     "comentarios": 0,
+     "compart": 0
     },
     {
      "youtube": "tyIFEf2rGZ4",
@@ -1420,7 +1434,7 @@
      "codigo": "YB097",
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7721528023366782209",
      "quando": "2026-12-20T23:14:00+00:00",
-     "views": 172,
+     "views": 175,
      "likes": 3,
      "comentarios": 0,
      "compart": 0
@@ -1430,7 +1444,7 @@
      "codigo": "YB098",
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7721899301076552980",
      "quando": "2026-12-21T23:14:05+00:00",
-     "views": 270,
+     "views": 298,
      "likes": 5,
      "comentarios": 0,
      "compart": 0
@@ -1441,7 +1455,7 @@
     "curtidas": 415,
     "videos": 65
    },
-   "views": 13374
+   "views": 13541
   },
   "sv": {
    "handle": "siganllost.tales",
