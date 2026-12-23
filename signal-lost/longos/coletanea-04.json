@@ -1,0 +1,74 @@
+{
+ "titulo": "3 true scary stories to listen to in the dark",
+ "descricao": "1. The Ice Road Rules\n2. The Yule Cat\n3. The Third Namahage",
+ "capa_texto": "3 TRUE SCARY STORIES",
+ "series": [
+  "ice-road",
+  "yule-cat",
+  "namahage"
+ ],
+ "partes": [
+  {
+   "codigo": "SV062",
+   "roteiro": "signal-lost/stories/062-ice-road-1.json",
+   "youtube": "5ZQexe4ecyM",
+   "estado": "publicado",
+   "rotulo": "The Ice Road Rules"
+  },
+  {
+   "codigo": "SV063",
+   "roteiro": "signal-lost/stories/063-ice-road-2.json",
+   "youtube": "GD5xPXLLVn0",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV064",
+   "roteiro": "signal-lost/stories/064-yule-cat-1.json",
+   "youtube": "yDkFy0uWygM",
+   "estado": "publicado",
+   "rotulo": "The Yule Cat"
+  },
+  {
+   "codigo": "SV065",
+   "roteiro": "signal-lost/stories/065-yule-cat-2.json",
+   "youtube": "CQ6hIqwYNig",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV066",
+   "roteiro": "signal-lost/stories/066-yule-cat-3.json",
+   "youtube": "MUD5rTGz89w",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV067",
+   "roteiro": "signal-lost/stories/067-namahage-1.json",
+   "youtube": "umMywZ6UlD8",
+   "estado": "publicado",
+   "rotulo": "The Third Namahage"
+  },
+  {
+   "codigo": "SV068",
+   "roteiro": "signal-lost/stories/068-namahage-2.json",
+   "youtube": "DijRpqr-uyM",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV069",
+   "roteiro": "signal-lost/stories/069-namahage-3.json",
+   "youtube": "7du_q4awe1A",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-23T07:49:01Z",
+ "feito": {
+  "youtube": "42hBUEUqpmc",
+  "quando": "2026-12-23T07:49:03Z",
+  "obs": "ja estava no canal; nao montado de novo"
+ }
+}
