@@ -1,0 +1,63 @@
+{
+ "mundo": "sv-unit-zero",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 62,
+ "cenarios": {
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "the inside of a dusty storage unit full of old covered furniture, boxes and a standing mirror, a bare bulb, at night, dark blue moonlight, deep shadows",
+   "seed": 132
+  },
+  "estrada-meio": {
+   "lugar": "estrada/meio (noite)",
+   "prompt": "a long empty aisle between rows of orange roll-up storage unit doors, buzzing fluorescent lights, puddles on the concrete, at night, dark blue moonlight, deep shadows",
+   "seed": 139
+  },
+  "estrada-ponto": {
+   "lugar": "estrada/ponto (noite)",
+   "prompt": "the entrance of a 24-hour self-storage facility in Dayton, Ohio, a metal gate with a keypad, a small lit office, orange roll-up doors in rows, at night, dark blue moonlight, deep shadows",
+   "seed": 146
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a small cramped night office of a self-storage facility, a desk, a coffee maker, a laminated rules card taped to the wall, a wall of security monitors, at night, dark blue moonlight, deep shadows",
+   "seed": 153
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "a small cramped night office of a self-storage facility, a desk, a coffee maker, a laminated rules card taped to the wall, a wall of security monitors, in pale overcast daylight",
+   "seed": 160
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a wall of grainy black and white security camera monitors showing storage aisles, one screen showing a door marked 0, at night, dark blue moonlight, deep shadows",
+   "seed": 167
+  },
+  "estrada-curva": {
+   "lugar": "estrada/curva (noite)",
+   "prompt": "the far end of a self-storage aisle, a single old grey roll-up door with the number 0 painted on it, no lock, the light above it flickering, at night, dark blue moonlight, deep shadows",
+   "seed": 174
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the glass door of a self-storage office at night, a deadbolt, the dark aisles reflected in the glass, at night, dark blue moonlight, deep shadows",
+   "seed": 181
+  },
+  "estrada-acostamento": {
+   "lugar": "estrada/acostamento (noite)",
+   "prompt": "the parking lot of a self-storage facility in Ohio, one old car parked under a lamp post, empty road beyond, at night, dark blue moonlight, deep shadows",
+   "seed": 153
+  },
+  "estrada-acostamento-dia": {
+   "lugar": "estrada/acostamento (dia)",
+   "prompt": "the parking lot of a self-storage facility in Ohio, one old car parked under a lamp post, empty road beyond, in pale overcast daylight",
+   "seed": 188
+  },
+  "estrada-ponto-dia": {
+   "lugar": "estrada/ponto (dia)",
+   "prompt": "the entrance of a 24-hour self-storage facility in Dayton, Ohio, a metal gate with a keypad, a small lit office, orange roll-up doors in rows, in pale overcast daylight",
+   "seed": 195
+  }
+ }
+}
