@@ -1,0 +1,867 @@
+{
+ "formato": "Myth",
+ "tema": "mito",
+ "paleta": "china",
+ "piano": 0,
+ "origem": "autoral (lenda chinesa de Gan Jiang e Mo Ye e a vingança de Chi). Fontes: Wu Yue Chunqiu (séc. I) e Soushen Ji de Gan Bao (séc. IV) https://en.wikipedia.org/wiki/Gan_Jiang_and_Mo_Ye ; Lu Xun, Forging the Swords (1926) https://en.wikipedia.org/wiki/Old_Tales_Retold ; https://en.wikipedia.org/wiki/Moganshan",
+ "serie": "ganjiang-moye",
+ "serie_titulo": "The Swordsmith's Revenge | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "mythology",
+  "chinese mythology",
+  "chinese legend",
+  "gan jiang",
+  "mo ye",
+  "swordsmith",
+  "revenge story",
+  "ancient china",
+  "kingdom of chu",
+  "story time",
+  "lu xun"
+ ],
+ "codigo": "CL098E",
+ "parte": 6,
+ "titulo": "The Swordsmith's Revenge (epilogo do longo)",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "ganjiang": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#4a3a2a",
+   "barba_estilo": "chinesa",
+   "barba": "#141010"
+  },
+  "moye": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#6a2a3a"
+  },
+  "chi": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#2a4a5a"
+  },
+  "rei": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#6a1a1a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "estranho": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#151515"
+  },
+  "soldado": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#7a1c24",
+   "faixa": "#1a1a1a",
+   "elmo": "#3a3a40"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "So how much of this legend is real?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "moye",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Gan Jiang and Mo Ye first show up in old Chinese books about the wars of Wu and Yue.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Wu Yue Chunqiu",
+     "valor": "1st century",
+     "sub": "'Annals of Wu and Yue'",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Chi's revenge, the cauldron and the three heads come from Gan Bao, in the fourth century.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Gan Bao",
+     "valor": "4th century",
+     "sub": "collector of strange tales, the Soushen Ji",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Nobody can prove the smiths or the boy ever lived. But the swords of that world were real.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-taverna-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "ganjiang",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The southern kingdoms of Chu, Wu and Yue were famous across China for their blades.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "In 1965, archaeologists opened a Chu tomb in Hubei and found a bronze sword in a lacquered sheath.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Sword of Goujian",
+     "valor": "found in 1965",
+     "sub": "Hubei, China, about 2,500 years old",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "It belonged to Goujian, a king of Yue. After two and a half thousand years, it was still sharp.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "rei",
+      "pose": "apontar",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Today it sits in the Hubei Provincial Museum, barely tarnished, behind thick glass.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-escada",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "Those blades were bronze. Iron swords took over later, under the Han dynasty.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-taverna-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "ganjiang",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The couple's names never faded. In Chinese, 'Gan Jiang Mo Ye' still means a peerless pair of swords.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-jardim",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "ganjiang",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "moye",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Moganshan, the mountain named after them, is a resort near Hangzhou.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-beira",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Moganshan",
+     "valor": "Zhejiang",
+     "sub": "the Sword Pool, where legend says they forged",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "And in 1926, the writer Lu Xun retold the legend as a dark, almost absurd story.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "He gave the stranger a name, and made the three heads fight inside the cauldron.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "It was published in his collection of retold legends. Its English title?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Lu Xun",
+     "valor": "1936",
+     "sub": "'Old Tales Retold'",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Old Tales Retold. Yes, the same name as this channel.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-praca",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "chi",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Two thousand years later, readers in China still argue about that stranger.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-fundo-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Was he a loyal hero, a madman, or a ghost of revenge itself?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So, if you were Chi, would you have taken the stranger's offer?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-jardim-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "chi",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 6,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-ganjiang-moye",
+ "elenco_3d": {
+  "ganjiang": {
+   "semente": 9801,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#4a3a2a",
+   "acessorio": "barba"
+  },
+  "moye": {
+   "semente": 9802,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#6a2a3a"
+  },
+  "chi": {
+   "semente": 9803,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#2a4a5a"
+  },
+  "rei": {
+   "semente": 9804,
+   "corpo": "idoso",
+   "cabelo": "longo",
+   "roupa": "rei",
+   "camisa": "#6a1a1a",
+   "acessorio": "barba"
+  },
+  "estranho": {
+   "semente": 9805,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#151515"
+  },
+  "soldado": {
+   "semente": 9806,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_china"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "moye",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "noite"
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "taverna",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "ganjiang",
+      "acao": "Work",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "aberto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Melee_2H_Idle",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "rei",
+      "acao": "Holding_A",
+      "rosto": "sorriso",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "escada",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "taverna",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "ganjiang",
+      "acao": "Melee_2H_Attack_Chop",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "ganjiang",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     },
+     {
+      "id": "moye",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "beira",
+    "plano": "aberto",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_B",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "close",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "praca",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "chi",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "fundo",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_B",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "chi",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

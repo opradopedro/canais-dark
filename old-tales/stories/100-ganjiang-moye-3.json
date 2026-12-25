@@ -493,7 +493,7 @@
    }
   },
   {
-   "texto": "For weeks he lives in the mountains, eating roots, sleeping in caves.",
+   "texto": "For weeks he lives in the mountains, eating roots, sleeping in caves, jumping at every sound.",
    "pausa": 0.5,
    "cena": {
     "fundo": "caverna_reino-entrada-noite",
@@ -522,7 +522,7 @@
    }
   },
   {
-   "texto": "How can one boy reach a king behind ten thousand guards?",
+   "texto": "How can one boy, alone, reach a king hiding behind ten thousand guards?",
    "pausa": 0.5,
    "cena": {
     "fundo": "palacio_ceu-colunas",

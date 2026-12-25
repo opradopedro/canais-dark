@@ -1,0 +1,23 @@
+{
+ "_obs": "Video longo de Gan Jiang e Mo Ye (formato do Pedro 15/11: 1 serie por longo). As partes CL098-CL102 entram sozinhas quando a parte 5 for publicada.",
+ "titulo": "Gan Jiang and Mo Ye: The Swordsmith's Revenge, the Darkest Legend of Ancient China | Full Story",
+ "descricao": "A king of Chu orders the perfect sword and plans to kill the man who forges it. Gan Jiang hides one blade, his son Chi grows up to find it, and a nameless stranger offers revenge at a terrible price: the boy's own head.\n\nAll 5 parts in one video, plus what is true: the old Chinese sources (Wu Yue Chunqiu, Gan Bao's Soushen Ji), the 2,500-year-old Sword of Goujian that is still sharp, Moganshan and Lu Xun's 'Forging the Swords'.\n\nA legend, not history; versions differ in details.",
+ "tags": [
+  "gan jiang",
+  "mo ye",
+  "chinese mythology",
+  "chinese legend",
+  "ancient china",
+  "kingdom of chu",
+  "sword of goujian",
+  "lu xun",
+  "mythology full story",
+  "old tales"
+ ],
+ "capa_texto": "THE SWORDSMITH'S REVENGE",
+ "series": [
+  "ganjiang-moye"
+ ],
+ "abertura": "old-tales/longos/ganjiang-moye-abertura.json",
+ "epilogo": "old-tales/longos/ganjiang-moye-epilogo.json"
+}

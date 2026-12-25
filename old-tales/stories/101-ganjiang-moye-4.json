@@ -383,7 +383,7 @@
    }
   },
   {
-   "texto": "He laughs, and laughs.",
+   "texto": "He laughs, and laughs, until the whole hall is laughing with him.",
    "pausa": 0.5,
    "cena": {
     "fundo": "palacio_ceu-salao",
@@ -511,7 +511,7 @@
    }
   },
   {
-   "texto": "It doesn't soften. It doesn't change.",
+   "texto": "It doesn't soften. It doesn't change. The cooks start to whisper.",
    "pausa": 0.5,
    "cena": {
     "fundo": "palacio_ceu-jardim",

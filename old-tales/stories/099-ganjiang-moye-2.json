@@ -287,7 +287,7 @@
    }
   },
   {
-   "texto": "He doesn't fight. He already knew how this would end.",
+   "texto": "He doesn't fight. He doesn't beg. He already knew, three years ago, how this would end.",
    "pausa": 0.5,
    "cena": {
     "fundo": "palacio_ceu-escada",
@@ -609,7 +609,7 @@
    }
   },
   {
-   "texto": "He comes home bleeding, and sits by the door.",
+   "texto": "Weeks later, he comes home bleeding and beaten, and sits by the door.",
    "pausa": 0.5,
    "cena": {
     "fundo": "aldeia_china-casa-noite",

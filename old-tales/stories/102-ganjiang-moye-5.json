@@ -156,7 +156,7 @@
    }
   },
   {
-   "texto": "For a moment, nobody in the palace moves.",
+   "texto": "For a moment, nobody in the whole palace moves. Nobody even breathes.",
    "pausa": 0.5,
    "cena": {
     "fundo": "palacio_ceu-colunas-noite",
@@ -330,7 +330,7 @@
    }
   },
   {
-   "texto": "The servants rush to pull them out. Too late.",
+   "texto": "When the servants finally rush to pull them out, it's too late.",
    "pausa": 0.5,
    "cena": {
     "fundo": "palacio_ceu-jardim",
