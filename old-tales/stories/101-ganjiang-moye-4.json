@@ -1,0 +1,1159 @@
+{
+ "formato": "Myth",
+ "tema": "mito",
+ "paleta": "china",
+ "piano": 0,
+ "origem": "autoral (lenda chinesa de Gan Jiang e Mo Ye e a vingança de Chi). Fontes: Wu Yue Chunqiu (séc. I) e Soushen Ji de Gan Bao (séc. IV) https://en.wikipedia.org/wiki/Gan_Jiang_and_Mo_Ye ; Lu Xun, Forging the Swords (1926) https://en.wikipedia.org/wiki/Old_Tales_Retold ; https://en.wikipedia.org/wiki/Moganshan",
+ "serie": "ganjiang-moye",
+ "serie_titulo": "The Swordsmith's Revenge | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "mythology",
+  "chinese mythology",
+  "chinese legend",
+  "gan jiang",
+  "mo ye",
+  "swordsmith",
+  "revenge story",
+  "ancient china",
+  "kingdom of chu",
+  "story time",
+  "lu xun"
+ ],
+ "codigo": "CL101",
+ "parte": 4,
+ "titulo": "He gave a stranger his own head, and the stranger kept his word ⚔️ Gan Jiang Part 4 #mythology #shorts",
+ "capa": "BOIL THE HEAD",
+ "description": "Chi accepts the stranger's offer. The stranger walks into the palace of Chu with a wooden box, and tells the king the head of a hero must be boiled in a great cauldron. After three days, the head is still glaring.\n\n> Part 5: {when_next}.\nWould you have leaned in?\n\nFrom the Chinese legend of Gan Jiang and Mo Ye, as told in the Wu Yue Chunqiu and Gan Bao's Soushen Ji (4th century). A legend, not history; versions differ in details.\n#chinesemythology #mythology #legend #ancientchina #shorts",
+ "anterior": "CL100",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "ganjiang": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#4a3a2a",
+   "barba_estilo": "chinesa",
+   "barba": "#141010"
+  },
+  "moye": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#6a2a3a"
+  },
+  "chi": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#2a4a5a"
+  },
+  "rei": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#6a1a1a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "estranho": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#151515"
+  },
+  "soldado": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#7a1c24",
+   "faixa": "#1a1a1a",
+   "elmo": "#3a3a40"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "The boy agrees, and lifts his father's sword to his own *neck*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "chi",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Are you sure? the stranger asks. Chi only nods.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "One swift stroke. And his body doesn't fall.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-fundo-noite",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "lutar",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "It stands there, stiff, holding out the head and the sword.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-fundo-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The stranger understands. I promise. I won't fail you.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "apontar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Only then does the body fall.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira-noite",
+    "cam": {
+     "z": [
+      1.32,
+      1.2
+     ],
+     "x": 0.5,
+     "y": 0.66
+    },
+    "fx": [
+     "escuro"
+    ]
+   }
+  },
+  {
+   "texto": "In the old book, that's all it says. No fear. No hesitation.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Soushen Ji",
+     "valor": "4th century",
+     "sub": "'In Search of the Supernatural', by Gan Bao",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Days later, the stranger climbs the palace stairs with a wooden box.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-escada",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Guards cross their halberds in front of him.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "I bring the head of the boy with the wide brow.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The king opens the box. It's him. The face from his dream.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "rei",
+      "pose": "apontar",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He laughs, and laughs.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "rei",
+      "pose": "triunfo",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "But the stranger warns him. This is a hero's head. It won't rest.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Boil it in a great cauldron, or it will haunt you forever.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "apontar",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So the servants fill the bronze cauldron in the courtyard, and light the fire.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "They boil the head for one day. Two days. Three days.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "It doesn't soften. It doesn't change.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "Then it *bursts* out of the water, and glares at the king.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "rei",
+      "pose": "lutar",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Its eyes are open. Its teeth are clenched in rage.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "rei",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The guards step back. Nobody wants to go near it.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "lutar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The stranger bows low. It's still not cooked, Your Majesty.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Perhaps if you looked at it yourself. Your royal gaze will calm it.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The king walks up to the cauldron, and leans over the boiling water.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "rei",
+      "pose": "andar",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Would you have leaned in? Part five, {when_next}.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 2,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 17,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-ganjiang-moye",
+ "elenco_3d": {
+  "ganjiang": {
+   "semente": 9801,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#4a3a2a",
+   "acessorio": "barba"
+  },
+  "moye": {
+   "semente": 9802,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#6a2a3a"
+  },
+  "chi": {
+   "semente": 9803,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#2a4a5a"
+  },
+  "rei": {
+   "semente": 9804,
+   "corpo": "idoso",
+   "cabelo": "longo",
+   "roupa": "rei",
+   "camisa": "#6a1a1a",
+   "acessorio": "barba"
+  },
+  "estranho": {
+   "semente": 9805,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#151515"
+  },
+  "soldado": {
+   "semente": 9806,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_china"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "chi",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_B",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "fundo",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Dodge_Backward",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "fundo",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_A",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Interact",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "baixo",
+    "luz": "noite"
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "escada",
+    "plano": "aberto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Walking_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Melee_Block",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Holding_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "rei",
+      "acao": "Interact",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "rei",
+      "acao": "Cheering",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_B",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Interact",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Work",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "dourado"
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "rei",
+      "acao": "Dodge_Backward",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "rei",
+      "acao": "Idle_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Dodge_Backward",
+      "rosto": "medo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Interact",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 22,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "rei",
+      "acao": "Walking_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 23,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_B",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

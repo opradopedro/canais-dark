@@ -1,0 +1,1069 @@
+{
+ "formato": "Myth",
+ "tema": "mito",
+ "paleta": "china",
+ "piano": 0,
+ "origem": "autoral (lenda chinesa de Gan Jiang e Mo Ye e a vingança de Chi). Fontes: Wu Yue Chunqiu (séc. I) e Soushen Ji de Gan Bao (séc. IV) https://en.wikipedia.org/wiki/Gan_Jiang_and_Mo_Ye ; Lu Xun, Forging the Swords (1926) https://en.wikipedia.org/wiki/Old_Tales_Retold ; https://en.wikipedia.org/wiki/Moganshan",
+ "serie": "ganjiang-moye",
+ "serie_titulo": "The Swordsmith's Revenge | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "mythology",
+  "chinese mythology",
+  "chinese legend",
+  "gan jiang",
+  "mo ye",
+  "swordsmith",
+  "revenge story",
+  "ancient china",
+  "kingdom of chu",
+  "story time",
+  "lu xun"
+ ],
+ "codigo": "CL102",
+ "parte": 5,
+ "titulo": "Three heads in one cauldron, and nobody could tell which was the king ⚔️ Gan Jiang Part 5 #mythology #shorts",
+ "capa": "THREE HEADS, ONE TOMB",
+ "description": "The King of Chu leans over the boiling cauldron, and the stranger draws the sword. The end of the legend of Gan Jiang, Mo Ye and their son Chi, and what happened to the twin swords.\n\nWas the stranger a hero, or a madman?\n\nFrom the Chinese legend of Gan Jiang and Mo Ye, as told in the Wu Yue Chunqiu and Gan Bao's Soushen Ji (4th century). A legend, not history; versions differ in details.\n#chinesemythology #mythology #legend #ancientchina #shorts",
+ "anterior": "CL101",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "ganjiang": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#4a3a2a",
+   "barba_estilo": "chinesa",
+   "barba": "#141010"
+  },
+  "moye": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#6a2a3a"
+  },
+  "chi": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#2a4a5a"
+  },
+  "rei": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "coque",
+   "cabelo_cor": "#8a8a8a",
+   "roupa": "tunica",
+   "tiara": true,
+   "roupa_cor": "#6a1a1a",
+   "barba_estilo": "chinesa",
+   "barba": "#8a8a8a"
+  },
+  "estranho": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "coque",
+   "cabelo_cor": "#141010",
+   "roupa": "tunica",
+   "roupa_cor": "#151515"
+  },
+  "soldado": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#7a1c24",
+   "faixa": "#1a1a1a",
+   "elmo": "#3a3a40"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "The king leans over the cauldron, and the stranger draws the *sword*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "One stroke. The king's head drops into the boiling water.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.32
+     },
+     {
+      "id": "rei",
+      "pose": "cair",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "For a moment, nobody in the palace moves.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-colunas-noite",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "parado",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Then a guard lunges with his halberd. The stranger blocks it.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-escada-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.32
+     },
+     {
+      "id": "estranho",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Another swings, and misses. The stranger is already back at the cauldron.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-escada-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "lutar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Inside, the two heads clash in the water. The boy's head bites the king's.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ]
+   }
+  },
+  {
+   "texto": "Then the stranger turns the sword on himself.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "His head falls into the cauldron too. He kept his promise.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "cair",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The servants rush to pull them out. Too late.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "correr",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The flesh has boiled away. Three skulls. And nobody can tell which one is the king.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So they bury all three together, with royal honors.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "soldado",
+      "pose": "andar",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "People call it the Tomb of the Three Kings.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Tomb of the Three Kings",
+     "valor": "Sanwang Mu",
+     "sub": "more than one place in China claims it",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "A tyrant. A boy who wanted revenge. And a stranger who gave it to him.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-templo",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "And the twin swords? The old stories don't agree.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "moye",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "One tale says, centuries later, the pair leapt into a river and became two dragons.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "mar_jangada-mar-tempestade",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "chuva"
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Book of Jin",
+     "valor": "7th century",
+     "sub": "the swords turn into dragons in a river",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "But their names never died.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-topo",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "Moganshan, a mountain near Hangzhou, is named after Mo Ye and Gan Jiang.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-beira",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Moganshan",
+     "valor": "Zhejiang, China",
+     "sub": "named after the swordsmith couple",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Legend says they forged there. Visitors still stop at the Sword Pool.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "montanha_nuvens-topo",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "ganjiang",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "In 1926, the writer Lu Xun turned this legend into a dark, strange story.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "aldeia_china-casa",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Lu Xun",
+     "valor": "1926",
+     "sub": "'Forging the Swords'",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Because the stranger still bothers people, two thousand years later.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-fundo-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He never knew the boy. He gained nothing. And he died for him.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "floresta-clareira-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "estranho",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "So, tell me. Was the stranger a hero, or a madman?",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-jardim-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "chi",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 1,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 6,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-ganjiang-moye",
+ "elenco_3d": {
+  "ganjiang": {
+   "semente": 9801,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#4a3a2a",
+   "acessorio": "barba"
+  },
+  "moye": {
+   "semente": 9802,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#6a2a3a"
+  },
+  "chi": {
+   "semente": 9803,
+   "corpo": "magro",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#2a4a5a"
+  },
+  "rei": {
+   "semente": 9804,
+   "corpo": "idoso",
+   "cabelo": "longo",
+   "roupa": "rei",
+   "camisa": "#6a1a1a",
+   "acessorio": "barba"
+  },
+  "estranho": {
+   "semente": 9805,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "cabelo_cor": "#141010",
+   "roupa": "chines",
+   "camisa": "#151515"
+  },
+  "soldado": {
+   "semente": 9806,
+   "corpo": "forte",
+   "cabelo": "longo",
+   "roupa": "soldado_china"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Melee_1H_Attack_Chop",
+      "rosto": "bravo",
+      "segura": "espada"
+     },
+     {
+      "id": "rei",
+      "acao": "Death_A",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "colunas",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Idle_A",
+      "rosto": "susto",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "escada",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Melee_2H_Attack_Stab",
+      "rosto": "bravo",
+      "segura": "lanca"
+     },
+     {
+      "id": "estranho",
+      "acao": "Melee_Block",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "escada",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Dodge_Left",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "noite"
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_B",
+      "rosto": "triste",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Death_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Running_A",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Idle_B",
+      "rosto": "medo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "aberto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "soldado",
+      "acao": "Walking_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "templo",
+    "plano": "close",
+    "luz": "dourado"
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "moye",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "mar_jangada",
+    "marca": "mar",
+    "plano": "aberto",
+    "luz": "tempestade"
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "topo",
+    "plano": "aberto",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "beira",
+    "plano": "aberto",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "montanha_nuvens",
+    "marca": "topo",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "ganjiang",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "aldeia_china",
+    "marca": "casa",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "fundo",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "floresta",
+    "marca": "clareira",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "estranho",
+      "acao": "Idle_B",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "jardim",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "chi",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}
