@@ -19,5 +19,48 @@
   "ragnarok"
  ],
  "abertura": "old-tales/longos/ragnarok-abertura.json",
- "epilogo": "old-tales/longos/ragnarok-epilogo.json"
+ "epilogo": "old-tales/longos/ragnarok-epilogo.json",
+ "partes": [
+  {
+   "codigo": "CL083",
+   "roteiro": "old-tales/stories/083-ragnarok-1.json",
+   "youtube": "5bKb-X-aQdE",
+   "estado": "publicado",
+   "rotulo": "Part 1"
+  },
+  {
+   "codigo": "CL084",
+   "roteiro": "old-tales/stories/084-ragnarok-2.json",
+   "youtube": "wKwbS-Jnjmk",
+   "estado": "publicado",
+   "rotulo": "Part 2"
+  },
+  {
+   "codigo": "CL085",
+   "roteiro": "old-tales/stories/085-ragnarok-3.json",
+   "youtube": "81ddI6TuMSc",
+   "estado": "publicado",
+   "rotulo": "Part 3"
+  },
+  {
+   "codigo": "CL086",
+   "roteiro": "old-tales/stories/086-ragnarok-4.json",
+   "youtube": "uD24asMXT4s",
+   "estado": "publicado",
+   "rotulo": "Part 4"
+  },
+  {
+   "codigo": "CL087",
+   "roteiro": "old-tales/stories/087-ragnarok-5.json",
+   "youtube": "6YnJ9X34a5Y",
+   "estado": "publicado",
+   "rotulo": "Part 5"
+  }
+ ],
+ "liberar_em": "2026-12-26T21:04:34Z",
+ "feito": {
+  "youtube": "qnQLNlDX9B0",
+  "quando": "2026-12-26T21:55:02Z",
+  "min": 11.7
+ }
 }
