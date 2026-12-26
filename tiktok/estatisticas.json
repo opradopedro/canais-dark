@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-26T17:17:19Z",
+ "gerado": "2026-12-26T21:16:27Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -250,7 +250,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7716982546440949013",
      "quando": "2026-12-08T17:15:18+00:00",
-     "views": 87,
+     "views": 88,
      "likes": 10,
      "comentarios": 0,
      "compart": 0
@@ -300,7 +300,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7718575007223303430",
      "quando": "2026-12-13T00:14:50+00:00",
-     "views": 107,
+     "views": 108,
      "likes": 3,
      "comentarios": 0,
      "compart": 0
@@ -350,7 +350,7 @@
      "codigo": "HM075",
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7720430163267194133",
      "quando": "2026-12-18T00:14:02+00:00",
-     "views": 132,
+     "views": 150,
      "likes": 7,
      "comentarios": 0,
      "compart": 0
@@ -360,7 +360,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7720801408584289557",
      "quando": "2026-12-19T00:13:41+00:00",
-     "views": 339,
+     "views": 393,
      "likes": 10,
      "comentarios": 0,
      "compart": 0
@@ -400,7 +400,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7722285540019768596",
      "quando": "2026-12-23T00:14:09+00:00",
-     "views": 86,
+     "views": 87,
      "likes": 9,
      "comentarios": 0,
      "compart": 0
@@ -441,7 +441,7 @@
     "curtidas": 234,
     "videos": 44
    },
-   "views": 4423
+   "views": 4498
   },
   "cl": {
    "handle": "oldtales.retold",
@@ -822,7 +822,7 @@
      "codigo": "CL083",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7722239237378034965",
      "quando": "2026-12-22T21:13:54+00:00",
-     "views": 1512,
+     "views": 1513,
      "likes": 32,
      "comentarios": 1,
      "compart": 0
@@ -832,7 +832,7 @@
      "codigo": "CL084",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7722548479817420040",
      "quando": "2026-12-23T17:14:04+00:00",
-     "views": 491,
+     "views": 492,
      "likes": 12,
      "comentarios": 0,
      "compart": 1
@@ -852,7 +852,7 @@
      "codigo": "CL086",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7723290779396951314",
      "quando": "2026-12-25T17:14:05+00:00",
-     "views": 87,
+     "views": 91,
      "likes": 3,
      "comentarios": 0,
      "compart": 0
@@ -862,18 +862,18 @@
      "codigo": "CL087",
      "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7723661866572008725",
      "quando": "2026-12-26T17:14:18+00:00",
-     "views": 0,
-     "likes": 0,
+     "views": 71,
+     "likes": 3,
      "comentarios": 0,
      "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 9,
-    "curtidas": 371,
-    "videos": 41
+    "curtidas": 374,
+    "videos": 42
    },
-   "views": 13631
+   "views": 13708
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -1554,7 +1554,7 @@
      "codigo": "YB103",
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7722981432615849236",
      "quando": "2026-12-24T21:14:08+00:00",
-     "views": 234,
+     "views": 238,
      "likes": 1,
      "comentarios": 0,
      "compart": 2
@@ -1564,7 +1564,7 @@
      "codigo": "YB100",
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7723012446641769746",
      "quando": "2026-12-24T23:14:21+00:00",
-     "views": 425,
+     "views": 427,
      "likes": 20,
      "comentarios": 0,
      "compart": 0
@@ -1574,7 +1574,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7723352410705497364",
      "quando": "2026-12-25T21:14:02+00:00",
-     "views": 228,
+     "views": 267,
      "likes": 4,
      "comentarios": 0,
      "compart": 0
@@ -1584,8 +1584,18 @@
      "codigo": "YB101",
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7723383584266013960",
      "quando": "2026-12-25T23:18:02+00:00",
-     "views": 201,
+     "views": 260,
      "likes": 1,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "CVppjbuu-Mw",
+     "codigo": "YB105",
+     "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7723723614066953478",
+     "quando": "2026-12-26T21:13:47+00:00",
+     "views": 4,
+     "likes": 0,
      "comentarios": 0,
      "compart": 0
     }
@@ -1593,9 +1603,9 @@
    "perfil": {
     "seguidores": 9,
     "curtidas": 457,
-    "videos": 71
+    "videos": 72
    },
-   "views": 15233
+   "views": 15341
   },
   "sv": {
    "handle": "siganllost.tales",
