@@ -1,0 +1,60 @@
+{
+ "titulo": "3 relatos de terror para escuchar en la oscuridad",
+ "descricao": "1. El día de los inocentes\n2. El elfo de la repisa\n3. Las doce uvas",
+ "capa_texto": "3 RELATOS DE TERROR",
+ "series": [
+  "santos-inocentes",
+  "elfo-repisa",
+  "doce-uvas"
+ ],
+ "partes": [
+  {
+   "codigo": "HM079",
+   "roteiro": "hora-muerta/stories/079-santos-inocentes-1.json",
+   "youtube": "yq_WPvUhZLA",
+   "estado": "publicado",
+   "rotulo": "El día de los inocentes"
+  },
+  {
+   "codigo": "HM080",
+   "roteiro": "hora-muerta/stories/080-santos-inocentes-2.json",
+   "youtube": "CplXy9cGovY",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM081",
+   "roteiro": "hora-muerta/stories/081-elfo-repisa-1.json",
+   "youtube": "zi1HNQHJTfo",
+   "estado": "publicado",
+   "rotulo": "El elfo de la repisa"
+  },
+  {
+   "codigo": "HM082",
+   "roteiro": "hora-muerta/stories/082-elfo-repisa-2.json",
+   "youtube": "sw8xM0Ogkyk",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM083",
+   "roteiro": "hora-muerta/stories/083-doce-uvas-1.json",
+   "youtube": "ALgCDMuFRbE",
+   "estado": "publicado",
+   "rotulo": "Las doce uvas"
+  },
+  {
+   "codigo": "HM084",
+   "roteiro": "hora-muerta/stories/084-doce-uvas-2.json",
+   "youtube": "YQtdyNHhUuk",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-27T07:45:27Z",
+ "feito": {
+  "youtube": "SC5z6JG6y6I",
+  "quando": "2026-12-27T07:45:28Z",
+  "obs": "ja estava no canal; nao montado de novo"
+ }
+}
