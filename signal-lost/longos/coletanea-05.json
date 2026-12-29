@@ -1,0 +1,60 @@
+{
+ "titulo": "3 true scary stories to listen to in the dark",
+ "descricao": "1. The Night Lift\n2. The Last Bus on Christmas\n3. The Twelve Nights",
+ "capa_texto": "3 TRUE SCARY STORIES",
+ "series": [
+  "night-lift",
+  "christmas-bus",
+  "twelve-nights"
+ ],
+ "partes": [
+  {
+   "codigo": "SV070",
+   "roteiro": "signal-lost/stories/070-night-lift-1.json",
+   "youtube": "eShRyAsMOm8",
+   "estado": "publicado",
+   "rotulo": "The Night Lift"
+  },
+  {
+   "codigo": "SV071",
+   "roteiro": "signal-lost/stories/071-night-lift-2.json",
+   "youtube": "8DwQ87X_Mnw",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV072",
+   "roteiro": "signal-lost/stories/072-christmas-bus-1.json",
+   "youtube": "PPGdPigaZR8",
+   "estado": "publicado",
+   "rotulo": "The Last Bus on Christmas"
+  },
+  {
+   "codigo": "SV073",
+   "roteiro": "signal-lost/stories/073-christmas-bus-2.json",
+   "youtube": "rnLB1jx9ijY",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "SV074",
+   "roteiro": "signal-lost/stories/074-twelve-nights-1.json",
+   "youtube": "oua4t2E1FQI",
+   "estado": "publicado",
+   "rotulo": "The Twelve Nights"
+  },
+  {
+   "codigo": "SV075",
+   "roteiro": "signal-lost/stories/075-twelve-nights-2.json",
+   "youtube": "-b0FJ6v3dK8",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2026-12-29T01:15:47Z",
+ "feito": {
+  "youtube": "42hBUEUqpmc",
+  "quando": "2026-12-29T01:15:49Z",
+  "obs": "ja estava no canal; nao montado de novo"
+ }
+}
