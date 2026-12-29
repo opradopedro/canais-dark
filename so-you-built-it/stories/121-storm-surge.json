@@ -1,0 +1,314 @@
+{
+ "codigo": "YB121",
+ "formato": "Curiosidade",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "autoral. Fatos: storm surge = o vento do furacão empurra a água contra a costa e a pressão baixa levanta o mar (~1 cm por hPa); Katrina (2005) teve maré de tempestade de até ~8,5 m no Mississippi; a maior parte das mortes em furacões vem da água https://www.nhc.noaa.gov/surge/",
+ "titulo": "Why hurricanes kill with water, not wind 🌀 #engineering #shorts",
+ "capa": "THE SEA RISES",
+ "descripcion": "Most hurricane deaths aren't caused by wind. They're caused by storm surge: the sea itself rising several meters and pouring inland. Here's how a storm lifts the ocean.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "storm surge",
+  "hurricane",
+  "katrina",
+  "flood",
+  "sea wall",
+  "coast",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "In a hurricane, the wind isn't what kills most people. The sea is.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The whole ocean rises and walks right into town.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "How can a storm lift the sea? Two ways.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "First, a hurricane's center has very low air pressure.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Less air pressing down means the sea bulges up under it, a little.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Second, and much bigger: the wind shoves the water toward the shore for hours.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In deep water, it can sink away underneath. But near land, the shallow floor traps it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The water piles up against the coast, and normal waves ride on top of it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In 2005, Hurricane Katrina pushed a surge of up to eight and a half meters onto Mississippi.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A normal beach wall disappears under that.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So coasts fight back with higher, curved walls with rock armor at their feet.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Houses on stilts, so the water flows underneath instead of through the living room.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And surge maps, so people know exactly which streets will flood and leave in time.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When they say run from the water and hide from the wind, this is why.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "casa",
+    "casa": 1,
+    "mare": [
+     0,
+     1.8
+    ],
+    "onda": 1.6,
+    "chuva": 1,
+    "vento": 1,
+    "rotulo": "STORM SURGE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "casa",
+    "casa": 1,
+    "mare": [
+     1.8,
+     2.6
+    ],
+    "onda": 1.6,
+    "chuva": 1
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "casa": 1,
+    "onda": 1,
+    "vento": 1,
+    "marcas": [
+     {
+      "t": "Low pressure",
+      "x": 10,
+      "y": 3
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "casa": 1,
+    "mare": [
+     0,
+     0.5
+    ],
+    "onda": 1
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "casa": 1,
+    "mare": [
+     0.5,
+     1.2
+    ],
+    "onda": 1.8,
+    "vento": 1,
+    "forca": 1,
+    "rotulo": "WIND PUSHES WATER",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": [
+     1.2,
+     2
+    ],
+    "onda": 1.8,
+    "vento": 1
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": 2,
+    "onda": 2.4,
+    "vento": 1,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "casa",
+    "casa": 1,
+    "mare": [
+     2,
+     3
+    ],
+    "onda": 2.4,
+    "chuva": 1,
+    "casa_cai": [
+     0,
+     0.6
+    ],
+    "rotulo": "UP TO 8.5 M",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "muro",
+    "casa": 1,
+    "muro": "reto",
+    "mare": 3,
+    "onda": 2,
+    "respingo": 1
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "muro",
+    "casa": 1,
+    "muro": "curvo",
+    "muro_h": 3,
+    "enrocamento": 1,
+    "mare": 1.6,
+    "onda": 2,
+    "rotulo": "TALLER WALLS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "casa",
+    "casa": 1,
+    "muro": "curvo",
+    "muro_h": 3,
+    "enrocamento": 1,
+    "rotulo": "BUILD HIGHER",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "muro": "curvo",
+    "muro_h": 3,
+    "enrocamento": 1,
+    "rotulo": "EVACUATE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "muro": "curvo",
+    "muro_h": 3,
+    "enrocamento": 1,
+    "onda": 1
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "onda": 0.5
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 10,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

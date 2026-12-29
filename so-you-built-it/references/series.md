@@ -166,3 +166,20 @@ Estoque antes: Evolução 0 (o horário das 19h NY usava Curiosidade, "ESTOQUE B
 | YB117 | Evolucao | trem de montanha: roda de aço patina acima de ~4%, encosta de 48% faz o trem escorregar, cremalheira + engrenagem (freio que não falha), Mount Washington 1869, Pilatus 1889 com dentes dos dois lados | gringa: Suíça https://en.wikipedia.org/wiki/Pilatus_Railway | FEITO |
 | YB118 | Evolucao | túnel na montanha: furos, explosão (~5 m por detonação), pedras caem, chumbadores + concreto projetado + arcos de aço, água, manta e dreno, ventiladores; Lærdal 24,5 km (2000) com cavernas azuis a cada 6 km | gringa: Noruega https://en.wikipedia.org/wiki/L%C3%A6rdal_Tunnel | FEITO |
 Mundo `montanha` criado na rotina de 18/12 (YB115-YB118). Ainda cabe nele: barragem em arco num cânion, teleférico, estrada em serpentina (vista de frente), galeria de avalanche como Curiosidade.
+
+## Rotina de terça 29/12/2026 (YB119-YB130) — por: claude
+Estoque antes: 0 roteiros prontos ("ESTOQUE BAIXO" Curiosidade e Evolução desde 27/12), 10 agendados até 05/01 (~1/dia). Só Curiosidades em mundos que já existem (o horário de Evolução usa Curiosidade). litoral e montanha ainda não tinham Curiosidade. 6 gringa, 6 autoral.
+| Código | Formato | Tema | Origem | Estado |
+|---|---|---|---|---|
+| YB119 | Curiosidade | tsunami: menos de 1 m e ~800 km/h no fundo, cresce no raso, mar recua, "suba", sensores no fundo (litoral: tsunami, tsunami_h, mare) | autoral https://www.noaa.gov/jetstream/ocean/tsunamis | FEITO |
+| YB120 | Curiosidade | Cancún perdeu a praia no Wilma 2005: hotéis sobre as dunas, muro reflete onda, areia dragada e de novo; dunas e espigões (litoral: erosao, draga, areia, espigao) | gringa: México https://en.wikipedia.org/wiki/Hurricane_Wilma | FEITO |
+| YB121 | Curiosidade | maré de tempestade: pressão baixa + vento empilham o mar; Katrina até 8,5 m; muros curvos, casas altas, mapas de evacuação (litoral: mare, muro) | autoral https://www.nhc.noaa.gov/surge/ | FEITO |
+| YB122 | Curiosidade | Palm Jumeirah: 94 mi m³ de areia do mar (a do deserto é redonda), rainbowing, 11 km de quebra-mar, compactação por vibração (litoral: ilha, draga, quebramar) | gringa: Emirados https://en.wikipedia.org/wiki/Palm_Jumeirah | FEITO |
+| YB123 | Curiosidade | por que duas marés por dia: duas lombadas da Lua, +50 min por dia, sizígia, Baía de Fundy ~16 m (litoral: mare, pier) | autoral https://oceanservice.noaa.gov/education/tutorial_tides/ | FEITO |
+| YB124 | Curiosidade | Gotthard: 57 km, 2.300 m de rocha em cima, rocha a 46 °C, resfriamento (montanha: tunel) | gringa: Suíça https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel | PLANO |
+| YB125 | Curiosidade | Atal Tunnel: passo de Rohtang fechado ~6 meses pela neve, túnel de 9 km a 3.000 m (2020) (montanha: estrada, avalanche, tunel) | gringa: Índia https://en.wikipedia.org/wiki/Atal_Tunnel | PLANO |
+| YB126 | Curiosidade | por que esfria quando sobe: ar se expande e esfria ~6,5 °C por 1.000 m, linha de neve (montanha: neve, foco) | autoral https://en.wikipedia.org/wiki/Lapse_rate | PLANO |
+| YB127 | Curiosidade | por que o rio enche depois que a chuva para: a onda de cheia desce o rio horas depois; dique (riacho: perfil dique) | autoral https://en.wikipedia.org/wiki/Hydrograph | PLANO |
+| YB128 | Curiosidade | terremoto da Turquia 2023: prédios fora da norma caíram, isoladores sísmicos mantiveram hospitais (terreno: predio, treme, isola) | gringa: Turquia https://en.wikipedia.org/wiki/2023_Turkey%E2%80%93Syria_earthquakes | PLANO |
+| YB129 | Curiosidade | piscinões de São Paulo: reservatórios gigantes que seguram a chuva e devolvem devagar (cidade: tanque, enche_tanque, bombas) | gringa: Brasil https://pt.wikipedia.org/wiki/Piscin%C3%A3o | PLANO |
+| YB130 | Curiosidade | por que faróis têm listras: marca diurna, cada farol com seu desenho (litoral: farol) | autoral https://en.wikipedia.org/wiki/Daymark | PLANO |

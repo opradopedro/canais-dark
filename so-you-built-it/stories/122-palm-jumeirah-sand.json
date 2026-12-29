@@ -1,0 +1,320 @@
+{
+ "codigo": "YB122",
+ "formato": "Curiosidade",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "gringa: Emirados Árabes (Dubai). Palm Jumeirah (2001-2006): ~94 milhões de m³ de areia dragada do Golfo jogada em arco pelos navios (rainbowing), ~7 milhões de t de rocha no quebra-mar em crescente de ~11 km, areia compactada por vibração; sem concreto nem aço no aterro; areia do deserto é redonda demais e não serve https://en.wikipedia.org/wiki/Palm_Jumeirah",
+ "titulo": "Dubai built an island from sand, with no concrete inside 🇦🇪 #engineering #shorts",
+ "capa": "NO CONCRETE",
+ "descripcion": "Palm Jumeirah in Dubai is made of about 94 million cubic meters of sand sprayed from ships and 7 million tons of rock. No concrete, no steel inside. And they couldn't use desert sand. Here's how it stands.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "palm jumeirah",
+  "dubai",
+  "artificial island",
+  "dredging",
+  "breakwater",
+  "land reclamation",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Dubai built an island you can see from space, and there's no concrete or steel inside it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Just sand and rock.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And here's the twist: they couldn't use desert sand, even though Dubai is full of it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Wind rounds desert grains into tiny marbles. Piled up, they roll and slide.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Sea sand has rough, angular grains that lock together. So it came from the seabed.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Dredging ships sucked it up and sprayed it in an arc onto the island. Workers called it rainbowing.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "About ninety-four million cubic meters of it, rising up from the sea floor.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But a pile of wet sand in the sea has a problem: waves eat it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So first they built a long breakwater around it, about eleven kilometers of rock.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Seven million tons of stone, each rock placed one by one.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Behind it, the water stays calm and the sand stays put.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And loose sand would settle under buildings, so they shook it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Giant vibrating probes pushed into the sand, packing the grains tight, like tapping a jar of rice.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Only then did the villas, hotels and roads go on top.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "An island made of sea sand, protected by a ring of rock.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "ilha": 1,
+    "ilha_topo": "cidade",
+    "ilha_muro": 1,
+    "onda": 0.6,
+    "rotulo": "PALM JUMEIRAH",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "ilha": 1,
+    "ilha_topo": "cidade",
+    "ilha_muro": 1,
+    "onda": 0.6,
+    "marcas": [
+     {
+      "t": "Sand",
+      "x": 14,
+      "y": -2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "onda": 0.6,
+    "rotulo": "NOT DESERT SAND",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "onda": 0.6,
+    "marcas": [
+     {
+      "t": "Round grains slide",
+      "x": 0,
+      "y": 3
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "fundo",
+    "onda": 0.6,
+    "draga": 1
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "draga": 1,
+    "ilha": [
+     0,
+     0.6
+    ],
+    "onda": 0.6,
+    "rotulo": "RAINBOWING",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "draga": 1,
+    "ilha": [
+     0.6,
+     1
+    ],
+    "onda": 0.6,
+    "rotulo": "94 MILLION M³",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "ilha": 1,
+    "onda": 2,
+    "forca": 1,
+    "rotulo": "WAVES EAT SAND",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "ilha": 1,
+    "quebramar": 1,
+    "onda": 2,
+    "rotulo": "11 KM OF ROCK",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "quebramar",
+    "ilha": 1,
+    "quebramar": 1,
+    "onda": 2,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "ilha": 1,
+    "quebramar": 1,
+    "onda": 0.5,
+    "ilha_muro": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "ilha": 1,
+    "quebramar": 1,
+    "ilha_muro": 1,
+    "rotulo": "SHAKE IT",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "ilha": 1,
+    "quebramar": 1,
+    "ilha_muro": 1,
+    "marcas": [
+     {
+      "t": "Packed tight",
+      "x": 14,
+      "y": -2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "ilha",
+    "ilha": 1,
+    "quebramar": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "cidade"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "ilha": 1,
+    "quebramar": 1,
+    "ilha_muro": 1,
+    "ilha_topo": "cidade",
+    "onda": 1
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "ilha": 1,
+    "quebramar": 1,
+    "ilha_topo": "cidade"
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 2,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 5,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

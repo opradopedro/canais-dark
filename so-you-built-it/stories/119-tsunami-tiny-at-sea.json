@@ -1,0 +1,323 @@
+{
+ "codigo": "YB119",
+ "formato": "Curiosidade",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "autoral. Fatos: no oceano fundo o tsunami anda ~800 km/h e costuma ter menos de 1 m de altura; ao chegar no raso desacelera e a energia empilha a água (shoaling); o mar recua antes https://www.noaa.gov/jetstream/ocean/tsunamis",
+ "titulo": "A tsunami can pass under a ship without anyone noticing 🌊 #engineering #shorts",
+ "capa": "UNDER 1 METER",
+ "descripcion": "Out in the deep ocean, a tsunami is often less than a meter tall and moves as fast as a jet. Ships barely feel it. Then it reaches shallow water and grows into a wall. Here's why.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "tsunami",
+  "ocean",
+  "wave",
+  "shoaling",
+  "japan",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Out at sea, a tsunami can pass right under a ship, and nobody on board notices.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then the same wave hits the coast as a wall of water.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "How does a tiny bump turn into that?",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A normal wave is made by wind, and only stirs the top few meters of water.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A tsunami starts when an earthquake lifts the whole sea floor.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So it moves the entire ocean, from the bottom all the way to the top.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In deep water it races at around eight hundred kilometers an hour, as fast as a jet.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But all that energy is spread over kilometers of depth, so the bump on top is often under a meter.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Now it reaches the coast, and the sea floor rises.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The front of the wave slows down, but the back is still coming at full speed.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The water has nowhere to go but up. It piles into a wall.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Sometimes the sea pulls back first, and the beach empties. That's the warning.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then the wave doesn't break and roll back like a normal one. It just keeps flooding inland.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's why tsunami warnings don't say go to the beach and look. They say go up.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Buoys on the ocean floor sense the pressure of the wave passing, and sirens buy people minutes.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "If the sea suddenly disappears, don't follow it. Run uphill.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "onda": 0.5,
+    "rotulo": "SHIP FEELS NOTHING"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "casa",
+    "casa": 1,
+    "tsunami": [
+     0,
+     1
+    ],
+    "tsunami_h": 6,
+    "rotulo": "SAME WAVE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "onda": 0.5
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "onda": 1.2,
+    "vento": 1,
+    "marcas": [
+     {
+      "t": "Wind wave",
+      "x": 10,
+      "y": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "fundo",
+    "onda": 0.5,
+    "rotulo": "SEA FLOOR JUMPS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "fundo",
+    "onda": 0.5,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "tsunami": [
+     0,
+     0.3
+    ],
+    "tsunami_h": 1,
+    "rotulo": "800 KM/H",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "tsunami": 0.3,
+    "tsunami_h": 1,
+    "marcas": [
+     {
+      "t": "Under 1 m",
+      "x": 10,
+      "y": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "tsunami": [
+     0.3,
+     0.55
+    ],
+    "tsunami_h": 2
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "tsunami": [
+     0.55,
+     0.7
+    ],
+    "tsunami_h": 3.5,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "tsunami": [
+     0.7,
+     0.85
+    ],
+    "tsunami_h": 6,
+    "rotulo": "PILES UP",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": [
+     0,
+     -1.5
+    ],
+    "rotulo": "SEA PULLS BACK",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "casa",
+    "casa": 1,
+    "tsunami": [
+     0.85,
+     1
+    ],
+    "tsunami_h": 6,
+    "casa_cai": [
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "rotulo": "GO TO HIGH GROUND",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "fundo",
+    "onda": 0.5,
+    "rotulo": "DEEP SEA SENSORS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": -1.5
+   }
+  },
+  {
+   "linea": 16,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "onda": 0.5
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 1,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 10,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 13,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 16,
+   "en": 0.05
+  }
+ ]
+}

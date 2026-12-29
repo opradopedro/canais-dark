@@ -1,0 +1,323 @@
+{
+ "codigo": "YB120",
+ "formato": "Curiosidade",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "gringa: México. Cancún: o furacão Wilma (out/2005) levou quase toda a areia da zona hoteleira; em 2006 o governo dragou milhões de m³ do fundo do mar para refazer a praia, e a erosão voltou, com nova engorda em 2009-2010; hotéis construídos sobre as dunas https://en.wikipedia.org/wiki/Hurricane_Wilma",
+ "titulo": "Mexico had to rebuild Cancún's beach from the seabed 🇲🇽 #engineering #shorts",
+ "capa": "WHERE'S THE SAND?",
+ "descripcion": "In 2005, Hurricane Wilma swept most of Cancún's famous beach out to sea. Mexico had to dredge millions of cubic meters of sand from the seabed to put it back, and then do it again. Here's why the sand keeps leaving.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "cancun",
+  "mexico",
+  "beach erosion",
+  "beach nourishment",
+  "hurricane wilma",
+  "dredging",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "One of the most famous beaches in the world vanished in a single storm.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And Mexico had to rebuild it, grain by grain, from the bottom of the sea.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Cancún's hotel zone sits on a thin strip of sand between a lagoon and the sea.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That sand was held in place by dunes, with plants holding the dunes.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then hotels were built right on top of the dunes, and walls replaced them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A beach isn't still. Storms pull sand out, and calm waves slowly push it back.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "But when waves hit a wall, they bounce back and drag even more sand away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In October 2005, Hurricane Wilma parked over Cancún for almost two days.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When it left, most of the beach was simply gone. Waves hit the hotels directly.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So ships pumped millions of cubic meters of sand off the seabed, and sprayed it back onto the shore.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It worked, for a while. A few years later, they had to do it again.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Because new sand doesn't fix the reason it leaves.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The lasting fixes are slower: rebuilding dunes, planting them, and keeping buildings back from the waves.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And rock groynes that catch the sand drifting along the coast.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the next time you lie on a perfect beach, someone might have paid for every grain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "onda": 2.6,
+    "chuva": 1,
+    "erosao": [
+     0,
+     0.8
+    ],
+    "rotulo": "CANCÚN, MEXICO",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "draga": 1,
+    "areia": [
+     0,
+     0.6
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "onda": 0.6
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "onda": 0.6,
+    "marcas": [
+     {
+      "t": "Dunes",
+      "x": -4,
+      "y": 2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "muro",
+    "casa": 1,
+    "muro": "reto",
+    "onda": 0.8,
+    "rotulo": "BUILT ON THE DUNES"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "muro": "reto",
+    "onda": 1.4,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "muro",
+    "casa": 1,
+    "muro": "reto",
+    "onda": 2,
+    "escava": [
+     0,
+     0.5
+    ],
+    "respingo": 0.5
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "casa": 1,
+    "muro": "reto",
+    "onda": 3,
+    "chuva": 1,
+    "vento": 1,
+    "rotulo": "HURRICANE WILMA",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "muro",
+    "casa": 1,
+    "muro": "reto",
+    "onda": 2.4,
+    "erosao": [
+     0.3,
+     0.9
+    ],
+    "escava": 1,
+    "rotulo": "BEACH GONE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "muro": "reto",
+    "draga": 1,
+    "areia": [
+     0,
+     1
+    ],
+    "rotulo": "DREDGED SAND",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "muro": "reto",
+    "areia": [
+     1,
+     0.4
+    ],
+    "onda": 1.8
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "muro": "reto",
+    "areia": 0.4,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "areia": 1,
+    "espigao": 1,
+    "rotulo": "DUNES + SPACE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "areia": 1,
+    "espigao": 1,
+    "rotulo": "GROYNES",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "areia": 1,
+    "onda": 0.5
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "areia": 1,
+    "onda": 0.5
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 12,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

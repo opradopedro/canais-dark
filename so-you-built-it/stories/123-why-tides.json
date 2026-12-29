@@ -1,0 +1,298 @@
+{
+ "codigo": "YB123",
+ "formato": "Curiosidade",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "autoral. Fatos: a gravidade da Lua puxa mais a água do lado mais perto e menos o lado oposto, formando duas 'lombadas'; a Terra gira por baixo, por isso duas marés altas a cada ~24 h 50 min (cerca de 12 h 25 min entre elas); Sol + Lua alinhados = marés de sizígia; Baía de Fundy, Canadá, até ~16 m https://oceanservice.noaa.gov/education/tutorial_tides/",
+ "titulo": "Why the sea comes in and goes out twice a day 🌙 #engineering #shorts",
+ "capa": "TWO TIDES A DAY",
+ "descripcion": "The sea rises and falls twice a day because of the Moon. In Canada's Bay of Fundy the difference reaches about 16 meters. Here's why there are two tides, not one.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "tides",
+  "moon",
+  "bay of fundy",
+  "ocean",
+  "high tide",
+  "low tide",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Twice a day, the whole ocean walks up the beach, and then walks away again.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In one bay in Canada, the water rises about sixteen meters. A five story building.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The reason is the Moon.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Its gravity pulls on everything on Earth, but more on the side that's closer.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Rock can't move much. But water can. So the ocean facing the Moon bulges toward it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Here's the weird part: the far side of Earth bulges too.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Out there, the Moon pulls the planet away from the water a little more than it pulls the water.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So there are two bulges. And Earth spins underneath them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Every coast passes through both bulges every day. Two high tides, two low tides.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And since the Moon moves too, the tides arrive about fifty minutes later every day.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When the Sun and Moon line up, their pulls add up, and the tides get extra big.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And in a long, funnel shaped bay like Fundy, the water sloshes back and forth like a bathtub, and grows.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's why boats there sit in mud at low tide, and why piers are built so tall.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Engineers have to design every harbor for the highest tide plus the biggest storm.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": [
+     -1,
+     1
+    ],
+    "onda": 0.5
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "concreto",
+    "pier_h": 4,
+    "mare": [
+     -2,
+     2
+    ],
+    "onda": 0.4,
+    "rotulo": "UP TO 16 M",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "onda": 0.5,
+    "rotulo": "THE MOON"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "onda": 0.5,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": [
+     0,
+     1
+    ],
+    "onda": 0.5,
+    "rotulo": "BULGE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "mare": 1,
+    "onda": 0.5
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "foco": "mar",
+    "mare": 1,
+    "onda": 0.5,
+    "marcas": [
+     {
+      "t": "Left behind",
+      "x": 10,
+      "y": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "casa": 1,
+    "mare": [
+     1,
+     -1
+    ],
+    "onda": 0.5
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": [
+     -1,
+     1
+    ],
+    "onda": 0.5,
+    "rotulo": "2 HIGHS A DAY",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": 1,
+    "onda": 0.5,
+    "rotulo": "+50 MIN A DAY"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "foco": "praia",
+    "casa": 1,
+    "mare": [
+     -1.5,
+     1.6
+    ],
+    "onda": 0.6,
+    "rotulo": "SPRING TIDE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "concreto",
+    "pier_h": 4,
+    "mare": [
+     -2,
+     2
+    ],
+    "onda": 0.4
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "foco": "pier",
+    "pier": "concreto",
+    "pier_h": 4,
+    "barcos": 2,
+    "mare": -2,
+    "rotulo": "BOATS IN MUD"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "pier": "concreto",
+    "pier_h": 4,
+    "barcos": 2,
+    "mare": 2,
+    "onda": 1.5,
+    "rotulo": "TIDE + STORM",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "foco": "geral",
+    "mare": 0,
+    "onda": 0.5
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "certo",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 10,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 13,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}
