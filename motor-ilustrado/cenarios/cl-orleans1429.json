@@ -1,0 +1,78 @@
+{
+ "mundo": "cl-orleans1429",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "dark epic late medieval war illustration, Orléans, France in 1429, the Hundred Years' War, stone walls and Gothic towers, plate armor, banners, smoke and cannon fire, steel blue and crimson accents, dramatic moody light, realistic proportions, mature adult tone, not childish",
+ "ordem": 71,
+ "cenarios": {
+  "esparta_cidade-escada-neve": {
+   "lugar": "esparta_cidade/escada (neve)",
+   "prompt": "the top of the high stone walls of Orléans in 1429, militiamen with crossbows and a big bronze cannon, the Loire river below, in falling snow",
+   "seed": 102
+  },
+  "esparta_cidade-praca": {
+   "lugar": "esparta_cidade/praca (dia)",
+   "prompt": "the main square of medieval Orléans, France in 1429, the Gothic cathedral of Sainte-Croix, hungry townspeople and militia with pikes, in daylight",
+   "seed": 109
+  },
+  "campo_batalha-beira_mato-tempestade": {
+   "lugar": "campo_batalha/beira_mato (tempestade)",
+   "prompt": "the burned suburbs outside the walls of Orléans in 1429, ruined churches, frozen mud, English trenches, under a dark stormy sky",
+   "seed": 116
+  },
+  "palacio_ceu-salao-noite": {
+   "lugar": "palacio_ceu/salao (noite)",
+   "prompt": "a war council room in a stone house in Orléans in 1429, captains in armor around a table with a map of the forts around the city, at night, blue moonlight and torches",
+   "seed": 123
+  },
+  "esparta_cidade-escada": {
+   "lugar": "esparta_cidade/escada (dia)",
+   "prompt": "the top of the high stone walls of Orléans in 1429, militiamen with crossbows and a big bronze cannon, the Loire river below, in daylight",
+   "seed": 130
+  },
+  "campo_batalha-vindo-neve": {
+   "lugar": "campo_batalha/vindo (neve)",
+   "prompt": "a ring of English wooden forts and earthworks around medieval Orléans in 1429, English banners with lions, smoke, in falling snow",
+   "seed": 137
+  },
+  "campo_batalha-pe_torre-neve": {
+   "lugar": "campo_batalha/pe_torre (neve)",
+   "prompt": "Les Tourelles, a stone fortress with two towers at the end of the long medieval bridge over the Loire at Orléans, a wooden drawbridge, English defenders, in falling snow",
+   "seed": 144
+  },
+  "esparta_cidade-casa-noite": {
+   "lugar": "esparta_cidade/casa (noite)",
+   "prompt": "a poor stone house in medieval Orléans in 1429, a nearly empty table, a pike leaning on the wall, candlelight, at night, blue moonlight and torches",
+   "seed": 151
+  },
+  "campo_batalha-acostamento": {
+   "lugar": "campo_batalha/acostamento (dia)",
+   "prompt": "a muddy road near Rouvray in February 1429, overturned supply wagons, barrels of herring spilled in the mud, a defeated French army, in daylight",
+   "seed": 158
+  },
+  "esparta_cidade-mercado-noite": {
+   "lugar": "esparta_cidade/mercado (noite)",
+   "prompt": "a narrow street of medieval Orléans in 1429 at night, crowds holding torches, people crying and reaching out, at night, blue moonlight and torches",
+   "seed": 165
+  },
+  "esparta_cidade-templo": {
+   "lugar": "esparta_cidade/templo (dia)",
+   "prompt": "inside the cathedral of Orléans in 1429, candles, people praying, a priest, stained glass, in daylight",
+   "seed": 172
+  },
+  "esparta_cidade-escada-dourado": {
+   "lugar": "esparta_cidade/escada (dourado)",
+   "prompt": "the top of the high stone walls of Orléans in 1429, militiamen with crossbows and a big bronze cannon, the Loire river below, at sunset, golden orange light",
+   "seed": 179
+  },
+  "palacio_ceu-salao": {
+   "lugar": "palacio_ceu/salao (dia)",
+   "prompt": "a war council room in a stone house in Orléans in 1429, captains in armor around a table with a map of the forts around the city, in daylight",
+   "seed": 116
+  },
+  "campo_batalha-pe_torre": {
+   "lugar": "campo_batalha/pe_torre (dia)",
+   "prompt": "Les Tourelles, a stone fortress with two towers at the end of the long medieval bridge over the Loire at Orléans, a wooden drawbridge, English defenders, in daylight",
+   "seed": 130
+  }
+ }
+}

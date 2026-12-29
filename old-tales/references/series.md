@@ -250,3 +250,13 @@ Peças: `f_mosteiro`, `f_igreja`, `f_aldeia`, `f_campo`, `f_estrada_antiga`, `f_
 - CL101 parte 4/5: Chi aceita (fora de quadro), o corpo fica de pé até o estranho prometer; o estranho leva a cabeça ao rei; caldeirão por três dias; a cabeça salta e encara o rei; "olhe de perto, Majestade". FEITO
 - CL102 parte 5/5: o estranho decapita o rei, luta com guardas e se mata; três cabeças no caldeirão, ninguém distingue; Túmulo dos Três Reis; as espadas que viram dragões; Moganshan; Lu Xun 1926; herói ou louco? FEITO
 - Longo: old-tales/longos/ganjiang-moye.json + abertura (CL098A) + epílogo (CL098E: fontes antigas, espada de Goujian achada em 1965 ainda afiada, ferro x bronze, Moganshan e a piscina da espada, Lu Xun "Old Tales Retold"). FEITO
+
+## Semana de 11/01 a 15/01/2027 (CL103-CL107) — por: claude (rotina de terça, 29/12). Estoque antes: até CL102 (~10/01). Frente da vez: epico. Gringa (França).
+
+## orleans1429 (CL103-CL107) The Siege of Orléans, 1429 — tema epico, sem paleta (estilo baixa Idade Média sobrescrito em cenarios/cl103) — origem: gringa: França, Joana d'Arc e o cerco de Orléans https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans ; https://en.wikipedia.org/wiki/Joan_of_Arc
+- Você: miliciano de 18 anos, filho de tanoeiro (10301); Joana (10302, cabelo curto, armadura branca, estandarte em vez de espada); Dunois, o Bastardo de Orléans (10303); William Glasdale, capitão inglês das Tourelles (10304); Marthe, sua irmã (10305).
+- CL103 parte 1/5: fev/1429, cidade cercada por fortes ingleses desde out/1428, Tourelles tomada, Salisbury morto por tiro de canhão; fome; Batalha dos Arenques (12/02) perdida; oferta de rendição à Borgonha recusada; boato da moça de Lorena, 17 anos. FEITO
+- CL104 parte 2/5: 29/04 entra pela Porta de Borgonha à noite com comboio; tochas, estandarte pega fogo e ela apaga; exame em Poitiers, vozes; carta aos ingleses; grita na ponte, Glasdale a chama de vaqueira. FEITO
+- CL105 parte 3/5: 04/05 Saint-Loup (ela chega no meio da luta com o estandarte), 06/05 Augustins; capitães querem esperar, ela não. PLANO
+- CL106 parte 4/5: 07/05 Tourelles: escadas, ela é ferida por flecha entre o pescoço e o ombro, volta à tarde, o estandarte toca o muro, ataque final; ponte levadiça em chamas, Glasdale cai no rio de armadura e se afoga. PLANO
+- CL107 parte 5/5: 08/05 domingo, exércitos em linha, ela proíbe atacar no domingo, ingleses vão embora; depois Patay, coroação em Reims (17/07/1429), captura em Compiègne (1430), fogueira em Rouen (30/05/1431, 19 anos), reabilitação 1456, santa 1920; Orléans comemora todo 8 de maio. PLANO

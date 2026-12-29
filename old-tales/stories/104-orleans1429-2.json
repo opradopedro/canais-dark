@@ -1,0 +1,1091 @@
+{
+ "formato": "Soldier",
+ "tema": "epico",
+ "piano": 0,
+ "origem": "gringa: França (Joana d'Arc e o cerco de Orléans, out/1428 a 08/05/1429: tema sempre forte em vídeos franceses; Orléans ainda faz as Fêtes johanniques todo maio) https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans ; https://en.wikipedia.org/wiki/Joan_of_Arc",
+ "serie": "orleans1429",
+ "serie_titulo": "The Siege of Orléans, 1429 | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "joan of arc",
+  "jeanne d'arc",
+  "siege of orleans",
+  "1429",
+  "hundred years war",
+  "medieval france",
+  "history",
+  "pov history",
+  "story time",
+  "medieval battle"
+ ],
+ "codigo": "CL104",
+ "parte": 2,
+ "titulo": "A 17-year-old girl rode into the besieged city at night ⚔️ Orléans Part 2 #history #shorts",
+ "capa": "SHE ARRIVED",
+ "description": "Orléans, April 29, 1429. After six months of siege, a teenage girl in armor rides in through the Burgundy Gate at night, with food and soldiers. The whole city comes out with torches. She sends the English a warning. They laugh.\n\n> Part 3: {when_next}.\nWould you have followed her?\n\nBased on the history of the Siege of Orléans (October 1428 to May 1429). You are a fictional militiaman; the events and people are real.\n#history #joanofarc #medieval #hundredyearswar #shorts",
+ "anterior": "CL103",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a5a"
+  },
+  "jeanne": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "dunois": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "glasdale": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "marthe": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#5a3a3a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "Thousands of people with torches, pushing just to *touch* a girl's horse.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "April twenty-ninth, 1429. Night. The Burgundy Gate opens.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "tocha",
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "29 April 1429",
+     "valor": "Burgundy Gate",
+     "sub": "Joan enters Orléans",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Behind it, wagons of grain and cattle. Real food, for the first time in weeks.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "marthe",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And at the front, on a white horse, in white armor, the girl.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Her name is Jeanne. Joan. Short dark hair, cut like a soldier's.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "nome",
+     "titulo": "Joan of Arc",
+     "sub": "17, a peasant from Domrémy, Lorraine",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "She carries a banner, not a sword. She says she never wants to kill anyone.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "People cry. Old men kneel in the street. Someone's torch sets her banner on fire.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "tocha",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "She puts it out with her own hand, calm, like nothing happened.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "apontar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "You've never seen anyone so sure of anything.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-mercado-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "tocha",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Before she came, the king had her examined by priests for weeks.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-templo",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Poitiers",
+     "valor": "March 1429",
+     "sub": "churchmen questioned her for three weeks",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "She told them that since thirteen, she has heard voices. Saints, she says.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-templo",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Whatever you believe, the priests found nothing wrong with her. So the king sent her here.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "dunois",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The captains don't like it. A farm girl, telling knights what to do.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "dunois",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "She doesn't care. First, she writes to the English.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "palacio_ceu-salao-noite",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Go home to England, she tells them. Or I will make you go.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "glasdale",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "Letter to the English",
+     "valor": "1429",
+     "sub": "she ordered them to leave France",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "Then she walks onto our end of the bridge and shouts it at the Tourelles herself.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The English commander, William Glasdale, yells back. He calls her a cowherd.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "glasdale",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "nome",
+     "titulo": "William Glasdale",
+     "sub": "English captain of the Tourelles",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "And worse words. His men laugh. Promise to burn her if they catch her.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "glasdale",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Joan doesn't answer. She just stares at the towers, as if she's already counting them.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "That evening, she says: soon. And for once, you believe someone who says *soon*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-escada-dourado",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Would you have followed her? Part three, {when_next}.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-escada-dourado",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 3,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 16,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-orleans1429",
+ "elenco_3d": {
+  "voce": {
+   "semente": 10301,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "roupa": "casual"
+  },
+  "jeanne": {
+   "semente": 10302,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "soldado_esparta",
+   "camisa": "#d8d8d0"
+  },
+  "dunois": {
+   "semente": 10303,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "camisa": "#1e3a6a"
+  },
+  "glasdale": {
+   "semente": 10304,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "camisa": "#7a1a1a",
+   "acessorio": "barba"
+  },
+  "marthe": {
+   "semente": 10305,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "casual"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Idle_A",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "desconfiado",
+      "segura": "tocha"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "marthe",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Idle_A",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Idle_B",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Holding_A",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_B",
+      "rosto": "susto",
+      "segura": "tocha"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Interact",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "mercado",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "sorriso",
+      "segura": "tocha"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "templo",
+    "plano": "medio",
+    "luz": "dia"
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "templo",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Idle_A",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "dunois",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "dunois",
+      "acao": "Idle_B",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "palacio_ceu",
+    "marca": "salao",
+    "plano": "close",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Interact",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "glasdale",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "aberto",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Idle_B",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "glasdale",
+      "acao": "Idle_B",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "glasdale",
+      "acao": "Idle_A",
+      "rosto": "sorriso"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "escada",
+    "plano": "medio",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_B",
+      "rosto": "sorriso",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "escada",
+    "plano": "medio",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}
