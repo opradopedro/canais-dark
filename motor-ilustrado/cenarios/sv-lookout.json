@@ -1,0 +1,68 @@
+{
+ "mundo": "sv-lookout",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 64,
+ "cenarios": {
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the wooden trapdoor in the floor of a fire lookout cabin, a heavy bolt, snow blowing through the gaps, at night, dark blue moonlight, deep shadows",
+   "seed": 137
+  },
+  "floresta-pe_torre-dia": {
+   "lugar": "floresta/pe_torre (dia)",
+   "prompt": "the foot of a tall wooden fire lookout tower in snowy Montana pine forest, a long wooden staircase zigzagging up, a small glass cabin on top, in pale overcast daylight",
+   "seed": 144
+  },
+  "casa_interior-sala-dia": {
+   "lugar": "casa_interior/sala (dia)",
+   "prompt": "the inside of a tiny fire lookout cabin with windows on all four sides, a wood stove, a narrow bed, a logbook on a table, snowy night outside, in pale overcast daylight",
+   "seed": 151
+  },
+  "casa_interior-porta-dia": {
+   "lugar": "casa_interior/porta (dia)",
+   "prompt": "the wooden trapdoor in the floor of a fire lookout cabin, a heavy bolt, snow blowing through the gaps, in pale overcast daylight",
+   "seed": 158
+  },
+  "floresta-clareira": {
+   "lugar": "floresta/clareira (noite)",
+   "prompt": "a snowy mountain clearing seen from high above at night, blue moonlight, a tall dark figure with antlers standing at the edge of the trees, at night, dark blue moonlight, deep shadows",
+   "seed": 165
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "the inside of a tiny fire lookout cabin with windows on all four sides, a wood stove, a narrow bed, a logbook on a table, snowy night outside, at night, dark blue moonlight, deep shadows",
+   "seed": 172
+  },
+  "floresta-entre_arvores": {
+   "lugar": "floresta/entre_arvores (noite)",
+   "prompt": "dark snowy pine trees at night in a blizzard, something tall with antlers half hidden between the trunks, at night, dark blue moonlight, deep shadows",
+   "seed": 179
+  },
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a fire lookout cabin window at night, frost on the glass, endless snowy forest below under the moon, at night, dark blue moonlight, deep shadows",
+   "seed": 186
+  },
+  "floresta-pe_torre": {
+   "lugar": "floresta/pe_torre (noite)",
+   "prompt": "the foot of a tall wooden fire lookout tower in snowy Montana pine forest, a long wooden staircase zigzagging up, a small glass cabin on top, at night, dark blue moonlight, deep shadows",
+   "seed": 193
+  },
+  "floresta-trilha-dia": {
+   "lugar": "floresta/trilha (dia)",
+   "prompt": "a snowy trail through dark pine trees in the Montana mountains, deep snowshoe tracks, in pale overcast daylight",
+   "seed": 151
+  },
+  "casa_interior-janela-dia": {
+   "lugar": "casa_interior/janela (dia)",
+   "prompt": "a fire lookout cabin window at night, frost on the glass, endless snowy forest below under the moon, in pale overcast daylight",
+   "seed": 165
+  },
+  "floresta-clareira-dia": {
+   "lugar": "floresta/clareira (dia)",
+   "prompt": "a snowy mountain clearing seen from high above at night, blue moonlight, a tall dark figure with antlers standing at the edge of the trees, in pale overcast daylight",
+   "seed": 172
+  }
+ }
+}
