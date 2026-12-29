@@ -1,0 +1,43 @@
+{
+ "mundo": "hm-piso-cero",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 69,
+ "cenarios": {
+  "hospital-porta": {
+   "lugar": "hospital/porta (noite)",
+   "prompt": "the steel doors of an old hospital service elevator, the button panel shows a strange button marked 0 glowing red, at night, dark blue moonlight, deep shadows",
+   "seed": 111
+  },
+  "hospital-entrada": {
+   "lugar": "hospital/entrada (noite)",
+   "prompt": "the entrance of a big old public hospital in Puebla, Mexico at night, ambulances, a cold white sign, at night, dark blue moonlight, deep shadows",
+   "seed": 118
+  },
+  "hospital-maca": {
+   "lugar": "hospital/maca (noite)",
+   "prompt": "a hospital stretcher with a body under a white sheet inside a narrow steel service elevator, at night, dark blue moonlight, deep shadows",
+   "seed": 125
+  },
+  "hospital-corredor": {
+   "lugar": "hospital/corredor (noite)",
+   "prompt": "a long empty hospital corridor at night in Puebla, Mexico, green tiles, flickering fluorescent lights, at night, dark blue moonlight, deep shadows",
+   "seed": 132
+  },
+  "hospital-fundo": {
+   "lugar": "hospital/fundo (noite)",
+   "prompt": "a dark hospital basement corridor that should not exist, dozens of stretchers with bodies under white sheets lined up, a single bulb, at night, dark blue moonlight, deep shadows",
+   "seed": 139
+  },
+  "hospital-recepcao": {
+   "lugar": "hospital/recepcao (noite)",
+   "prompt": "a hospital morgue with steel drawers and a desk with a clipboard list, cold blue light, at night, dark blue moonlight, deep shadows",
+   "seed": 125
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "a row of metal staff lockers in a hospital changing room, one locker door open, at night, dark blue moonlight, deep shadows",
+   "seed": 139
+  }
+ }
+}
