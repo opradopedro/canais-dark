@@ -1,0 +1,23 @@
+{
+ "_obs": "Video longo do cerco de Orléans (formato do Pedro 15/11: 1 serie por longo). As partes CL103-CL107 entram sozinhas quando a parte 5 for publicada.",
+ "titulo": "Joan of Arc and the Siege of Orléans, 1429: How a 17-Year-Old Broke a 7-Month Siege | Full Story",
+ "descricao": "Orléans, 1429. The English have surrounded the city for months, and if it falls, France falls. Then a seventeen-year-old peasant girl rides in at night with a banner, and in nine days the siege is over.\n\nAll 5 parts in one video, seen through the eyes of a fictional young militiaman, plus what is true: the trial transcripts, the 115 witnesses of the retrial, the Journal of the Siege, and the festival Orléans still holds every May.\n\nThe events and people are real; the narrator is fictional.",
+ "tags": [
+  "joan of arc",
+  "jeanne d'arc",
+  "siege of orleans",
+  "hundred years war",
+  "medieval france",
+  "1429",
+  "medieval history",
+  "history documentary",
+  "full story",
+  "old tales"
+ ],
+ "capa_texto": "THE SIEGE OF ORLÉANS",
+ "series": [
+  "orleans1429"
+ ],
+ "abertura": "old-tales/longos/orleans1429-abertura.json",
+ "epilogo": "old-tales/longos/orleans1429-epilogo.json"
+}

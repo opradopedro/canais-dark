@@ -1,0 +1,307 @@
+{
+ "formato": "Soldier",
+ "tema": "epico",
+ "piano": 0,
+ "origem": "gringa: França (Joana d'Arc e o cerco de Orléans, out/1428 a 08/05/1429: tema sempre forte em vídeos franceses; Orléans ainda faz as Fêtes johanniques todo maio) https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans ; https://en.wikipedia.org/wiki/Joan_of_Arc",
+ "serie": "orleans1429",
+ "serie_titulo": "The Siege of Orléans, 1429 | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "joan of arc",
+  "jeanne d'arc",
+  "siege of orleans",
+  "1429",
+  "hundred years war",
+  "medieval france",
+  "history",
+  "pov history",
+  "story time",
+  "medieval battle"
+ ],
+ "codigo": "CL103A",
+ "parte": 0,
+ "titulo": "The Siege of Orléans, 1429 (abertura do longo)",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a5a"
+  },
+  "jeanne": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "dunois": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "glasdale": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "marthe": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#5a3a3a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "A starving city. An army that can't break the siege. And a *seventeen-year-old* girl in armor.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "esparta_cidade-escada-neve",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "neblina",
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "This is the Siege of Orléans, 1429, seen through the eyes of a young militiaman.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-vindo-neve",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "neblina"
+    ],
+    "atores": [
+     {
+      "id": "glasdale",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Seven months of hunger, then nine days that changed the Hundred Years' War.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-meio",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "All five parts, start to finish.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-dourado",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 0,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-orleans1429",
+ "elenco_3d": {
+  "voce": {
+   "semente": 10301,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "roupa": "casual"
+  },
+  "jeanne": {
+   "semente": 10302,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "soldado_esparta",
+   "camisa": "#d8d8d0"
+  },
+  "dunois": {
+   "semente": 10303,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "camisa": "#1e3a6a"
+  },
+  "glasdale": {
+   "semente": 10304,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "camisa": "#7a1a1a",
+   "acessorio": "barba"
+  },
+  "marthe": {
+   "semente": 10305,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "casual"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "esparta_cidade",
+    "marca": "escada",
+    "plano": "close",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "medo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "vindo",
+    "plano": "aberto",
+    "luz": "neve",
+    "atores": [
+     {
+      "id": "glasdale",
+      "acao": "Idle_A",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "meio",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Holding_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_B",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

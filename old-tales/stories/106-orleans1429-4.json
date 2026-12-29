@@ -1,0 +1,1140 @@
+{
+ "formato": "Soldier",
+ "tema": "epico",
+ "piano": 0,
+ "origem": "gringa: França (Joana d'Arc e o cerco de Orléans, out/1428 a 08/05/1429: tema sempre forte em vídeos franceses; Orléans ainda faz as Fêtes johanniques todo maio) https://en.wikipedia.org/wiki/Siege_of_Orl%C3%A9ans ; https://en.wikipedia.org/wiki/Joan_of_Arc",
+ "serie": "orleans1429",
+ "serie_titulo": "The Siege of Orléans, 1429 | Old Tales",
+ "partes": 5,
+ "tags": [
+  "old tales",
+  "joan of arc",
+  "jeanne d'arc",
+  "siege of orleans",
+  "1429",
+  "hundred years war",
+  "medieval france",
+  "history",
+  "pov history",
+  "story time",
+  "medieval battle"
+ ],
+ "codigo": "CL106",
+ "parte": 4,
+ "titulo": "She took an arrow to the shoulder, and came back the same day ⚔️ Orléans Part 4 #history #shorts",
+ "capa": "SHE CAME BACK",
+ "description": "May 7, 1429. The French attack the Tourelles, the stone fortress on the Orléans bridge. Joan of Arc climbs a ladder and takes an English arrow between the neck and shoulder. The English cheer. By evening she is back on the field.\n\n> Part 5: {when_next}.\nWould you have kept fighting?\n\nBased on the history of the Siege of Orléans (October 1428 to May 1429). You are a fictional militiaman; the events and people are real.\n#history #joanofarc #medieval #hundredyearswar #shorts",
+ "anterior": "CL105",
+ "autor": "claude",
+ "visual": "ilustrado",
+ "elenco": {
+  "voce": {
+   "tipo": "humano",
+   "rosto_cor": "#9a6a44",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "roupa": "tunica",
+   "roupa_cor": "#3a4a5a"
+  },
+  "jeanne": {
+   "tipo": "humano",
+   "rosto_cor": "#d4a679",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#2a1a10",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "dunois": {
+   "tipo": "humano",
+   "rosto_cor": "#b8865a",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#1a1a1a",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a"
+  },
+  "glasdale": {
+   "tipo": "humano",
+   "rosto_cor": "#f2d6b2",
+   "cabelo": "curtinho",
+   "cabelo_cor": "#4a2a14",
+   "armadura": "#b8862a",
+   "manto": "#8a1a14",
+   "elmo": "#b8862a",
+   "barba_estilo": "chinesa",
+   "barba": "#4a2a14"
+  },
+  "marthe": {
+   "tipo": "humano",
+   "rosto_cor": "#e8c49a",
+   "cabelo": "coque",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "tunica",
+   "roupa_cor": "#5a3a3a"
+  }
+ },
+ "lineas": [
+  {
+   "texto": "An English arrow hits her between the neck and the shoulder, and she *falls*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.75,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "susto",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.15,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "May seventh, 1429. Dawn. We're at the foot of the Tourelles.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-dourado",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "7 May 1429",
+     "valor": "Les Tourelles",
+     "sub": "the fortress at the end of the Loire bridge",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "In front of it, a ditch and an earth rampart called the boulevard. Glasdale's men on top.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "glasdale",
+      "pose": "parado",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "All morning, we throw ladders against the walls. They throw them back down.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-meio",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Arrows, stones, axes. Men fall into the ditch around you.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-meio",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "lutar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Around midday, Joan grabs a ladder herself and starts to climb.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "That's when the arrow hits her. It goes in deep, above her breast.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "susto",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The English roar. The witch is dead. They lean over the wall to watch.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "glasdale",
+      "pose": "triunfo",
+      "rosto": "sorriso",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "You help drag her back, out of range. She's crying from the pain.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-beira_mato",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "apontar",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "And then she pulls the arrow out herself.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-beira_mato",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ],
+    "cartao": {
+     "tipo": "fato",
+     "titulo": "The wound",
+     "valor": "an arrow",
+     "sub": "between the neck and shoulder, she had predicted it",
+     "t0": 0.4
+    }
+   }
+  },
+  {
+   "texto": "By evening, the attack is falling apart.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-beira_mato-dourado",
+    "cam": {
+     "z": [
+      1.15,
+      1.3
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "dunois",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Dunois orders the retreat. Joan asks him to wait a little.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-beira_mato-dourado",
+    "cam": {
+     "z": [
+      1.6,
+      1.45
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "dunois",
+      "pose": "parado",
+      "rosto": "determinado",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.32
+     },
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "texto": "She rides off alone into a vineyard, to pray for a few minutes.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-acostamento-dourado",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "andar",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Then she comes back, takes her banner, and walks straight toward the ditch.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-dourado",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "andar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "When the banner touches the wall, she shouts: it's all yours, go in!",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-dourado",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "apontar",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "The English see her standing, alive, and they panic.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-dourado",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "glasdale",
+      "pose": "parado",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "You climb. This time, nobody pushes your ladder away.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-meio-dourado",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [
+     "dourado"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "golpe",
+      "rosto": "raiva",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "From the city side, our men have floated a burning barge under the drawbridge.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.12,
+      1.0
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": []
+   }
+  },
+  {
+   "texto": "Glasdale runs across it to the towers in full armor. The wood gives way.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.45,
+      1.6
+     ],
+     "x": 0.5,
+     "y": 0.58
+    },
+    "fx": [],
+    "atores": [
+     {
+      "id": "glasdale",
+      "pose": "correr",
+      "rosto": "choque",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "espada",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "He falls into the Loire and sinks like a stone. Joan, who he called a cowherd, weeps for him.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "tremor@0.5",
+     "flash@0.5"
+    ],
+    "atores": [
+     {
+      "id": "jeanne",
+      "pose": "parado",
+      "rosto": "triste",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": false,
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "By night, the Tourelles is ours. But at dawn, the whole English army is *waiting*.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-curva-noite",
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ],
+     "x": 0.5,
+     "y": 0.55
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "medo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "texto": "Would you have climbed that ladder? Part five, {when_next}.",
+   "pausa": 0.5,
+   "cena": {
+    "fundo": "campo_batalha-pe_torre-noite",
+    "cam": {
+     "z": [
+      1.3,
+      1.15
+     ],
+     "x": 0.5,
+     "y": 0.6
+    },
+    "fx": [
+     "escuro"
+    ],
+    "atores": [
+     {
+      "id": "voce",
+      "pose": "parado",
+      "rosto": "calmo",
+      "v": 0.93,
+      "esc": 1.0,
+      "arma": "lanca",
+      "u": 0.5
+     }
+    ]
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "golpe",
+   "linea": 6,
+   "en": 0.3
+  },
+  {
+   "tipo": "golpe",
+   "linea": 19,
+   "en": 0.3
+  }
+ ],
+ "mundo": "cl-orleans1429",
+ "elenco_3d": {
+  "voce": {
+   "semente": 10301,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "roupa": "casual"
+  },
+  "jeanne": {
+   "semente": 10302,
+   "corpo": "magro",
+   "cabelo": "curto",
+   "cabelo_cor": "#2a1a10",
+   "roupa": "soldado_esparta",
+   "camisa": "#d8d8d0"
+  },
+  "dunois": {
+   "semente": 10303,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "camisa": "#1e3a6a"
+  },
+  "glasdale": {
+   "semente": 10304,
+   "corpo": "forte",
+   "cabelo": "curto",
+   "roupa": "soldado_esparta",
+   "camisa": "#7a1a1a",
+   "acessorio": "barba"
+  },
+  "marthe": {
+   "semente": 10305,
+   "corpo": "medio",
+   "cabelo": "longo",
+   "roupa": "casual"
+  }
+ },
+ "cenas_3d": [
+  {
+   "linea": 0,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Hit_B",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 1,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "aberto",
+    "luz": "nascer_sol",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "medo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 2,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "glasdale",
+      "acao": "Idle_A",
+      "rosto": "bravo",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "meio",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Interact",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "meio",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Dodge_Right",
+      "rosto": "medo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Interact",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 6,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Hit_B",
+      "rosto": "susto"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "glasdale",
+      "acao": "Cheering",
+      "rosto": "sorriso",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "beira_mato",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Holding_A",
+      "rosto": "medo"
+     },
+     {
+      "id": "jeanne",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 9,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "beira_mato",
+    "plano": "close",
+    "luz": "dia",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Interact",
+      "rosto": "bravo"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "beira_mato",
+    "plano": "medio",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "dunois",
+      "acao": "Idle_B",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "beira_mato",
+    "plano": "close",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "dunois",
+      "acao": "Idle_A",
+      "rosto": "desconfiado"
+     },
+     {
+      "id": "jeanne",
+      "acao": "Idle_B",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 12,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "acostamento",
+    "plano": "aberto",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Walking_B",
+      "rosto": "neutro"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 13,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Walking_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 14,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "close",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Holding_A",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 15,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "glasdale",
+      "acao": "Idle_B",
+      "rosto": "susto",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 16,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "meio",
+    "plano": "close",
+    "luz": "entardecer",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Melee_2H_Attack_Stab",
+      "rosto": "bravo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 17,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "aberto",
+    "luz": "dourado"
+   }
+  },
+  {
+   "linea": 18,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "close",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "glasdale",
+      "acao": "Running",
+      "rosto": "susto",
+      "segura": "espada"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 19,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "dourado",
+    "atores": [
+     {
+      "id": "jeanne",
+      "acao": "Idle_A",
+      "rosto": "triste"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 20,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "curva",
+    "plano": "aberto",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_B",
+      "rosto": "medo",
+      "segura": "lanca"
+     }
+    ]
+   }
+  },
+  {
+   "linea": 21,
+   "cena": {
+    "cenario": "campo_batalha",
+    "marca": "pe_torre",
+    "plano": "medio",
+    "luz": "noite",
+    "atores": [
+     {
+      "id": "voce",
+      "acao": "Idle_A",
+      "rosto": "neutro",
+      "segura": "lanca"
+     }
+    ]
+   }
+  }
+ ],
+ "gancho_visual": true
+}

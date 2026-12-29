@@ -73,6 +73,96 @@
    "lugar": "campo_batalha/pe_torre (dia)",
    "prompt": "Les Tourelles, a stone fortress with two towers at the end of the long medieval bridge over the Loire at Orléans, a wooden drawbridge, English defenders, in daylight",
    "seed": 130
+  },
+  "esparta_cidade-casa": {
+   "lugar": "esparta_cidade/casa (dia)",
+   "prompt": "a poor stone house in medieval Orléans in 1429, a nearly empty table, a pike leaning on the wall, candlelight, in daylight",
+   "seed": 102
+  },
+  "campo_batalha-vindo": {
+   "lugar": "campo_batalha/vindo (dia)",
+   "prompt": "a ring of English wooden forts and earthworks around medieval Orléans in 1429, English banners with lions, smoke, in daylight",
+   "seed": 123
+  },
+  "esparta_cidade-mercado": {
+   "lugar": "esparta_cidade/mercado (dia)",
+   "prompt": "a narrow street of medieval Orléans in 1429 at night, crowds holding torches, people crying and reaching out, in daylight",
+   "seed": 130
+  },
+  "campo_batalha-meio": {
+   "lugar": "campo_batalha/meio (dia)",
+   "prompt": "French soldiers storming a wooden English fort with ladders in 1429, a white banner in the middle, smoke and chaos, in daylight",
+   "seed": 137
+  },
+  "campo_batalha-meio-dourado": {
+   "lugar": "campo_batalha/meio (dourado)",
+   "prompt": "French soldiers storming a wooden English fort with ladders in 1429, a white banner in the middle, smoke and chaos, at sunset, golden orange light",
+   "seed": 144
+  },
+  "esparta_cidade-templo-noite": {
+   "lugar": "esparta_cidade/templo (noite)",
+   "prompt": "inside the cathedral of Orléans in 1429, candles, people praying, a priest, stained glass, at night, blue moonlight and torches",
+   "seed": 151
+  },
+  "campo_batalha-beira_mato": {
+   "lugar": "campo_batalha/beira_mato (dia)",
+   "prompt": "the burned suburbs outside the walls of Orléans in 1429, ruined churches, frozen mud, English trenches, in daylight",
+   "seed": 172
+  },
+  "campo_batalha-pe_torre-dourado": {
+   "lugar": "campo_batalha/pe_torre (dourado)",
+   "prompt": "Les Tourelles, a stone fortress with two towers at the end of the long medieval bridge over the Loire at Orléans, a wooden drawbridge, English defenders, at sunset, golden orange light",
+   "seed": 179
+  },
+  "campo_batalha-pe_torre-noite": {
+   "lugar": "campo_batalha/pe_torre (noite)",
+   "prompt": "Les Tourelles, a stone fortress with two towers at the end of the long medieval bridge over the Loire at Orléans, a wooden drawbridge, English defenders, at night, blue moonlight and torches",
+   "seed": 193
+  },
+  "campo_batalha-beira_mato-dourado": {
+   "lugar": "campo_batalha/beira_mato (dourado)",
+   "prompt": "the burned suburbs outside the walls of Orléans in 1429, ruined churches, frozen mud, English trenches, at sunset, golden orange light",
+   "seed": 130
+  },
+  "campo_batalha-acostamento-dourado": {
+   "lugar": "campo_batalha/acostamento (dourado)",
+   "prompt": "a muddy road near Rouvray in February 1429, overturned supply wagons, barrels of herring spilled in the mud, a defeated French army, at sunset, golden orange light",
+   "seed": 137
+  },
+  "campo_batalha-curva-noite": {
+   "lugar": "campo_batalha/curva (noite)",
+   "prompt": "two armies facing each other in battle lines in a field outside Orléans on a Sunday morning in May 1429, nobody moving, at night, blue moonlight and torches",
+   "seed": 151
+  },
+  "campo_batalha-curva-dourado": {
+   "lugar": "campo_batalha/curva (dourado)",
+   "prompt": "two armies facing each other in battle lines in a field outside Orléans on a Sunday morning in May 1429, nobody moving, at sunset, golden orange light",
+   "seed": 102
+  },
+  "campo_batalha-vindo-dourado": {
+   "lugar": "campo_batalha/vindo (dourado)",
+   "prompt": "a ring of English wooden forts and earthworks around medieval Orléans in 1429, English banners with lions, smoke, at sunset, golden orange light",
+   "seed": 109
+  },
+  "campo_batalha-curva": {
+   "lugar": "campo_batalha/curva (dia)",
+   "prompt": "two armies facing each other in battle lines in a field outside Orléans on a Sunday morning in May 1429, nobody moving, in daylight",
+   "seed": 116
+  },
+  "campo_batalha-indo": {
+   "lugar": "campo_batalha/indo (dia)",
+   "prompt": "the English army marching away from Orléans on a May morning in 1429, banners lowered, a road through green fields, in daylight",
+   "seed": 123
+  },
+  "esparta_cidade-praca-noite": {
+   "lugar": "esparta_cidade/praca (noite)",
+   "prompt": "the main square of medieval Orléans, France in 1429, the Gothic cathedral of Sainte-Croix, hungry townspeople and militia with pikes, at night, blue moonlight and torches",
+   "seed": 158
+  },
+  "campo_batalha-indo-dourado": {
+   "lugar": "campo_batalha/indo (dourado)",
+   "prompt": "the English army marching away from Orléans on a May morning in 1429, banners lowered, a road through green fields, at sunset, golden orange light",
+   "seed": 165
   }
  }
 }
