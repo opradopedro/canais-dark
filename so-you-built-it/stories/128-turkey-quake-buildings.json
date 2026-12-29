@@ -1,0 +1,291 @@
+{
+ "codigo": "YB128",
+ "formato": "Curiosidade",
+ "mundo": "terreno",
+ "autor": "claude",
+ "origem": "gringa: Turquia. Terremoto de 06/02/2023 (M7,8 e M7,5): dezenas de milhares de prédios caíram; investigações apontaram construção fora da norma (concreto fraco, pouco aço, térreo aberto) e anistias de obras irregulares; hospitais com isolamento sísmico (ex.: Malatya, Hatay) continuaram funcionando https://en.wikipedia.org/wiki/2023_Turkey%E2%80%93Syria_earthquakes",
+ "titulo": "In Turkey's earthquake, some buildings fell and the one next door stood 🇹🇷 #engineering #shorts",
+ "capa": "WHY THIS ONE STOOD",
+ "descripcion": "In February 2023, a magnitude 7.8 earthquake hit Turkey and Syria. Many buildings collapsed, while some right next to them stayed up, including hospitals sitting on seismic isolators. Here's the difference.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "earthquake",
+  "turkey",
+  "building collapse",
+  "base isolation",
+  "seismic",
+  "building code",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Same street, same earthquake. One building pancaked. The one next door stayed up.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In February 2023, a magnitude seven point eight quake hit southern Turkey and Syria.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Tens of thousands of buildings fell. But it wasn't random.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "An earthquake shakes the ground sideways, back and forth, very fast.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A building has to bend without breaking. That job falls on its columns.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Investigators found many fallen buildings had weak concrete and too little steel inside.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Some had open ground floors for shops, with tall thin columns and no walls. A weak spot.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When that floor failed, every floor above came straight down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And earlier amnesties had let many buildings skip the rules.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Buildings that followed the code had thick columns, lots of steel, and walls to brace them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "They cracked, but they stayed up, and people got out.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And some hospitals sat on rubber isolators that let the ground move under them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The ground shook hard. The building above barely swayed, and the hospitals kept working.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Earthquakes don't kill people. Buildings do. And we know how to build them right.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 1,
+    "racha": 0.9,
+    "afunda": 0.3,
+    "rotulo": "SAME QUAKE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "geral",
+    "treme": 1,
+    "rotulo": "M7.8, 2023",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 0.6,
+    "racha": 0.7
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 1,
+    "peso": 1,
+    "marcas": [
+     {
+      "t": "Sideways shaking",
+      "x": 0,
+      "y": -2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 0.6,
+    "peso": 1
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 0.8,
+    "racha": [
+     0.3,
+     0.9
+    ],
+    "rotulo": "WEAK CONCRETE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 0.8,
+    "racha": 0.8,
+    "rotulo": "WEAK GROUND FLOOR",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 1,
+    "racha": 1,
+    "afunda": [
+     0,
+     0.8
+    ],
+    "rotulo": "PANCAKE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "geral",
+    "racha": 1,
+    "afunda": 0.8
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 1,
+    "racha": 0.2,
+    "rotulo": "BUILT TO CODE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 1,
+    "racha": 0.3
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 1,
+    "isola": 1,
+    "rotulo": "BASE ISOLATION",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "predio",
+    "treme": 1,
+    "isola": 1,
+    "rotulo": "KEPT WORKING",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "geral",
+    "isola": 1
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "terreno",
+   "p": {
+    "casa": "predio",
+    "foco": "geral",
+    "isola": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

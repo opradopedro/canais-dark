@@ -1,0 +1,331 @@
+{
+ "codigo": "YB129",
+ "formato": "Curiosidade",
+ "mundo": "cidade",
+ "autor": "claude",
+ "origem": "gringa: Brasil. São Paulo tem dezenas de 'piscinões' (reservatórios de detenção, abertos ou enterrados) que guardam a água das chuvas fortes e devolvem devagar para os rios/galerias por bombas ou gravidade; cidade impermeabilizada, rios canalizados (Tietê, Pinheiros) https://pt.wikipedia.org/wiki/Piscin%C3%A3o",
+ "titulo": "São Paulo built giant 'swimming pools' that only fill when it rains 🇧🇷 #engineering #shorts",
+ "capa": "GIANT POOLS",
+ "descripcion": "São Paulo has dozens of 'piscinões', giant reservoirs that sit empty most of the year. In a storm they fill in minutes and save streets from flooding. Here's why a city needs a place to park its rain.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "sao paulo",
+  "brazil",
+  "flood",
+  "detention basin",
+  "stormwater",
+  "piscinao",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "São Paulo built giant swimming pools that sit empty almost all year.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Nobody swims in them. They're waiting for the rain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "São Paulo is a huge city of concrete and asphalt, about twenty million people around it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When rain hits concrete, nothing soaks in. It all runs straight to the drains.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And its rivers were squeezed into concrete channels to make room for highways.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In a summer storm, a month of rain can fall in an afternoon.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The pipes fill up, and the water climbs out into the street.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Making every pipe and river bigger would mean digging up the whole city.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So instead, they built places to park the water for a few hours.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Huge basins, some open, some buried under parks and squares.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When the drains overflow, the extra water pours into the basin instead of the street.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The pool fills in minutes, and the street stays dry.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "After the storm, pumps slowly send it back to the river, once there's room.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The trick isn't moving water faster. It's slowing it down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "tanque",
+    "tanque": 1,
+    "rotulo": "PISCINÕES",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "tanque",
+    "tanque": 1
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral",
+    "carros": 3
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "carros": 3,
+    "chuva": 1,
+    "galeria_cheia": [
+     0.3,
+     0.7
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "sub",
+    "chuva": 1,
+    "galeria_cheia": 0.7,
+    "marcas": [
+     {
+      "t": "Narrow channel",
+      "x": 0,
+      "y": -2.2
+     }
+    ]
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "carros": 3,
+    "chuva": 1,
+    "galeria_cheia": [
+     0.7,
+     1
+    ],
+    "rotulo": "SUMMER STORM",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "carros": 3,
+    "chuva": 1,
+    "galeria_cheia": 1,
+    "alaga": [
+     0,
+     0.5
+    ],
+    "sujo": 0.6,
+    "rotulo": "FLOODED",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "sub",
+    "chuva": 1,
+    "galeria_cheia": 1,
+    "alaga": 0.5
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "tanque",
+    "tanque": 1,
+    "chuva": 1,
+    "rotulo": "PARK THE WATER",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "tanque",
+    "tanque": 1,
+    "chuva": 1
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "tanque",
+    "tanque": 1,
+    "chuva": 1,
+    "galeria_cheia": 1,
+    "enche_tanque": [
+     0,
+     0.8
+    ],
+    "escoa": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "rua",
+    "tanque": 1,
+    "carros": 3,
+    "chuva": 1,
+    "galeria_cheia": 0.8,
+    "enche_tanque": 0.8,
+    "rotulo": "STREET STAYS DRY",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "tanque",
+    "tanque": 1,
+    "enche_tanque": [
+     0.8,
+     0.1
+    ],
+    "bombas": 1,
+    "rotulo": "EMPTY SLOWLY",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral",
+    "tanque": 1,
+    "carros": 3
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "cidade",
+   "p": {
+    "meiofio": 1,
+    "boca": 1,
+    "galeria": "pequena",
+    "foco": "geral",
+    "tanque": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 6,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "codigo": "YB130",
+ "formato": "Curiosidade",
+ "mundo": "litoral",
+ "autor": "claude",
+ "origem": "autoral. Fatos: faróis têm cores e desenhos diferentes (daymark) para o navegante saber qual é de dia; de noite cada um tem seu ritmo de piscadas (characteristic) marcado nas cartas náuticas; ex.: Cape Hatteras em espiral preto e branco https://en.wikipedia.org/wiki/Daymark",
+ "titulo": "Why every lighthouse is painted differently 🗼 #engineering #shorts",
+ "capa": "IT'S A NAME TAG",
+ "descripcion": "Lighthouses aren't striped just to look nice. Each one has its own colors and pattern, so sailors can tell exactly which one they're looking at by day, and its own flashing rhythm by night.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "lighthouse",
+  "daymark",
+  "navigation",
+  "sailing",
+  "coast",
+  "light characteristic",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Every lighthouse along a coast is painted differently. That's not decoration.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It's a name tag you can read from miles away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Imagine you're a sailor coming back to a coast you can barely see.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "You spot a white tower. Great. But which one? There are dozens along this coast.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Pick the wrong one, and your map puts you in the wrong place, right next to the rocks.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So each lighthouse gets its own colors and pattern: stripes, spirals, bands, checkers.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "They're printed on nautical charts. Spot the pattern, check the chart, and you know where you are.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The colors are picked to stand out against what's behind them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Dark stripes against snow or sand. White towers against dark forests.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "At night, you can't see paint. So every light gets its own rhythm.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "One flash every ten seconds. Two quick flashes. Or a long one and a short one.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That rhythm is on the chart too. Count the seconds, and you know the name.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Today ships have GPS, but if the electronics die, the stripes are still there.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So next time you see a striped lighthouse, you're reading its name.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "farol",
+    "onda": 0.6,
+    "rotulo": "NOT DECORATION"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "farol",
+    "onda": 0.6
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "mar",
+    "onda": 1.4,
+    "vento": 0.6
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "farol",
+    "onda": 1.4,
+    "rotulo": "WHICH ONE?",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "fundo",
+    "onda": 1.8,
+    "rotulo": "WRONG PLACE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "farol",
+    "onda": 1,
+    "rotulo": "DAYMARK",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "farol",
+    "onda": 1,
+    "marcas": [
+     {
+      "t": "On the chart",
+      "x": -13,
+      "y": 4
+     }
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "farol",
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "geral",
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "lanterna",
+    "luz": 1,
+    "onda": 0.8,
+    "rotulo": "NIGHT CODE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "lanterna",
+    "luz": 1,
+    "onda": 0.8,
+    "rotulo": "FL(2) 10s",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "farol",
+    "luz": 1,
+    "onda": 0.8
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "mar",
+    "luz": 1,
+    "onda": 1,
+    "rotulo": "BACKUP",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "farol",
+    "luz": 1,
+    "onda": 0.6
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "litoral",
+   "p": {
+    "farol": "lente",
+    "foco": "geral",
+    "luz": 1,
+    "onda": 0.5
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 5,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

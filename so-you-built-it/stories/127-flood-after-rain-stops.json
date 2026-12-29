@@ -1,0 +1,332 @@
+{
+ "codigo": "YB127",
+ "formato": "Curiosidade",
+ "mundo": "riacho",
+ "autor": "claude",
+ "origem": "autoral. Fatos: a água da chuva nas cabeceiras leva horas ou dias para descer o rio; o pico da cheia (hidrograma) chega a jusante depois da chuva; diques podem ser sobrecarregados e vazar por baixo (piping/fervura) com o céu limpo https://en.wikipedia.org/wiki/Hydrograph",
+ "titulo": "Why rivers flood after the rain stops ☀️ #engineering #shorts",
+ "capa": "SUNNY... AND FLOODING",
+ "descripcion": "The rain stops, the sun comes out, and then the river floods. Rain that fell far upstream takes hours or days to arrive. Here's why the worst of a flood often comes on a sunny day.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "flood",
+  "river",
+  "levee",
+  "dike",
+  "hydrograph",
+  "rain",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "The storm is over. The sun is out. And that's when the river floods your town.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "How does a river rise after the rain stops?",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Because the rain that matters didn't fall on your town.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A river collects water from a huge area, hills and valleys far upstream.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Rain soaks into the ground there, runs into creeks, and the creeks run into the river.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "All that water travels downhill at walking speed. It takes hours, sometimes days, to arrive.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the highest water often reaches you long after your sky is blue.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "That's when dikes get tested hardest. The water pushes for days.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It seeps under the dike, and sand starts bubbling up on the dry side.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "If nobody stops it, the dike can collapse from below, under a clear sky.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So river towns watch the gauges upstream, not the clouds over their heads.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Engineers add clay walls under the dike, so water can't sneak through.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And pumps push leaking water back into the river.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When the forecast says a flood is coming two days after the storm, believe it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": [
+     1,
+     2.4
+    ],
+    "transborda": [
+     0,
+     0.5
+    ],
+    "enchente": [
+     0,
+     0.6
+    ],
+    "rotulo": "SUNNY FLOOD",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": 1
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "geral",
+    "agua": 1,
+    "marcas": [
+     {
+      "t": "Your town",
+      "x": 39,
+      "y": 1
+     }
+    ]
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "geral",
+    "agua": 1,
+    "chuva": 1
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": [
+     1,
+     1.4
+    ],
+    "chuva": 1,
+    "lama": 1
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": 1.4,
+    "lama": 1,
+    "empurra": 1,
+    "rotulo": "HOURS TO DAYS",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": [
+     1.4,
+     2.2
+    ],
+    "lama": 1,
+    "empurra": 1,
+    "rotulo": "PEAK ARRIVES LATE",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": 2.2,
+    "lama": 1,
+    "empurra": 1,
+    "vaza": [
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "sob",
+    "agua": 2.2,
+    "lama": 1,
+    "vaza": 0.6,
+    "fervura": [
+     0,
+     1
+    ],
+    "rotulo": "SAND BOILS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": 2.2,
+    "lama": 1,
+    "vaza": 0.8,
+    "fervura": 1,
+    "rompe": [
+     0,
+     0.4
+    ],
+    "enchente": [
+     0,
+     0.8
+    ]
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "geral",
+    "agua": 1.6,
+    "rotulo": "WATCH UPSTREAM",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "sob",
+    "agua": 2.2,
+    "cortina": 1,
+    "rotulo": "CUTOFF WALL",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": 2.2,
+    "cortina": 1,
+    "bomba": 1,
+    "rotulo": "PUMPS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "dique",
+    "agua": 2,
+    "cortina": 1,
+    "bomba": 1
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "riacho",
+   "p": {
+    "perfil": "dique",
+    "baixo": 1.5,
+    "foco": "geral",
+    "agua": 1,
+    "cortina": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 11,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

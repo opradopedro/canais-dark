@@ -1,0 +1,274 @@
+{
+ "codigo": "YB126",
+ "formato": "Curiosidade",
+ "mundo": "montanha",
+ "autor": "claude",
+ "origem": "autoral. Fatos: o ar subindo encontra pressão menor, se expande e esfria (adiabático); a atmosfera padrão cai ~6,5 °C por 1.000 m; o chão aquece o ar de baixo, e o ar fino segura menos calor; por isso montanhas perto do equador têm neve no topo (Kilimanjaro) https://en.wikipedia.org/wiki/Lapse_rate",
+ "titulo": "If the Sun heats things, why are mountaintops colder? ☀️ #engineering #shorts",
+ "capa": "CLOSER TO THE SUN?",
+ "descripcion": "Climb a mountain and you get closer to the Sun, yet it gets colder: about 6.5 °C for every 1,000 meters. That's why there's snow on mountains near the equator. Here's what's really going on.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "mountain",
+  "temperature",
+  "lapse rate",
+  "snow line",
+  "air pressure",
+  "weather",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "At the top of a mountain, you're closer to the Sun. So why is it freezing?",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Even near the equator, some mountains have snow all year.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "A few kilometers closer means nothing. The Sun is a hundred fifty million kilometers away.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The real trick is that sunlight mostly passes through the air without heating it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It heats the ground. And the ground heats the air touching it, from below.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So the warmest air is down in the valley, and up high you're far from that heater.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "There's a second reason. Higher up, there's less air pressing down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "When warm air rises, it expands into that thinner air, and expanding gas cools down.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It's the same reason a spray can gets cold when you use it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "On average, air loses about six and a half degrees for every thousand meters you climb.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So a warm day at the foot of a mountain can be well below freezing at the top.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The line where the snow stops is the freezing line, drawn right on the rock.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Engineers plan around it: roads above it need snow sheds, and tunnels avoid it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And thin air holds less heat at night, so mountain nights get brutally cold.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Closer to the Sun, but farther from the heater.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "neve": 0.6,
+    "rotulo": "CLOSER TO THE SUN?",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "neve": 0.8
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "neve": 0.6,
+    "rotulo": "150 MILLION KM"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "montanha",
+   "p": {
+    "foco": "vale",
+    "neve": 0.4,
+    "marcas": [
+     {
+      "t": "Sunlight passes",
+      "x": -18,
+      "y": 12
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "montanha",
+   "p": {
+    "foco": "vale",
+    "neve": 0.4,
+    "rotulo": "HEATED FROM BELOW",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "neve": 0.4,
+    "forca": 1
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "neve": 0.5,
+    "rotulo": "LESS PRESSURE"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "neve": 0.5,
+    "marcas": [
+     {
+      "t": "Air expands, cools",
+      "x": 4,
+      "y": 10
+     }
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "neve": 0.5,
+    "rotulo": "LIKE A SPRAY CAN",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "neve": [
+     0.4,
+     0.7
+    ],
+    "rotulo": "-6.5 °C / 1,000 M",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "neve": 0.8,
+    "nevasca": 0.6
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "montanha",
+   "p": {
+    "foco": "encosta",
+    "neve": 0.6,
+    "rotulo": "SNOW LINE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "montanha",
+   "p": {
+    "foco": "estrada",
+    "estrada": 1,
+    "galeria": 1,
+    "neve": 0.8
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "montanha",
+   "p": {
+    "foco": "topo",
+    "neve": 0.9,
+    "nevasca": 1
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "neve": 0.6
+   }
+  },
+  {
+   "linea": 15,
+   "comp": "montanha",
+   "p": {
+    "foco": "geral",
+    "neve": 0.5
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 15,
+   "en": 0.05
+  }
+ ]
+}

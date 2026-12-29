@@ -1,0 +1,298 @@
+{
+ "codigo": "YB124",
+ "formato": "Curiosidade",
+ "mundo": "montanha",
+ "autor": "claude",
+ "origem": "gringa: Suíça. Túnel de base do Gotthard (aberto em 2016): 57 km, até ~2.300 m de rocha por cima, rocha a até ~46 °C no fundo; precisou de resfriamento com água gelada para os operários; 17 anos de obra, ~28 milhões de t de rocha escavadas https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel",
+ "titulo": "The world's longest train tunnel runs through 46 °C rock 🇨🇭 #engineering #shorts",
+ "capa": "46 °C ROCK",
+ "descripcion": "The Gotthard Base Tunnel in Switzerland is 57 km long, with up to 2,300 meters of mountain above it. Down there, the rock itself is about 46 °C. Here's why mountains get hot inside, and how they built it anyway.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "gotthard",
+  "switzerland",
+  "tunnel",
+  "alps",
+  "geothermal",
+  "railway",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "Deep under the Swiss Alps, the rock is hot enough to burn your hand.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And they dug the longest train tunnel in the world right through it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Why would a snowy mountain be hot inside?",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Because the deeper you go into the Earth, the hotter it gets.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Roughly two or three degrees for every hundred meters of rock.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The Gotthard tunnel runs low, under up to two thousand three hundred meters of mountain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "So at its deepest point, the rock sits around forty-six degrees.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Add drilling machines and blasting, and the air got even hotter, and wet.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Workers couldn't survive long in that. So the engineers built a giant air conditioner.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Chilled water was piped in, and huge fans pushed cool air to the front.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The rock also squeezes in under all that weight, so the walls got steel arches and sprayed concrete.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It took seventeen years, and about twenty-eight million tons of rock came out.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Since 2016, trains cross under the Alps at up to two hundred fifty kilometers an hour.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "No steep climbs, no snow, no switchbacks. Just flat and straight through the mountain.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "rotulo": "46 °C",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "concreto": 1,
+    "rotulo": "57 KM",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "topo",
+    "neve": 0.8,
+    "nevasca": 0.5
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "marcas": [
+     {
+      "t": "Hotter deeper",
+      "x": 17,
+      "y": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "rotulo": "+2-3 °C / 100 M"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "geral",
+    "neve": 0.7,
+    "rotulo": "2,300 M ABOVE",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "rotulo": "46 °C ROCK",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "furos": 1,
+    "explosao_tunel": [
+     0,
+     1
+    ],
+    "agua_tunel": 0.6
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "agua_tunel": 0.6,
+    "ventila": 1,
+    "rotulo": "COOLING",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "ventila": 1,
+    "dreno": 1,
+    "rotulo": "CHILLED WATER + FANS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "ventila": 1,
+    "cambotas": 1,
+    "chumbadores_tunel": 1,
+    "concreto": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "ventila": 1,
+    "cambotas": 1,
+    "concreto": 1,
+    "rotulo": "17 YEARS",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "tunel",
+    "concreto": 1,
+    "ventila": 1,
+    "carro_tunel": 1,
+    "rotulo": "250 KM/H",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "geral",
+    "concreto": 1,
+    "neve": 0.8
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "montanha",
+   "p": {
+    "tunel": 1,
+    "piso": 1,
+    "foco": "geral",
+    "concreto": 1,
+    "neve": 0.6
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 0,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 7,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}

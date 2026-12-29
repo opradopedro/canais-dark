@@ -1,0 +1,323 @@
+{
+ "codigo": "YB125",
+ "formato": "Curiosidade",
+ "mundo": "montanha",
+ "autor": "claude",
+ "origem": "gringa: Índia. Atal Tunnel (inaugurado em out/2020): ~9 km a ~3.000 m de altitude sob o Rohtang Pass (3.978 m), que fica fechado pela neve ~6 meses por ano e isolava o vale de Lahaul; encurta ~46 km e 4-5 h; avalanches na estrada do passo https://en.wikipedia.org/wiki/Atal_Tunnel",
+ "titulo": "India dug a tunnel because snow cut off a valley for 6 months a year 🇮🇳 #engineering #shorts",
+ "capa": "CUT OFF 6 MONTHS",
+ "descripcion": "For six months a year, snow closed the Rohtang Pass in the Himalayas and cut a whole valley off from India. In 2020 the Atal Tunnel opened: 9 km long, about 3,000 meters up. Here's why going under beat going over.\n\nWhat should we explain next?\n\n#engineering #howitworks #shorts",
+ "tags": [
+  "atal tunnel",
+  "india",
+  "himalaya",
+  "rohtang pass",
+  "avalanche",
+  "tunnel",
+  "engineering",
+  "how it works",
+  "shorts"
+ ],
+ "destaque": [],
+ "lineas": [
+  {
+   "texto": "For half of every year, a whole valley in India was cut off from the rest of the country.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Not by a war. By snow.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The Lahaul valley sits behind a Himalayan pass almost four thousand meters high.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In summer, a narrow road climbs over it, with trucks crawling for hours.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Then winter comes. Meters of snow bury the road, and avalanches sweep across it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The pass closed for around six months. Getting a sick person out meant waiting for a helicopter.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "You can't build a roof over an entire mountain pass. So engineers went under it.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Lower down, at about three thousand meters, they drilled and blasted straight through.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "The Himalayan rock is young and broken, so it kept falling from the roof.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Steel arches, rock bolts and sprayed concrete held it up, meter by meter.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "Water poured in from melting snow above, so it got drains and waterproofing too.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "In 2020, the Atal Tunnel opened. About nine kilometers long.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "It cut about forty-six kilometers and four to five hours off the trip.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "And now, in the middle of winter, cars drive under the avalanches instead of into them.",
+   "pausa": 0.3
+  },
+  {
+   "texto": "What should we explain next?",
+   "pausa": 0.3
+  }
+ ],
+ "cenas": [
+  {
+   "linea": 0,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "estrada",
+    "neve": 1,
+    "nevasca": 1,
+    "para": 1,
+    "rotulo": "CUT OFF",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 1,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "topo",
+    "neve": 1,
+    "nevasca": 1
+   }
+  },
+  {
+   "linea": 2,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "geral",
+    "neve": 0.7,
+    "rotulo": "ROHTANG PASS, 3,978 M",
+    "cor": "white"
+   }
+  },
+  {
+   "linea": 3,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "estrada",
+    "neve": 0.3,
+    "carro": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 4,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "estrada",
+    "neve": 1,
+    "nevasca": 1,
+    "avalanche": [
+     0,
+     1
+    ],
+    "forca": 1,
+    "rotulo": "AVALANCHES",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 5,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "estrada",
+    "neve": 1,
+    "avalanche": 1,
+    "para": 1,
+    "rotulo": "CLOSED 6 MONTHS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 6,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "tunel",
+    "neve": 1,
+    "tunel": [
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "linea": 7,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "tunel",
+    "neve": 1,
+    "tunel": [
+     0.4,
+     1
+    ],
+    "furos": 1,
+    "explosao_tunel": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "linea": 8,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "tunel",
+    "neve": 1,
+    "tunel": 1,
+    "desaba": [
+     0,
+     0.6
+    ],
+    "rotulo": "ROCK FALLS",
+    "cor": "red"
+   }
+  },
+  {
+   "linea": 9,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "tunel",
+    "neve": 1,
+    "tunel": 1,
+    "cambotas": 1,
+    "chumbadores_tunel": 1,
+    "concreto": [
+     0,
+     1
+    ],
+    "rotulo": "ARCHES + CONCRETE",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 10,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "tunel",
+    "neve": 1,
+    "tunel": 1,
+    "concreto": 1,
+    "agua_tunel": 0.6,
+    "dreno": 1
+   }
+  },
+  {
+   "linea": 11,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "tunel",
+    "neve": 1,
+    "tunel": 1,
+    "concreto": 1,
+    "piso": 1,
+    "ventila": 1,
+    "carro_tunel": 1,
+    "rotulo": "ATAL TUNNEL, 9 KM",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 12,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "tunel",
+    "neve": 1,
+    "tunel": 1,
+    "concreto": 1,
+    "piso": 1,
+    "carro_tunel": 1,
+    "rotulo": "-4 HOURS",
+    "cor": "green"
+   }
+  },
+  {
+   "linea": 13,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "geral",
+    "neve": 1,
+    "nevasca": 1,
+    "avalanche": [
+     0,
+     1
+    ],
+    "tunel": 1,
+    "concreto": 1,
+    "piso": 1,
+    "carro_tunel": 1
+   }
+  },
+  {
+   "linea": 14,
+   "comp": "montanha",
+   "p": {
+    "estrada": 1,
+    "foco": "geral",
+    "neve": 1,
+    "tunel": 1,
+    "concreto": 1
+   }
+  }
+ ],
+ "eventos": [
+  {
+   "tipo": "erro",
+   "linea": 4,
+   "en": 0.6
+  },
+  {
+   "tipo": "erro",
+   "linea": 8,
+   "en": 0.6
+  },
+  {
+   "tipo": "certo",
+   "linea": 9,
+   "en": 0.6
+  },
+  {
+   "tipo": "tada",
+   "linea": 14,
+   "en": 0.05
+  }
+ ]
+}
