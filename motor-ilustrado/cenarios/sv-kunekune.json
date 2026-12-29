@@ -1,0 +1,43 @@
+{
+ "mundo": "sv-kunekune",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 63,
+ "cenarios": {
+  "vila-alto-dia": {
+   "lugar": "vila/alto (dia)",
+   "prompt": "a wide view over flat green rice paddies in rural Japan under a hot hazy sky, far away in the middle of the fields a small white figure twisting strangely, in pale overcast daylight",
+   "seed": 104
+  },
+  "vila-casa-dia": {
+   "lugar": "vila/casa (dia)",
+   "prompt": "an old wooden Japanese farmhouse with a tiled roof in rural Akita, Japan, sliding doors open to a veranda, late summer, in pale overcast daylight",
+   "seed": 111
+  },
+  "vila-praca-dia": {
+   "lugar": "vila/praca (dia)",
+   "prompt": "a narrow dirt path between flooded rice paddies in rural Japan, cicadas, power lines, a small shrine stone, in pale overcast daylight",
+   "seed": 118
+  },
+  "vila-poco-dia": {
+   "lugar": "vila/poco (dia)",
+   "prompt": "the veranda of a Japanese farmhouse at dusk, a pair of old binoculars lying on the wooden floor, in pale overcast daylight",
+   "seed": 125
+  },
+  "templo_oriental-torii-dia": {
+   "lugar": "templo_oriental/torii (dia)",
+   "prompt": "a weathered red torii gate at the edge of rice fields at dusk, mist rising from the paddies, in pale overcast daylight",
+   "seed": 104
+  },
+  "templo_oriental-templo": {
+   "lugar": "templo_oriental/templo (noite)",
+   "prompt": "a small old Shinto shrine in the Japanese countryside at night, paper lanterns, a priest's room with tatami, at night, dark blue moonlight, deep shadows",
+   "seed": 111
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a tatami bedroom in a Japanese farmhouse at night, a futon, paper sliding doors with a white silhouette twisting behind them, at night, dark blue moonlight, deep shadows",
+   "seed": 139
+  }
+ }
+}
