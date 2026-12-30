@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-30T17:13:48Z",
+ "gerado": "2026-12-30T21:19:24Z",
  "canais": {
   "hm": {
    "handle": "horamuerta.relatos",
@@ -240,7 +240,7 @@
      "codigo": null,
      "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7716348259094121729",
      "quando": "2026-12-07T00:13:43+00:00",
-     "views": 46,
+     "views": 47,
      "likes": 3,
      "comentarios": 0,
      "compart": 0
@@ -454,14 +454,34 @@
      "likes": 8,
      "comentarios": 0,
      "compart": 0
+    },
+    {
+     "youtube": "nnwJFcaRvL4",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7725145813428555026",
+     "quando": "2026-12-30T17:14:56+00:00",
+     "views": 63,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "WWSGFUUFo-M",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7725208675463302420",
+     "quando": "2026-12-30T21:16:40+00:00",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 30,
     "curtidas": 253,
-    "videos": 46
+    "videos": 48
    },
-   "views": 5089
+   "views": 5153
   },
   "cl": {
    "handle": "oldtales.retold",
@@ -906,14 +926,34 @@
      "likes": 15,
      "comentarios": 0,
      "compart": 0
+    },
+    {
+     "youtube": "r4vxtaTUXO4",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7725147230088318215",
+     "quando": "2026-12-30T17:18:24+00:00",
+     "views": 74,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "kgyUtlcb2sk",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7725208695591980289",
+     "quando": "2026-12-30T21:16:40+00:00",
+     "views": 1,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 10,
     "curtidas": 410,
-    "videos": 44
+    "videos": 46
    },
-   "views": 14634
+   "views": 14709
   },
   "yb": {
    "handle": "so.you.built.it",
@@ -1634,7 +1674,7 @@
      "codigo": "YB105",
      "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7723723614066953478",
      "quando": "2026-12-26T21:13:47+00:00",
-     "views": 86,
+     "views": 87,
      "likes": 1,
      "comentarios": 0,
      "compart": 0
@@ -1668,14 +1708,54 @@
      "likes": 3,
      "comentarios": 0,
      "compart": 0
+    },
+    {
+     "youtube": "mvd4oQwmJ_A",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7725146809651301684",
+     "quando": "2026-12-30T17:16:15+00:00",
+     "views": 89,
+     "likes": 3,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "A_mfq-IGuJU",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7725146867973164295",
+     "quando": "2026-12-30T17:16:42+00:00",
+     "views": 115,
+     "likes": 9,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "uHzRG6nvryM",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7725208699953761543",
+     "quando": "2026-12-30T21:16:40+00:00",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
+    },
+    {
+     "youtube": "6QD5eMPElRM",
+     "codigo": null,
+     "tiktok": "https://www.tiktok.com/@so.you.built.it/video/7725208686662028564",
+     "quando": "2026-12-30T21:16:40+00:00",
+     "views": 0,
+     "likes": 0,
+     "comentarios": 0,
+     "compart": 0
     }
    ],
    "perfil": {
     "seguidores": 9,
-    "curtidas": 484,
-    "videos": 75
+    "curtidas": 496,
+    "videos": 79
    },
-   "views": 16702
+   "views": 16907
   },
   "sv": {
    "handle": "siganllost.tales",
@@ -2050,6 +2130,13 @@
      "likes": 2,
      "comentarios": 0,
      "compart": 0
+    },
+    {
+     "youtube": "-b0FJ6v3dK8",
+     "codigo": null,
+     "tiktok": null,
+     "quando": "2026-12-30T21:16:40+00:00",
+     "pendente": true
     }
    ],
    "perfil": {
