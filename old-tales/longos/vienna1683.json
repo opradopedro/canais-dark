@@ -18,5 +18,48 @@
   "vienna1683"
  ],
  "abertura": "old-tales/longos/vienna1683-abertura.json",
- "epilogo": "old-tales/longos/vienna1683-epilogo.json"
+ "epilogo": "old-tales/longos/vienna1683-epilogo.json",
+ "partes": [
+  {
+   "codigo": "CL088",
+   "roteiro": "old-tales/stories/088-vienna1683-1.json",
+   "youtube": "p_mBZ5ts63I",
+   "estado": "publicado",
+   "rotulo": "Part 1"
+  },
+  {
+   "codigo": "CL089",
+   "roteiro": "old-tales/stories/089-vienna1683-2.json",
+   "youtube": "WEdxHNJz4gc",
+   "estado": "publicado",
+   "rotulo": "Part 2"
+  },
+  {
+   "codigo": "CL090",
+   "roteiro": "old-tales/stories/090-vienna1683-3.json",
+   "youtube": "r4vxtaTUXO4",
+   "estado": "publicado",
+   "rotulo": "Part 3"
+  },
+  {
+   "codigo": "CL091",
+   "roteiro": "old-tales/stories/091-vienna1683-4.json",
+   "youtube": "kgyUtlcb2sk",
+   "estado": "publicado",
+   "rotulo": "Part 4"
+  },
+  {
+   "codigo": "CL092",
+   "roteiro": "old-tales/stories/092-vienna1683-5.json",
+   "youtube": "7TuHDIsI_vg",
+   "estado": "publicado",
+   "rotulo": "Part 5"
+  }
+ ],
+ "liberar_em": "2026-12-31T22:51:17Z",
+ "feito": {
+  "youtube": "u16ppxbufIQ",
+  "quando": "2026-12-31T23:52:31Z",
+  "min": 12.0
+ }
 }
