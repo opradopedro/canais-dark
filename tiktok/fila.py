@@ -13,13 +13,18 @@ O controle e pelo ID do video do YouTube (a "versao"): o cartoon e o ilustrado t
 Uso: python tiktok/fila.py                       -> JSON com o que postar AGORA (publicar na hora, sem publishAt)
      python tiktok/fila.py --marcar <youtubeId> <postId> <canal> [codigo] [<link do post no TikTok>]
      python tiktok/fila.py --ignorar <youtubeId> <canal> [motivo]           -> nunca postar esse video
+     python tiktok/fila.py --reservar <youtubeId> <canal>   -> RESERVA no GitHub (push) ANTES de enviar; sai 2 se outra rodada pegou
+     python tiktok/fila.py --liberar <youtubeId>            -> desfaz a reserva quando o envio falhou
+     python tiktok/fila.py --forcar                         -> lista mesmo fora do horario da rotina (so execucao manual)
 A postagem em si e feita pela rotina do Claude com a vidIQ (TIKTOK.md explica o passo a passo).
 """
 import datetime as dt
 import json
 import os
 import re
+import subprocess
 import sys
+import tempfile
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -109,6 +114,13 @@ MAX_POR_RODADA = {"yb": 2}  # por conta, por execucao (o resto fica para a proxi
 # para o atraso sumir em 1 rodada em vez de arrastar dias (o vigia mandava e-mail enquanto a fila drenava).
 MAX_ATRASADO = 3
 ATRASO_H = 8
+
+# 01/01/2027: quando o limite de uso do Claude zerou, QUATRO rodadas atrasadas (de 30-31/12) voltaram juntas
+# as 19h04Z e postaram os mesmos videos 2-3 vezes no TikTok. Duas travas:
+# 1) rodada fora do horario (retomada muito depois) nao lista nada;
+# 2) cada video e RESERVADO no GitHub (push aceito) antes do envio: so uma rodada consegue a reserva.
+HORARIOS_UTC = [(0, 10), (17, 10), (21, 10), (23, 10)]  # cron da rotina: 10 0,17,21,23 * * *
+JANELA_MIN = 50  # a rodada so posta ate 50 min depois do seu horario
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
       "media": "http://search.yahoo.com/mrss/"}
 
@@ -202,10 +214,27 @@ def carregar():
     return est
 
 
-def fila():
+def no_horario(agora=None):
+    """True se agora esta dentro de JANELA_MIN minutos depois de um horario da rotina."""
+    agora = agora or dt.datetime.now(dt.timezone.utc)
+    for d in (0, 1):
+        base = agora - dt.timedelta(days=d)
+        for h, m in HORARIOS_UTC:
+            t = base.replace(hour=h, minute=m, second=0, microsecond=0)
+            if dt.timedelta(0) <= agora - t <= dt.timedelta(minutes=JANELA_MIN):
+                return True
+    return False
+
+
+def fila(forcar=False):
+    if not forcar and not no_horario():
+        print("FORA DO HORARIO: rodada retomada longe do seu horario (%s UTC); nao posta nada. "
+              "O atrasado sai na proxima rodada no horario." % dt.datetime.now(dt.timezone.utc).strftime("%H:%M"),
+              file=sys.stderr)
+        return []
     est = carregar()
     feitos = {p.get("youtube") for p in est["postados"].values() if p.get("youtube")}
-    ign = set(est["ignorar_youtube"])
+    ign = set(est["ignorar_youtube"]) | set(est.get("reservas", {}))
     saida = []
     for cid, cfg in CONTAS.items():
         if not cfg.get("conta"):
@@ -276,6 +305,7 @@ def marcar(vid, post_id, canal, cod=None, link=None):
                               else dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()}
     if link:  # postUrl do vidiq_social_post_status: o painel le as views do TikTok por ele
         est["postados"][chave]["tiktok"] = link
+    est.get("reservas", {}).pop(vid, None)
     salvar(est)
     print("MARCADO", chave, vid)
 
@@ -295,6 +325,73 @@ def ignorar(vid, canal, motivo=""):
     print("IGNORADO", vid)
 
 
+def _git(*a, env=None, entrada=None):
+    r = subprocess.run(["git", "-C", RAIZ] + list(a), capture_output=True, text=True, env=env, input=entrada)
+    if r.returncode:
+        raise RuntimeError("git %s: %s" % (" ".join(a), r.stderr.strip()))
+    return r.stdout.strip()
+
+
+def _commit_remoto(muda, msg, tentativas=6):
+    """Aplica muda(est) sobre o postados.json do origin/producao e da push direto (sem mexer na pasta de trabalho).
+    muda devolve False para desistir. Push recusado (outra rodada enviou antes) = busca de novo e repete."""
+    rel = os.path.relpath(ESTADO, RAIZ).replace(os.sep, "/")
+    for _ in range(tentativas):
+        _git("fetch", "-q", "origin", "producao")
+        base = _git("rev-parse", "FETCH_HEAD")
+        est = json.loads(_git("show", "%s:%s" % (base, rel)))
+        est.setdefault("reservas", {})
+        est.setdefault("ignorar_youtube", {})
+        if muda(est) is False:
+            return False
+        blob = _git("hash-object", "-w", "--stdin",
+                    entrada=json.dumps(est, ensure_ascii=False, indent=1))
+        idx = tempfile.mktemp(prefix="fila-idx-")
+        env = dict(os.environ, GIT_INDEX_FILE=idx)
+        try:
+            _git("read-tree", base, env=env)
+            _git("update-index", "--cacheinfo", "100644,%s,%s" % (blob, rel), env=env)
+            arvore = _git("write-tree", env=env)
+        finally:
+            if os.path.exists(idx):
+                os.remove(idx)
+        novo = _git("commit-tree", arvore, "-p", base, "-m", msg)
+        r = subprocess.run(["git", "-C", RAIZ, "push", "-q", "origin", "%s:refs/heads/producao" % novo],
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            # traz para a copia local (a reserva tem que valer tambem para o fila.py desta rodada)
+            sub = subprocess.run(["git", "-C", RAIZ, "pull", "-q", "--rebase", "--autostash", "origin", "producao"],
+                                 capture_output=True, text=True)
+            if sub.returncode:
+                print("AVISO: push feito, mas a copia local nao atualizou: " + sub.stderr.strip(), file=sys.stderr)
+            return True
+    raise RuntimeError("nao consegui enviar a reserva depois de %d tentativas" % tentativas)
+
+
+def reservar(vid, canal):
+    quem = os.environ.get("CLAUDE_SESSION_ID") or os.uname().nodename
+
+    def muda(est):
+        feito = any(p.get("youtube") == vid for p in est["postados"].values())
+        if feito or vid in est["reservas"] or vid in est["ignorar_youtube"]:
+            return False
+        est["reservas"][vid] = {"canal": canal, "quando": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+                                "rodada": quem}
+    if _commit_remoto(muda, "tiktok: reserva %s (%s)" % (vid, canal)):
+        print("RESERVADO", vid)
+        return True
+    print("OCUPADO %s: outra rodada ja reservou ou postou. NAO enviar." % vid)
+    return False
+
+
+def liberar(vid):
+    def muda(est):
+        if vid not in est["reservas"]:
+            return False
+        est["reservas"].pop(vid)
+    print("LIBERADO" if _commit_remoto(muda, "tiktok: libera reserva %s" % vid) else "SEM RESERVA", vid)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if len(a) == 5 and a[0] == "--marcar" and re.match(r"\d{4}-\d\d-\d\dT", a[3]):
@@ -307,5 +404,9 @@ if __name__ == "__main__":
         print(json.dumps(pendentes(), ensure_ascii=False, indent=1))
     elif len(a) >= 3 and a[0] == "--ignorar":
         ignorar(a[1], a[2], " ".join(a[3:]))
+    elif len(a) == 3 and a[0] == "--reservar":
+        sys.exit(0 if reservar(a[1], a[2]) else 2)
+    elif len(a) == 2 and a[0] == "--liberar":
+        liberar(a[1])
     else:
-        print(json.dumps(fila(), ensure_ascii=False, indent=1))
+        print(json.dumps(fila(forcar="--forcar" in a), ensure_ascii=False, indent=1))
