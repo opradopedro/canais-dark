@@ -1666,5 +1666,11 @@
    "motivo": "longo horizontal (Wukong completo, 18/11); partes CL058-062 ja foram como Shorts"
   }
  },
- "reservas": {}
+ "reservas": {
+  "AjCTnrTaBj0": {
+   "canal": "sv",
+   "quando": "2027-01-01T23:10:51+00:00",
+   "rodada": "vm"
+  }
+ }
 }
