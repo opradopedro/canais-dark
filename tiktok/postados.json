@@ -1650,6 +1650,11 @@
    "canal": "cl",
    "quando": "2027-01-01T21:10:57+00:00",
    "rodada": "vm"
+  },
+  "PCSZjCTEYJA": {
+   "canal": "yb",
+   "quando": "2027-01-01T21:11:00+00:00",
+   "rodada": "vm"
   }
  }
 }
