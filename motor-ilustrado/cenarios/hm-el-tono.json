@@ -1,0 +1,68 @@
+{
+ "mundo": "hm-el-tono",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 70,
+ "cenarios": {
+  "casa_interior-janela": {
+   "lugar": "casa_interior/janela (noite)",
+   "prompt": "a small window with a thin curtain in a humble house on the edge of Ciudad Juarez, Mexico, a dirt yard and the desert outside, at night, dark blue moonlight, deep shadows",
+   "seed": 130
+  },
+  "bairro-rua-dia": {
+   "lugar": "bairro/rua (dia)",
+   "prompt": "a dusty street of cinder block houses on the edge of Ciudad Juarez, Mexico, the desert and mountains behind, in pale overcast daylight",
+   "seed": 137
+  },
+  "bairro-calcada-dia": {
+   "lugar": "bairro/calcada (dia)",
+   "prompt": "a dusty sidewalk in a poor neighborhood of Ciudad Juarez, stray dogs hiding under a parked truck, in pale overcast daylight",
+   "seed": 144
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a humble living room in Ciudad Juarez, an old sofa, a rosary and saint pictures on the wall, a small TV, at night, dark blue moonlight, deep shadows",
+   "seed": 151
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the inside of a metal front door of a humble Mexican house, locked with a chain and a bolt, at night, dark blue moonlight, deep shadows",
+   "seed": 158
+  },
+  "casa_interior-quarto": {
+   "lugar": "casa_interior/quarto (noite)",
+   "prompt": "a small bedroom of an old woman in a humble Mexican house, an iron bed, a crucifix, a dresser, at night, dark blue moonlight, deep shadows",
+   "seed": 165
+  },
+  "casa_interior-cozinha": {
+   "lugar": "casa_interior/cozinha (noite)",
+   "prompt": "a small humble Mexican kitchen with a microwave, a window over the sink, a clay pot on the stove, at night, dark blue moonlight, deep shadows",
+   "seed": 172
+  },
+  "bairro-frente_casa": {
+   "lugar": "bairro/frente_casa (noite)",
+   "prompt": "the dirt front yard of a humble cinder block house in Ciudad Juarez, an old car, a clothesline, the desert beyond, at night, dark blue moonlight, deep shadows",
+   "seed": 179
+  },
+  "casa_interior-sofa": {
+   "lugar": "casa_interior/sofa (noite)",
+   "prompt": "an old worn sofa with a crocheted blanket in a humble Mexican living room, a small lamp, at night, dark blue moonlight, deep shadows",
+   "seed": 186
+  },
+  "bairro-frente_casa-dia": {
+   "lugar": "bairro/frente_casa (dia)",
+   "prompt": "the dirt front yard of a humble cinder block house in Ciudad Juarez, an old car, a clothesline, the desert beyond, in pale overcast daylight",
+   "seed": 151
+  },
+  "casa_interior-cozinha-dia": {
+   "lugar": "casa_interior/cozinha (dia)",
+   "prompt": "a small humble Mexican kitchen with a microwave, a window over the sink, a clay pot on the stove, in pale overcast daylight",
+   "seed": 158
+  },
+  "bairro-fim_rua-dia": {
+   "lugar": "bairro/fim_rua (dia)",
+   "prompt": "a concrete irrigation canal at the end of a dusty street in Ciudad Juarez, the open desert beyond, in pale overcast daylight",
+   "seed": 165
+  }
+ }
+}
