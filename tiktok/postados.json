@@ -1655,6 +1655,11 @@
    "canal": "yb",
    "quando": "2027-01-01T21:11:00+00:00",
    "rodada": "vm"
+  },
+  "9pzqRl7NYDw": {
+   "canal": "sv",
+   "quando": "2027-01-01T21:11:02+00:00",
+   "rodada": "vm"
   }
  }
 }
