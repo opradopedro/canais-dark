@@ -1658,6 +1658,12 @@
    "youtube": "9pzqRl7NYDw",
    "canal": "sv",
    "quando": "2027-01-01T21:14:52+00:00"
+  },
+  "AjCTnrTaBj0": {
+   "postId": "5d2ff227-ef8e-4bb8-90bd-8f61c0338ca3",
+   "youtube": "AjCTnrTaBj0",
+   "canal": "sv",
+   "quando": "2027-01-01T23:14:07+00:00"
   }
  },
  "ignorar_youtube": {
@@ -1666,11 +1672,5 @@
    "motivo": "longo horizontal (Wukong completo, 18/11); partes CL058-062 ja foram como Shorts"
   }
  },
- "reservas": {
-  "AjCTnrTaBj0": {
-   "canal": "sv",
-   "quando": "2027-01-01T23:10:51+00:00",
-   "rodada": "vm"
-  }
- }
+ "reservas": {}
 }
