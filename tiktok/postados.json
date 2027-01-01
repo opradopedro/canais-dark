@@ -1632,6 +1632,32 @@
    "youtube": "m-edqpAIShQ",
    "canal": "sv",
    "quando": "2027-01-01T19:08:43+00:00"
+  },
+  "PtDpJ3ISGv4": {
+   "postId": "99a9b421-ec4f-4406-8c50-e6f5b0eadd66",
+   "youtube": "PtDpJ3ISGv4",
+   "canal": "hm",
+   "quando": "2027-01-01T21:14:51+00:00",
+   "tiktok": "https://www.tiktok.com/@horamuerta.relatos/video/7725950425849007412"
+  },
+  "bkYmxzrDttM": {
+   "postId": "e7509a24-b537-46e3-a048-9c708ba093ae",
+   "youtube": "bkYmxzrDttM",
+   "canal": "cl",
+   "quando": "2027-01-01T21:14:52+00:00",
+   "tiktok": "https://www.tiktok.com/@oldtales.retold/video/7725950393846451474"
+  },
+  "PCSZjCTEYJA": {
+   "postId": "d10d0be3-f5e3-4970-a510-7c68df8eb15d",
+   "youtube": "PCSZjCTEYJA",
+   "canal": "yb",
+   "quando": "2027-01-01T21:14:52+00:00"
+  },
+  "9pzqRl7NYDw": {
+   "postId": "578da9db-eabf-41dc-9964-478b401f23d7",
+   "youtube": "9pzqRl7NYDw",
+   "canal": "sv",
+   "quando": "2027-01-01T21:14:52+00:00"
   }
  },
  "ignorar_youtube": {
@@ -1640,26 +1666,5 @@
    "motivo": "longo horizontal (Wukong completo, 18/11); partes CL058-062 ja foram como Shorts"
   }
  },
- "reservas": {
-  "PtDpJ3ISGv4": {
-   "canal": "hm",
-   "quando": "2027-01-01T21:10:54+00:00",
-   "rodada": "vm"
-  },
-  "bkYmxzrDttM": {
-   "canal": "cl",
-   "quando": "2027-01-01T21:10:57+00:00",
-   "rodada": "vm"
-  },
-  "PCSZjCTEYJA": {
-   "canal": "yb",
-   "quando": "2027-01-01T21:11:00+00:00",
-   "rodada": "vm"
-  },
-  "9pzqRl7NYDw": {
-   "canal": "sv",
-   "quando": "2027-01-01T21:11:02+00:00",
-   "rodada": "vm"
-  }
- }
+ "reservas": {}
 }
