@@ -1,0 +1,78 @@
+{
+ "mundo": "sv-rauhnacht",
+ "_regra": "um fundo por lugar (Pedro 13/11); gerado por converter_3d.py",
+ "estilo": "eerie horror story illustration, dark moody atmosphere, muted desaturated colors with cold blue shadows, realistic proportions, unsettling and lonely, mature adult tone, not childish",
+ "ordem": 65,
+ "cenarios": {
+  "vila-casa-dia": {
+   "lugar": "vila/casa (dia)",
+   "prompt": "the wooden balcony of an Austrian alpine inn with carved railings, snow gear hanging on a line, closed wooden shutters, in pale overcast daylight",
+   "seed": 137
+  },
+  "vila-praca-dia": {
+   "lugar": "vila/praca (dia)",
+   "prompt": "the snowy square of a tiny Austrian alpine village in the Gastein valley, a church with an onion dome, wooden chalets with shutters, huge mountains, in pale overcast daylight",
+   "seed": 144
+  },
+  "estrada-curva-dia": {
+   "lugar": "estrada/curva (dia)",
+   "prompt": "a narrow mountain road in the Austrian Alps completely buried by a huge avalanche, broken trees, snow walls, in pale overcast daylight",
+   "seed": 151
+  },
+  "vila-taverna-dia": {
+   "lugar": "vila/taverna (dia)",
+   "prompt": "the inside of an old Austrian mountain inn, a wood paneled room with a tiled stove, antlers on the walls, a big cowbell hanging over the bar, in pale overcast daylight",
+   "seed": 158
+  },
+  "vila-taverna": {
+   "lugar": "vila/taverna (noite)",
+   "prompt": "the inside of an old Austrian mountain inn, a wood paneled room with a tiled stove, antlers on the walls, a big cowbell hanging over the bar, at night, dark blue moonlight, deep shadows",
+   "seed": 165
+  },
+  "vila-casa": {
+   "lugar": "vila/casa (noite)",
+   "prompt": "the wooden balcony of an Austrian alpine inn with carved railings, snow gear hanging on a line, closed wooden shutters, at night, dark blue moonlight, deep shadows",
+   "seed": 172
+  },
+  "vila-alto": {
+   "lugar": "vila/alto (noite)",
+   "prompt": "the top of an Austrian alpine village where the last chalets meet a dark snowy pine forest, a steep path going up the mountain, at night, dark blue moonlight, deep shadows",
+   "seed": 179
+  },
+  "vila-praca": {
+   "lugar": "vila/praca (noite)",
+   "prompt": "the snowy square of a tiny Austrian alpine village in the Gastein valley, a church with an onion dome, wooden chalets with shutters, huge mountains, at night, dark blue moonlight, deep shadows",
+   "seed": 186
+  },
+  "floresta-trilha": {
+   "lugar": "floresta/trilha (noite)",
+   "prompt": "a snowy trail through a dark alpine pine forest above an Austrian village, deep footprints, at night, dark blue moonlight, deep shadows",
+   "seed": 179
+  },
+  "floresta-entre_arvores": {
+   "lugar": "floresta/entre_arvores (noite)",
+   "prompt": "dark snowy alpine pine trees at night, something tall with curved horns and a carved wooden mask half hidden between the trunks, at night, dark blue moonlight, deep shadows",
+   "seed": 186
+  },
+  "floresta-fundo": {
+   "lugar": "floresta/fundo (noite)",
+   "prompt": "the edge of a dark alpine pine forest at night, lanterns and glowing lights from the village below, at night, dark blue moonlight, deep shadows",
+   "seed": 179
+  },
+  "floresta-trilha-dia": {
+   "lugar": "floresta/trilha (dia)",
+   "prompt": "a snowy trail through a dark alpine pine forest above an Austrian village, deep footprints, in pale overcast daylight",
+   "seed": 186
+  },
+  "casa_interior-sala": {
+   "lugar": "casa_interior/sala (noite)",
+   "prompt": "a small modern apartment living room in Denver, Colorado at night, a snowboard against the wall, at night, dark blue moonlight, deep shadows",
+   "seed": 200
+  },
+  "casa_interior-porta": {
+   "lugar": "casa_interior/porta (noite)",
+   "prompt": "the inside of an apartment front door in Colorado, a package on the floor, a frozen ski jacket, at night, dark blue moonlight, deep shadows",
+   "seed": 207
+  }
+ }
+}
