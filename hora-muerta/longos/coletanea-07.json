@@ -1,0 +1,60 @@
+{
+ "titulo": "3 relatos de terror para escuchar en la oscuridad",
+ "descricao": "1. Los cuartos amarillos\n2. La alerta de las 3:17\n3. El muñeco negro de la rosca",
+ "capa_texto": "3 RELATOS DE TERROR",
+ "series": [
+  "cuartos-amarillos",
+  "alerta-317",
+  "rosca-reyes"
+ ],
+ "partes": [
+  {
+   "codigo": "HM085",
+   "roteiro": "hora-muerta/stories/085-cuartos-amarillos-1.json",
+   "youtube": "jsa21sbuyCc",
+   "estado": "publicado",
+   "rotulo": "Los cuartos amarillos"
+  },
+  {
+   "codigo": "HM086",
+   "roteiro": "hora-muerta/stories/086-cuartos-amarillos-2.json",
+   "youtube": "nnwJFcaRvL4",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM087",
+   "roteiro": "hora-muerta/stories/087-alerta-317-1.json",
+   "youtube": "WWSGFUUFo-M",
+   "estado": "publicado",
+   "rotulo": "La alerta de las 3:17"
+  },
+  {
+   "codigo": "HM088",
+   "roteiro": "hora-muerta/stories/088-alerta-317-2.json",
+   "youtube": "jM3wX5oraNE",
+   "estado": "publicado",
+   "rotulo": ""
+  },
+  {
+   "codigo": "HM089",
+   "roteiro": "hora-muerta/stories/089-rosca-reyes-1.json",
+   "youtube": "PtDpJ3ISGv4",
+   "estado": "publicado",
+   "rotulo": "El muñeco negro de la rosca"
+  },
+  {
+   "codigo": "HM090",
+   "roteiro": "hora-muerta/stories/090-rosca-reyes-2.json",
+   "youtube": "mFIj9ubXu2A",
+   "estado": "publicado",
+   "rotulo": ""
+  }
+ ],
+ "liberar_em": "2027-01-02T08:26:23Z",
+ "feito": {
+  "youtube": "SC5z6JG6y6I",
+  "quando": "2027-01-02T08:26:24Z",
+  "obs": "ja estava no canal; nao montado de novo"
+ }
+}
