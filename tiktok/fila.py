@@ -360,8 +360,25 @@ def _commit_remoto(muda, msg, tentativas=6):
                            capture_output=True, text=True)
         if r.returncode == 0:
             # traz para a copia local (a reserva tem que valer tambem para o fila.py desta rodada)
+            # postados.json sujo (ex.: --marcar local antes do --liberar) dava conflito no autostash e
+            # ia para o GitHub com <<<<<<< (02/01/2027). Agora junta por campo em vez de deixar o git mesclar.
+            local = None
+            if _git("status", "--porcelain", "--", rel).strip():
+                try:
+                    local = json.load(open(ESTADO, encoding="utf-8"))
+                except ValueError:
+                    local = None
+                _git("checkout", "--", rel)
             sub = subprocess.run(["git", "-C", RAIZ, "pull", "-q", "--rebase", "--autostash", "origin", "producao"],
                                  capture_output=True, text=True)
+            if local is not None:
+                atual = json.load(open(ESTADO, encoding="utf-8"))
+                for k in ("postados", "ignorar_youtube"):
+                    atual.setdefault(k, {}).update(local.get(k, {}))
+                feitos = {p.get("youtube") for p in atual["postados"].values()}
+                atual["reservas"] = {v: r for v, r in atual.get("reservas", {}).items() if v not in feitos}
+                with open(ESTADO, "w", encoding="utf-8") as f:
+                    json.dump(atual, f, ensure_ascii=False, indent=1)
             if sub.returncode:
                 print("AVISO: push feito, mas a copia local nao atualizou: " + sub.stderr.strip(), file=sys.stderr)
             return True
